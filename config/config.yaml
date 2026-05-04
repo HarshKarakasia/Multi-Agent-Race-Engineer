@@ -1,0 +1,34 @@
+# ==========================================
+# Multi-Agent Race Engineer Configuration
+# ==========================================
+
+system:
+  environment: "development" # development | staging | production
+  log_level: "INFO"
+
+llm_settings:
+  provider: "openai" # e.g., openai, anthropic, google
+  model: "gpt-4-turbo"
+  temperature: 0.2
+  max_tokens: 1500
+
+agents:
+  orchestrator:
+    max_iterations: 5
+    timeout_seconds: 30
+  strategy_agent:
+    confidence_threshold: 0.85
+  weather_agent:
+    update_frequency_mins: 5
+
+paths:
+  data_dir: "data/"
+  vector_db: "data/processed/chroma_db"
+  knowledge_base: "data/circuits_db.json"
+  log_dir: "logs/"
+
+api_keys:
+  # NOTE: Do not place actual secrets here. Use environment variables (.env).
+  # These are placeholders showing expected environment variable names.
+  openai_api_key: "${OPENAI_API_KEY}"
+  weather_api_key: "${WEATHER_API_KEY}"

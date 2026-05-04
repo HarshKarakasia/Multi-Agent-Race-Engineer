@@ -1,0 +1,2591 @@
+Year,Race,Driver,Stint,Compound,StartLap,EndLap
+2022,Bahrain Grand Prix,VER,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,VER,2.0,SOFT,15.0,30.0
+2022,Bahrain Grand Prix,VER,3.0,MEDIUM,31.0,43.0
+2022,Bahrain Grand Prix,VER,4.0,SOFT,44.0,54.0
+2022,Bahrain Grand Prix,GAS,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,GAS,2.0,MEDIUM,15.0,32.0
+2022,Bahrain Grand Prix,GAS,3.0,HARD,33.0,45.0
+2022,Bahrain Grand Prix,PER,1.0,SOFT,1.0,15.0
+2022,Bahrain Grand Prix,PER,2.0,MEDIUM,16.0,33.0
+2022,Bahrain Grand Prix,PER,3.0,SOFT,34.0,43.0
+2022,Bahrain Grand Prix,PER,4.0,SOFT,44.0,57.0
+2022,Bahrain Grand Prix,ALO,1.0,SOFT,1.0,11.0
+2022,Bahrain Grand Prix,ALO,2.0,MEDIUM,12.0,25.0
+2022,Bahrain Grand Prix,ALO,3.0,HARD,26.0,42.0
+2022,Bahrain Grand Prix,ALO,4.0,SOFT,43.0,57.0
+2022,Bahrain Grand Prix,LEC,1.0,SOFT,1.0,15.0
+2022,Bahrain Grand Prix,LEC,2.0,SOFT,16.0,31.0
+2022,Bahrain Grand Prix,LEC,3.0,MEDIUM,32.0,46.0
+2022,Bahrain Grand Prix,LEC,4.0,SOFT,47.0,57.0
+2022,Bahrain Grand Prix,STR,1.0,SOFT,1.0,18.0
+2022,Bahrain Grand Prix,STR,2.0,SOFT,19.0,38.0
+2022,Bahrain Grand Prix,STR,3.0,MEDIUM,39.0,45.0
+2022,Bahrain Grand Prix,STR,4.0,SOFT,46.0,57.0
+2022,Bahrain Grand Prix,MAG,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,MAG,2.0,SOFT,15.0,34.0
+2022,Bahrain Grand Prix,MAG,3.0,MEDIUM,35.0,46.0
+2022,Bahrain Grand Prix,MAG,4.0,SOFT,47.0,57.0
+2022,Bahrain Grand Prix,TSU,1.0,SOFT,1.0,15.0
+2022,Bahrain Grand Prix,TSU,2.0,MEDIUM,16.0,29.0
+2022,Bahrain Grand Prix,TSU,3.0,SOFT,30.0,44.0
+2022,Bahrain Grand Prix,TSU,4.0,SOFT,45.0,57.0
+2022,Bahrain Grand Prix,ALB,1.0,SOFT,1.0,13.0
+2022,Bahrain Grand Prix,ALB,2.0,MEDIUM,14.0,35.0
+2022,Bahrain Grand Prix,ALB,3.0,MEDIUM,36.0,46.0
+2022,Bahrain Grand Prix,ALB,4.0,SOFT,47.0,57.0
+2022,Bahrain Grand Prix,ZHO,1.0,SOFT,1.0,15.0
+2022,Bahrain Grand Prix,ZHO,2.0,MEDIUM,16.0,37.0
+2022,Bahrain Grand Prix,ZHO,3.0,MEDIUM,38.0,45.0
+2022,Bahrain Grand Prix,ZHO,4.0,SOFT,46.0,57.0
+2022,Bahrain Grand Prix,HUL,1.0,SOFT,1.0,19.0
+2022,Bahrain Grand Prix,HUL,2.0,SOFT,20.0,37.0
+2022,Bahrain Grand Prix,HUL,3.0,MEDIUM,38.0,44.0
+2022,Bahrain Grand Prix,HUL,4.0,SOFT,45.0,57.0
+2022,Bahrain Grand Prix,RIC,1.0,MEDIUM,1.0,17.0
+2022,Bahrain Grand Prix,RIC,2.0,SOFT,18.0,33.0
+2022,Bahrain Grand Prix,RIC,3.0,HARD,34.0,44.0
+2022,Bahrain Grand Prix,RIC,4.0,SOFT,45.0,57.0
+2022,Bahrain Grand Prix,OCO,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,OCO,2.0,MEDIUM,15.0,30.0
+2022,Bahrain Grand Prix,OCO,3.0,HARD,31.0,43.0
+2022,Bahrain Grand Prix,OCO,4.0,SOFT,44.0,57.0
+2022,Bahrain Grand Prix,NOR,1.0,MEDIUM,1.0,24.0
+2022,Bahrain Grand Prix,NOR,2.0,HARD,25.0,41.0
+2022,Bahrain Grand Prix,NOR,3.0,SOFT,42.0,45.0
+2022,Bahrain Grand Prix,NOR,4.0,SOFT,46.0,57.0
+2022,Bahrain Grand Prix,HAM,1.0,SOFT,1.0,11.0
+2022,Bahrain Grand Prix,HAM,2.0,HARD,12.0,27.0
+2022,Bahrain Grand Prix,HAM,3.0,MEDIUM,28.0,44.0
+2022,Bahrain Grand Prix,HAM,4.0,SOFT,45.0,57.0
+2022,Bahrain Grand Prix,MSC,1.0,SOFT,1.0,12.0
+2022,Bahrain Grand Prix,MSC,2.0,MEDIUM,13.0,35.0
+2022,Bahrain Grand Prix,MSC,3.0,SOFT,36.0,57.0
+2022,Bahrain Grand Prix,SAI,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,SAI,2.0,SOFT,15.0,33.0
+2022,Bahrain Grand Prix,SAI,3.0,MEDIUM,34.0,44.0
+2022,Bahrain Grand Prix,SAI,4.0,SOFT,45.0,57.0
+2022,Bahrain Grand Prix,LAT,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,LAT,2.0,SOFT,15.0,32.0
+2022,Bahrain Grand Prix,LAT,3.0,MEDIUM,33.0,45.0
+2022,Bahrain Grand Prix,LAT,4.0,SOFT,46.0,57.0
+2022,Bahrain Grand Prix,RUS,1.0,SOFT,1.0,15.0
+2022,Bahrain Grand Prix,RUS,2.0,HARD,16.0,33.0
+2022,Bahrain Grand Prix,RUS,3.0,MEDIUM,34.0,45.0
+2022,Bahrain Grand Prix,RUS,4.0,SOFT,46.0,57.0
+2022,Bahrain Grand Prix,BOT,1.0,SOFT,1.0,14.0
+2022,Bahrain Grand Prix,BOT,2.0,MEDIUM,15.0,36.0
+2022,Bahrain Grand Prix,BOT,3.0,MEDIUM,37.0,45.0
+2022,Bahrain Grand Prix,BOT,4.0,SOFT,46.0,57.0
+2022,Saudi Arabian Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,VER,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,GAS,1.0,MEDIUM,1.0,15.0
+2022,Saudi Arabian Grand Prix,GAS,2.0,HARD,16.0,50.0
+2022,Saudi Arabian Grand Prix,PER,1.0,MEDIUM,1.0,15.0
+2022,Saudi Arabian Grand Prix,PER,2.0,HARD,16.0,50.0
+2022,Saudi Arabian Grand Prix,ALO,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,ALO,2.0,HARD,17.0,36.0
+2022,Saudi Arabian Grand Prix,LEC,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,LEC,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,STR,1.0,MEDIUM,1.0,13.0
+2022,Saudi Arabian Grand Prix,STR,2.0,HARD,14.0,49.0
+2022,Saudi Arabian Grand Prix,MAG,1.0,HARD,1.0,37.0
+2022,Saudi Arabian Grand Prix,MAG,2.0,MEDIUM,38.0,50.0
+2022,Saudi Arabian Grand Prix,ALB,1.0,MEDIUM,1.0,13.0
+2022,Saudi Arabian Grand Prix,ALB,2.0,HARD,14.0,48.0
+2022,Saudi Arabian Grand Prix,ZHO,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,ZHO,2.0,HARD,17.0,27.0
+2022,Saudi Arabian Grand Prix,ZHO,3.0,HARD,28.0,50.0
+2022,Saudi Arabian Grand Prix,HUL,1.0,HARD,1.0,37.0
+2022,Saudi Arabian Grand Prix,HUL,2.0,MEDIUM,38.0,50.0
+2022,Saudi Arabian Grand Prix,RIC,1.0,MEDIUM,1.0,8.0
+2022,Saudi Arabian Grand Prix,RIC,2.0,HARD,9.0,36.0
+2022,Saudi Arabian Grand Prix,OCO,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,OCO,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,NOR,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,NOR,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,HAM,1.0,HARD,1.0,40.0
+2022,Saudi Arabian Grand Prix,HAM,2.0,MEDIUM,41.0,50.0
+2022,Saudi Arabian Grand Prix,SAI,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,SAI,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,LAT,1.0,MEDIUM,1.0,15.0
+2022,Saudi Arabian Grand Prix,RUS,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,RUS,2.0,HARD,17.0,50.0
+2022,Saudi Arabian Grand Prix,BOT,1.0,MEDIUM,1.0,16.0
+2022,Saudi Arabian Grand Prix,BOT,2.0,HARD,17.0,35.0
+2022,Saudi Arabian Grand Prix,BOT,3.0,MEDIUM,36.0,36.0
+2022,Australian Grand Prix,VER,1.0,MEDIUM,1.0,18.0
+2022,Australian Grand Prix,VER,2.0,HARD,19.0,39.0
+2022,Australian Grand Prix,GAS,1.0,MEDIUM,1.0,21.0
+2022,Australian Grand Prix,GAS,2.0,HARD,22.0,58.0
+2022,Australian Grand Prix,PER,1.0,MEDIUM,1.0,20.0
+2022,Australian Grand Prix,PER,2.0,HARD,21.0,58.0
+2022,Australian Grand Prix,ALO,1.0,HARD,1.0,39.0
+2022,Australian Grand Prix,ALO,2.0,MEDIUM,40.0,53.0
+2022,Australian Grand Prix,ALO,3.0,MEDIUM,54.0,57.0
+2022,Australian Grand Prix,LEC,1.0,MEDIUM,1.0,22.0
+2022,Australian Grand Prix,LEC,2.0,HARD,23.0,58.0
+2022,Australian Grand Prix,STR,1.0,HARD,1.0,3.0
+2022,Australian Grand Prix,STR,2.0,MEDIUM,4.0,4.0
+2022,Australian Grand Prix,STR,3.0,HARD,5.0,23.0
+2022,Australian Grand Prix,STR,4.0,HARD,24.0,58.0
+2022,Australian Grand Prix,MAG,1.0,HARD,1.0,39.0
+2022,Australian Grand Prix,MAG,2.0,MEDIUM,40.0,57.0
+2022,Australian Grand Prix,TSU,1.0,MEDIUM,1.0,18.0
+2022,Australian Grand Prix,TSU,2.0,HARD,19.0,57.0
+2022,Australian Grand Prix,ALB,1.0,HARD,1.0,57.0
+2022,Australian Grand Prix,ALB,2.0,SOFT,58.0,58.0
+2022,Australian Grand Prix,ZHO,1.0,MEDIUM,1.0,21.0
+2022,Australian Grand Prix,ZHO,2.0,HARD,22.0,58.0
+2022,Australian Grand Prix,RIC,1.0,MEDIUM,1.0,21.0
+2022,Australian Grand Prix,RIC,2.0,HARD,22.0,58.0
+2022,Australian Grand Prix,OCO,1.0,MEDIUM,1.0,17.0
+2022,Australian Grand Prix,OCO,2.0,HARD,18.0,58.0
+2022,Australian Grand Prix,NOR,1.0,MEDIUM,1.0,20.0
+2022,Australian Grand Prix,NOR,2.0,HARD,21.0,58.0
+2022,Australian Grand Prix,HAM,1.0,MEDIUM,1.0,22.0
+2022,Australian Grand Prix,HAM,2.0,HARD,23.0,58.0
+2022,Australian Grand Prix,MSC,1.0,MEDIUM,1.0,14.0
+2022,Australian Grand Prix,MSC,2.0,HARD,15.0,57.0
+2022,Australian Grand Prix,VET,1.0,HARD,1.0,23.0
+2022,Australian Grand Prix,SAI,1.0,HARD,1.0,2.0
+2022,Australian Grand Prix,LAT,1.0,MEDIUM,1.0,13.0
+2022,Australian Grand Prix,LAT,2.0,HARD,14.0,23.0
+2022,Australian Grand Prix,LAT,3.0,HARD,24.0,57.0
+2022,Australian Grand Prix,RUS,1.0,MEDIUM,1.0,23.0
+2022,Australian Grand Prix,RUS,2.0,HARD,24.0,58.0
+2022,Australian Grand Prix,BOT,1.0,MEDIUM,1.0,22.0
+2022,Australian Grand Prix,BOT,2.0,HARD,23.0,58.0
+2022,Emilia Romagna Grand Prix,VER,1.0,INTERMEDIATE,1.0,19.0
+2022,Emilia Romagna Grand Prix,VER,2.0,MEDIUM,20.0,51.0
+2022,Emilia Romagna Grand Prix,VER,3.0,SOFT,52.0,63.0
+2022,Emilia Romagna Grand Prix,PER,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,PER,2.0,MEDIUM,19.0,50.0
+2022,Emilia Romagna Grand Prix,PER,3.0,SOFT,51.0,63.0
+2022,Emilia Romagna Grand Prix,NOR,1.0,INTERMEDIATE,1.0,19.0
+2022,Emilia Romagna Grand Prix,NOR,2.0,MEDIUM,20.0,63.0
+2022,Emilia Romagna Grand Prix,RUS,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,RUS,2.0,MEDIUM,19.0,63.0
+2022,Emilia Romagna Grand Prix,BOT,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,BOT,2.0,MEDIUM,19.0,63.0
+2022,Emilia Romagna Grand Prix,LEC,1.0,INTERMEDIATE,1.0,19.0
+2022,Emilia Romagna Grand Prix,LEC,2.0,MEDIUM,20.0,49.0
+2022,Emilia Romagna Grand Prix,LEC,3.0,SOFT,50.0,53.0
+2022,Emilia Romagna Grand Prix,LEC,4.0,SOFT,54.0,63.0
+2022,Emilia Romagna Grand Prix,TSU,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,TSU,2.0,MEDIUM,19.0,63.0
+2022,Emilia Romagna Grand Prix,VET,1.0,INTERMEDIATE,1.0,17.0
+2022,Emilia Romagna Grand Prix,VET,2.0,MEDIUM,18.0,63.0
+2022,Emilia Romagna Grand Prix,MAG,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,MAG,2.0,MEDIUM,19.0,63.0
+2022,Emilia Romagna Grand Prix,STR,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,STR,2.0,MEDIUM,19.0,62.0
+2022,Emilia Romagna Grand Prix,ALB,1.0,INTERMEDIATE,1.0,17.0
+2022,Emilia Romagna Grand Prix,ALB,2.0,MEDIUM,18.0,62.0
+2022,Emilia Romagna Grand Prix,GAS,1.0,INTERMEDIATE,1.0,17.0
+2022,Emilia Romagna Grand Prix,GAS,2.0,MEDIUM,18.0,62.0
+2022,Emilia Romagna Grand Prix,HAM,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,HAM,2.0,MEDIUM,19.0,62.0
+2022,Emilia Romagna Grand Prix,OCO,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,OCO,2.0,MEDIUM,19.0,62.0
+2022,Emilia Romagna Grand Prix,ZHO,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,ZHO,2.0,MEDIUM,19.0,62.0
+2022,Emilia Romagna Grand Prix,LAT,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,LAT,2.0,MEDIUM,19.0,62.0
+2022,Emilia Romagna Grand Prix,MSC,1.0,INTERMEDIATE,1.0,18.0
+2022,Emilia Romagna Grand Prix,MSC,2.0,MEDIUM,19.0,52.0
+2022,Emilia Romagna Grand Prix,MSC,3.0,SOFT,53.0,62.0
+2022,Emilia Romagna Grand Prix,RIC,1.0,INTERMEDIATE,1.0,2.0
+2022,Emilia Romagna Grand Prix,RIC,2.0,INTERMEDIATE,3.0,16.0
+2022,Emilia Romagna Grand Prix,RIC,3.0,MEDIUM,17.0,30.0
+2022,Emilia Romagna Grand Prix,RIC,4.0,HARD,31.0,62.0
+2022,Emilia Romagna Grand Prix,ALO,1.0,INTERMEDIATE,1.0,6.0
+2022,Emilia Romagna Grand Prix,SAI,1.0,INTERMEDIATE,1.0,1.0
+2022,Miami Grand Prix,VER,1.0,MEDIUM,1.0,26.0
+2022,Miami Grand Prix,VER,2.0,HARD,27.0,57.0
+2022,Miami Grand Prix,GAS,1.0,MEDIUM,1.0,16.0
+2022,Miami Grand Prix,GAS,2.0,HARD,17.0,40.0
+2022,Miami Grand Prix,GAS,3.0,SOFT,41.0,45.0
+2022,Miami Grand Prix,PER,1.0,MEDIUM,1.0,27.0
+2022,Miami Grand Prix,PER,2.0,HARD,28.0,41.0
+2022,Miami Grand Prix,PER,3.0,MEDIUM,42.0,57.0
+2022,Miami Grand Prix,ALO,1.0,MEDIUM,1.0,15.0
+2022,Miami Grand Prix,ALO,2.0,HARD,16.0,57.0
+2022,Miami Grand Prix,LEC,1.0,MEDIUM,1.0,24.0
+2022,Miami Grand Prix,LEC,2.0,HARD,25.0,57.0
+2022,Miami Grand Prix,STR,1.0,HARD,1.0,40.0
+2022,Miami Grand Prix,STR,2.0,MEDIUM,41.0,57.0
+2022,Miami Grand Prix,MAG,1.0,MEDIUM,1.0,12.0
+2022,Miami Grand Prix,MAG,2.0,HARD,13.0,42.0
+2022,Miami Grand Prix,MAG,3.0,MEDIUM,43.0,57.0
+2022,Miami Grand Prix,TSU,1.0,MEDIUM,1.0,11.0
+2022,Miami Grand Prix,TSU,2.0,HARD,12.0,41.0
+2022,Miami Grand Prix,TSU,3.0,SOFT,42.0,57.0
+2022,Miami Grand Prix,ALB,1.0,MEDIUM,1.0,16.0
+2022,Miami Grand Prix,ALB,2.0,HARD,17.0,57.0
+2022,Miami Grand Prix,ZHO,1.0,MEDIUM,1.0,6.0
+2022,Miami Grand Prix,RIC,1.0,MEDIUM,1.0,30.0
+2022,Miami Grand Prix,RIC,2.0,HARD,31.0,41.0
+2022,Miami Grand Prix,RIC,3.0,SOFT,42.0,57.0
+2022,Miami Grand Prix,OCO,1.0,HARD,1.0,41.0
+2022,Miami Grand Prix,OCO,2.0,SOFT,42.0,57.0
+2022,Miami Grand Prix,NOR,1.0,MEDIUM,1.0,18.0
+2022,Miami Grand Prix,NOR,2.0,HARD,19.0,40.0
+2022,Miami Grand Prix,HAM,1.0,MEDIUM,1.0,22.0
+2022,Miami Grand Prix,HAM,2.0,HARD,23.0,57.0
+2022,Miami Grand Prix,MSC,1.0,MEDIUM,1.0,14.0
+2022,Miami Grand Prix,MSC,2.0,HARD,15.0,54.0
+2022,Miami Grand Prix,MSC,3.0,MEDIUM,55.0,57.0
+2022,Miami Grand Prix,VET,1.0,HARD,1.0,41.0
+2022,Miami Grand Prix,VET,2.0,MEDIUM,42.0,54.0
+2022,Miami Grand Prix,SAI,1.0,MEDIUM,1.0,27.0
+2022,Miami Grand Prix,SAI,2.0,HARD,28.0,57.0
+2022,Miami Grand Prix,LAT,1.0,HARD,1.0,34.0
+2022,Miami Grand Prix,LAT,2.0,MEDIUM,35.0,57.0
+2022,Miami Grand Prix,RUS,1.0,HARD,1.0,40.0
+2022,Miami Grand Prix,RUS,2.0,MEDIUM,41.0,57.0
+2022,Miami Grand Prix,BOT,1.0,MEDIUM,1.0,26.0
+2022,Miami Grand Prix,BOT,2.0,HARD,27.0,57.0
+2022,Spanish Grand Prix,VER,1.0,SOFT,1.0,13.0
+2022,Spanish Grand Prix,VER,2.0,MEDIUM,14.0,28.0
+2022,Spanish Grand Prix,VER,3.0,SOFT,29.0,44.0
+2022,Spanish Grand Prix,VER,4.0,MEDIUM,45.0,66.0
+2022,Spanish Grand Prix,PER,1.0,SOFT,1.0,17.0
+2022,Spanish Grand Prix,PER,2.0,MEDIUM,18.0,37.0
+2022,Spanish Grand Prix,PER,3.0,MEDIUM,38.0,53.0
+2022,Spanish Grand Prix,PER,4.0,SOFT,54.0,66.0
+2022,Spanish Grand Prix,RUS,1.0,SOFT,1.0,13.0
+2022,Spanish Grand Prix,RUS,2.0,MEDIUM,14.0,36.0
+2022,Spanish Grand Prix,RUS,3.0,MEDIUM,37.0,51.0
+2022,Spanish Grand Prix,RUS,4.0,SOFT,52.0,66.0
+2022,Spanish Grand Prix,SAI,1.0,SOFT,1.0,10.0
+2022,Spanish Grand Prix,SAI,2.0,MEDIUM,11.0,31.0
+2022,Spanish Grand Prix,SAI,3.0,MEDIUM,32.0,45.0
+2022,Spanish Grand Prix,SAI,4.0,SOFT,46.0,66.0
+2022,Spanish Grand Prix,HAM,1.0,MEDIUM,1.0,1.0
+2022,Spanish Grand Prix,HAM,2.0,SOFT,2.0,22.0
+2022,Spanish Grand Prix,HAM,3.0,MEDIUM,23.0,48.0
+2022,Spanish Grand Prix,HAM,4.0,SOFT,49.0,66.0
+2022,Spanish Grand Prix,BOT,1.0,SOFT,1.0,14.0
+2022,Spanish Grand Prix,BOT,2.0,MEDIUM,15.0,34.0
+2022,Spanish Grand Prix,BOT,3.0,MEDIUM,35.0,66.0
+2022,Spanish Grand Prix,OCO,1.0,SOFT,1.0,13.0
+2022,Spanish Grand Prix,OCO,2.0,MEDIUM,14.0,35.0
+2022,Spanish Grand Prix,OCO,3.0,SOFT,36.0,52.0
+2022,Spanish Grand Prix,OCO,4.0,SOFT,53.0,66.0
+2022,Spanish Grand Prix,NOR,1.0,SOFT,1.0,12.0
+2022,Spanish Grand Prix,NOR,2.0,MEDIUM,13.0,33.0
+2022,Spanish Grand Prix,NOR,3.0,SOFT,34.0,51.0
+2022,Spanish Grand Prix,NOR,4.0,SOFT,52.0,66.0
+2022,Spanish Grand Prix,ALO,1.0,SOFT,1.0,10.0
+2022,Spanish Grand Prix,ALO,2.0,MEDIUM,11.0,31.0
+2022,Spanish Grand Prix,ALO,3.0,SOFT,32.0,53.0
+2022,Spanish Grand Prix,ALO,4.0,SOFT,54.0,65.0
+2022,Spanish Grand Prix,TSU,1.0,SOFT,1.0,11.0
+2022,Spanish Grand Prix,TSU,2.0,MEDIUM,12.0,32.0
+2022,Spanish Grand Prix,TSU,3.0,SOFT,33.0,52.0
+2022,Spanish Grand Prix,TSU,4.0,SOFT,53.0,65.0
+2022,Spanish Grand Prix,VET,1.0,SOFT,1.0,21.0
+2022,Spanish Grand Prix,VET,2.0,SOFT,22.0,42.0
+2022,Spanish Grand Prix,VET,3.0,MEDIUM,43.0,65.0
+2022,Spanish Grand Prix,RIC,1.0,SOFT,1.0,11.0
+2022,Spanish Grand Prix,RIC,2.0,SOFT,12.0,31.0
+2022,Spanish Grand Prix,RIC,3.0,MEDIUM,32.0,48.0
+2022,Spanish Grand Prix,RIC,4.0,SOFT,49.0,65.0
+2022,Spanish Grand Prix,GAS,1.0,SOFT,1.0,10.0
+2022,Spanish Grand Prix,GAS,2.0,MEDIUM,11.0,29.0
+2022,Spanish Grand Prix,GAS,3.0,SOFT,30.0,46.0
+2022,Spanish Grand Prix,GAS,4.0,SOFT,47.0,65.0
+2022,Spanish Grand Prix,MSC,1.0,SOFT,1.0,12.0
+2022,Spanish Grand Prix,MSC,2.0,SOFT,13.0,30.0
+2022,Spanish Grand Prix,MSC,3.0,MEDIUM,31.0,65.0
+2022,Spanish Grand Prix,STR,1.0,SOFT,1.0,14.0
+2022,Spanish Grand Prix,STR,2.0,SOFT,15.0,27.0
+2022,Spanish Grand Prix,STR,3.0,MEDIUM,28.0,46.0
+2022,Spanish Grand Prix,STR,4.0,SOFT,47.0,65.0
+2022,Spanish Grand Prix,LAT,1.0,SOFT,1.0,12.0
+2022,Spanish Grand Prix,LAT,2.0,MEDIUM,13.0,26.0
+2022,Spanish Grand Prix,LAT,3.0,SOFT,27.0,50.0
+2022,Spanish Grand Prix,LAT,4.0,SOFT,51.0,64.0
+2022,Spanish Grand Prix,MAG,1.0,SOFT,1.0,1.0
+2022,Spanish Grand Prix,MAG,2.0,MEDIUM,2.0,29.0
+2022,Spanish Grand Prix,MAG,3.0,HARD,30.0,64.0
+2022,Spanish Grand Prix,ALB,1.0,SOFT,1.0,11.0
+2022,Spanish Grand Prix,ALB,2.0,MEDIUM,12.0,25.0
+2022,Spanish Grand Prix,ALB,3.0,SOFT,26.0,45.0
+2022,Spanish Grand Prix,ALB,4.0,MEDIUM,46.0,54.0
+2022,Spanish Grand Prix,ALB,5.0,SOFT,55.0,64.0
+2022,Spanish Grand Prix,ZHO,1.0,SOFT,1.0,10.0
+2022,Spanish Grand Prix,ZHO,2.0,MEDIUM,11.0,28.0
+2022,Spanish Grand Prix,LEC,1.0,SOFT,1.0,21.0
+2022,Spanish Grand Prix,LEC,2.0,MEDIUM,22.0,27.0
+2022,Monaco Grand Prix,VER,1.0,WET,1.0,18.0
+2022,Monaco Grand Prix,VER,2.0,INTERMEDIATE,19.0,22.0
+2022,Monaco Grand Prix,VER,3.0,HARD,23.0,30.0
+2022,Monaco Grand Prix,VER,4.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,GAS,1.0,INTERMEDIATE,1.0,1.0
+2022,Monaco Grand Prix,GAS,2.0,INTERMEDIATE,2.0,22.0
+2022,Monaco Grand Prix,GAS,3.0,HARD,23.0,30.0
+2022,Monaco Grand Prix,GAS,4.0,HARD,31.0,64.0
+2022,Monaco Grand Prix,PER,1.0,WET,1.0,16.0
+2022,Monaco Grand Prix,PER,2.0,INTERMEDIATE,17.0,22.0
+2022,Monaco Grand Prix,PER,3.0,HARD,23.0,30.0
+2022,Monaco Grand Prix,PER,4.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,ALO,1.0,WET,1.0,21.0
+2022,Monaco Grand Prix,ALO,2.0,HARD,22.0,30.0
+2022,Monaco Grand Prix,ALO,3.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,LEC,1.0,WET,1.0,18.0
+2022,Monaco Grand Prix,LEC,2.0,INTERMEDIATE,19.0,21.0
+2022,Monaco Grand Prix,LEC,3.0,HARD,22.0,30.0
+2022,Monaco Grand Prix,LEC,4.0,HARD,31.0,64.0
+2022,Monaco Grand Prix,STR,1.0,WET,1.0,1.0
+2022,Monaco Grand Prix,STR,2.0,WET,2.0,2.0
+2022,Monaco Grand Prix,STR,3.0,INTERMEDIATE,3.0,24.0
+2022,Monaco Grand Prix,STR,4.0,HARD,25.0,29.0
+2022,Monaco Grand Prix,STR,5.0,None,30.0,64.0
+2022,Monaco Grand Prix,MAG,1.0,WET,1.0,20.0
+2022,Monaco Grand Prix,TSU,1.0,WET,1.0,6.0
+2022,Monaco Grand Prix,TSU,2.0,INTERMEDIATE,7.0,21.0
+2022,Monaco Grand Prix,TSU,3.0,HARD,22.0,29.0
+2022,Monaco Grand Prix,TSU,4.0,MEDIUM,30.0,56.0
+2022,Monaco Grand Prix,TSU,5.0,SOFT,57.0,63.0
+2022,Monaco Grand Prix,ALB,1.0,WET,1.0,18.0
+2022,Monaco Grand Prix,ALB,2.0,HARD,19.0,22.0
+2022,Monaco Grand Prix,ALB,3.0,MEDIUM,23.0,29.0
+2022,Monaco Grand Prix,ALB,4.0,MEDIUM,30.0,49.0
+2022,Monaco Grand Prix,ZHO,1.0,WET,1.0,19.0
+2022,Monaco Grand Prix,ZHO,2.0,HARD,20.0,29.0
+2022,Monaco Grand Prix,ZHO,3.0,MEDIUM,30.0,63.0
+2022,Monaco Grand Prix,RIC,1.0,WET,1.0,19.0
+2022,Monaco Grand Prix,RIC,2.0,HARD,20.0,30.0
+2022,Monaco Grand Prix,RIC,3.0,HARD,31.0,64.0
+2022,Monaco Grand Prix,OCO,1.0,WET,1.0,21.0
+2022,Monaco Grand Prix,OCO,2.0,HARD,22.0,30.0
+2022,Monaco Grand Prix,OCO,3.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,NOR,1.0,WET,1.0,17.0
+2022,Monaco Grand Prix,NOR,2.0,INTERMEDIATE,18.0,22.0
+2022,Monaco Grand Prix,NOR,3.0,HARD,23.0,30.0
+2022,Monaco Grand Prix,NOR,4.0,HARD,31.0,51.0
+2022,Monaco Grand Prix,NOR,5.0,MEDIUM,52.0,64.0
+2022,Monaco Grand Prix,HAM,1.0,WET,1.0,15.0
+2022,Monaco Grand Prix,HAM,2.0,INTERMEDIATE,16.0,22.0
+2022,Monaco Grand Prix,HAM,3.0,HARD,23.0,30.0
+2022,Monaco Grand Prix,HAM,4.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,MSC,1.0,WET,1.0,4.0
+2022,Monaco Grand Prix,MSC,2.0,INTERMEDIATE,5.0,17.0
+2022,Monaco Grand Prix,MSC,3.0,HARD,18.0,25.0
+2022,Monaco Grand Prix,VET,1.0,WET,1.0,6.0
+2022,Monaco Grand Prix,VET,2.0,INTERMEDIATE,7.0,23.0
+2022,Monaco Grand Prix,VET,3.0,HARD,24.0,30.0
+2022,Monaco Grand Prix,VET,4.0,HARD,31.0,64.0
+2022,Monaco Grand Prix,SAI,1.0,WET,1.0,21.0
+2022,Monaco Grand Prix,SAI,2.0,HARD,22.0,30.0
+2022,Monaco Grand Prix,SAI,3.0,HARD,31.0,64.0
+2022,Monaco Grand Prix,LAT,1.0,WET,1.0,1.0
+2022,Monaco Grand Prix,LAT,2.0,INTERMEDIATE,2.0,2.0
+2022,Monaco Grand Prix,LAT,3.0,HARD,3.0,22.0
+2022,Monaco Grand Prix,LAT,4.0,MEDIUM,23.0,63.0
+2022,Monaco Grand Prix,RUS,1.0,WET,1.0,21.0
+2022,Monaco Grand Prix,RUS,2.0,HARD,22.0,30.0
+2022,Monaco Grand Prix,RUS,3.0,MEDIUM,31.0,64.0
+2022,Monaco Grand Prix,BOT,1.0,WET,1.0,20.0
+2022,Monaco Grand Prix,BOT,2.0,HARD,21.0,30.0
+2022,Monaco Grand Prix,BOT,3.0,HARD,31.0,64.0
+2022,Azerbaijan Grand Prix,VER,1.0,MEDIUM,1.0,18.0
+2022,Azerbaijan Grand Prix,VER,2.0,HARD,19.0,33.0
+2022,Azerbaijan Grand Prix,VER,3.0,HARD,34.0,51.0
+2022,Azerbaijan Grand Prix,GAS,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,GAS,2.0,HARD,10.0,51.0
+2022,Azerbaijan Grand Prix,PER,1.0,MEDIUM,1.0,16.0
+2022,Azerbaijan Grand Prix,PER,2.0,HARD,17.0,33.0
+2022,Azerbaijan Grand Prix,PER,3.0,HARD,34.0,51.0
+2022,Azerbaijan Grand Prix,ALO,1.0,MEDIUM,1.0,18.0
+2022,Azerbaijan Grand Prix,ALO,2.0,HARD,19.0,51.0
+2022,Azerbaijan Grand Prix,LEC,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,LEC,2.0,HARD,10.0,21.0
+2022,Azerbaijan Grand Prix,STR,1.0,HARD,1.0,30.0
+2022,Azerbaijan Grand Prix,STR,2.0,MEDIUM,31.0,46.0
+2022,Azerbaijan Grand Prix,MAG,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,MAG,2.0,HARD,10.0,32.0
+2022,Azerbaijan Grand Prix,TSU,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,TSU,2.0,HARD,10.0,38.0
+2022,Azerbaijan Grand Prix,TSU,3.0,SOFT,39.0,50.0
+2022,Azerbaijan Grand Prix,ALB,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,ALB,2.0,HARD,10.0,29.0
+2022,Azerbaijan Grand Prix,ALB,3.0,HARD,30.0,50.0
+2022,Azerbaijan Grand Prix,ZHO,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,ZHO,2.0,HARD,10.0,23.0
+2022,Azerbaijan Grand Prix,RIC,1.0,HARD,1.0,33.0
+2022,Azerbaijan Grand Prix,RIC,2.0,MEDIUM,34.0,51.0
+2022,Azerbaijan Grand Prix,OCO,1.0,HARD,1.0,33.0
+2022,Azerbaijan Grand Prix,OCO,2.0,MEDIUM,34.0,51.0
+2022,Azerbaijan Grand Prix,NOR,1.0,MEDIUM,1.0,20.0
+2022,Azerbaijan Grand Prix,NOR,2.0,HARD,21.0,51.0
+2022,Azerbaijan Grand Prix,HAM,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,HAM,2.0,HARD,10.0,33.0
+2022,Azerbaijan Grand Prix,HAM,3.0,HARD,34.0,51.0
+2022,Azerbaijan Grand Prix,MSC,1.0,HARD,1.0,9.0
+2022,Azerbaijan Grand Prix,MSC,2.0,MEDIUM,10.0,23.0
+2022,Azerbaijan Grand Prix,MSC,3.0,HARD,24.0,50.0
+2022,Azerbaijan Grand Prix,VET,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,VET,2.0,HARD,10.0,51.0
+2022,Azerbaijan Grand Prix,SAI,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,LAT,1.0,MEDIUM,1.0,3.0
+2022,Azerbaijan Grand Prix,LAT,2.0,MEDIUM,4.0,17.0
+2022,Azerbaijan Grand Prix,LAT,3.0,HARD,18.0,50.0
+2022,Azerbaijan Grand Prix,RUS,1.0,MEDIUM,1.0,9.0
+2022,Azerbaijan Grand Prix,RUS,2.0,HARD,10.0,33.0
+2022,Azerbaijan Grand Prix,RUS,3.0,HARD,34.0,51.0
+2022,Azerbaijan Grand Prix,BOT,1.0,HARD,1.0,33.0
+2022,Azerbaijan Grand Prix,BOT,2.0,MEDIUM,34.0,50.0
+2022,Canadian Grand Prix,VER,1.0,MEDIUM,1.0,9.0
+2022,Canadian Grand Prix,VER,2.0,HARD,10.0,43.0
+2022,Canadian Grand Prix,VER,3.0,HARD,44.0,70.0
+2022,Canadian Grand Prix,GAS,1.0,MEDIUM,1.0,5.0
+2022,Canadian Grand Prix,GAS,2.0,HARD,6.0,36.0
+2022,Canadian Grand Prix,GAS,3.0,HARD,37.0,70.0
+2022,Canadian Grand Prix,PER,1.0,HARD,1.0,8.0
+2022,Canadian Grand Prix,ALO,1.0,MEDIUM,1.0,28.0
+2022,Canadian Grand Prix,ALO,2.0,HARD,29.0,49.0
+2022,Canadian Grand Prix,ALO,3.0,MEDIUM,50.0,70.0
+2022,Canadian Grand Prix,LEC,1.0,HARD,1.0,41.0
+2022,Canadian Grand Prix,LEC,2.0,MEDIUM,42.0,70.0
+2022,Canadian Grand Prix,STR,1.0,HARD,1.0,47.0
+2022,Canadian Grand Prix,STR,2.0,MEDIUM,48.0,70.0
+2022,Canadian Grand Prix,MAG,1.0,MEDIUM,1.0,7.0
+2022,Canadian Grand Prix,MAG,2.0,HARD,8.0,70.0
+2022,Canadian Grand Prix,TSU,1.0,MEDIUM,1.0,9.0
+2022,Canadian Grand Prix,TSU,2.0,HARD,10.0,47.0
+2022,Canadian Grand Prix,ALB,1.0,MEDIUM,1.0,18.0
+2022,Canadian Grand Prix,ALB,2.0,HARD,19.0,48.0
+2022,Canadian Grand Prix,ALB,3.0,HARD,49.0,70.0
+2022,Canadian Grand Prix,ZHO,1.0,MEDIUM,1.0,19.0
+2022,Canadian Grand Prix,ZHO,2.0,HARD,20.0,49.0
+2022,Canadian Grand Prix,ZHO,3.0,HARD,50.0,70.0
+2022,Canadian Grand Prix,RIC,1.0,MEDIUM,1.0,19.0
+2022,Canadian Grand Prix,RIC,2.0,HARD,20.0,49.0
+2022,Canadian Grand Prix,RIC,3.0,HARD,50.0,70.0
+2022,Canadian Grand Prix,OCO,1.0,MEDIUM,1.0,19.0
+2022,Canadian Grand Prix,OCO,2.0,HARD,20.0,49.0
+2022,Canadian Grand Prix,OCO,3.0,MEDIUM,50.0,70.0
+2022,Canadian Grand Prix,NOR,1.0,HARD,1.0,19.0
+2022,Canadian Grand Prix,NOR,2.0,HARD,20.0,42.0
+2022,Canadian Grand Prix,NOR,3.0,MEDIUM,43.0,70.0
+2022,Canadian Grand Prix,HAM,1.0,MEDIUM,1.0,9.0
+2022,Canadian Grand Prix,HAM,2.0,HARD,10.0,44.0
+2022,Canadian Grand Prix,HAM,3.0,HARD,45.0,70.0
+2022,Canadian Grand Prix,MSC,1.0,MEDIUM,1.0,19.0
+2022,Canadian Grand Prix,VET,1.0,MEDIUM,1.0,5.0
+2022,Canadian Grand Prix,VET,2.0,HARD,6.0,19.0
+2022,Canadian Grand Prix,VET,3.0,HARD,20.0,70.0
+2022,Canadian Grand Prix,SAI,1.0,MEDIUM,1.0,20.0
+2022,Canadian Grand Prix,SAI,2.0,HARD,21.0,49.0
+2022,Canadian Grand Prix,SAI,3.0,HARD,50.0,70.0
+2022,Canadian Grand Prix,LAT,1.0,MEDIUM,1.0,9.0
+2022,Canadian Grand Prix,LAT,2.0,HARD,10.0,37.0
+2022,Canadian Grand Prix,LAT,3.0,HARD,38.0,70.0
+2022,Canadian Grand Prix,RUS,1.0,MEDIUM,1.0,19.0
+2022,Canadian Grand Prix,RUS,2.0,HARD,20.0,45.0
+2022,Canadian Grand Prix,RUS,3.0,HARD,46.0,70.0
+2022,Canadian Grand Prix,BOT,1.0,HARD,1.0,49.0
+2022,Canadian Grand Prix,BOT,2.0,MEDIUM,50.0,70.0
+2022,British Grand Prix,VER,1.0,SOFT,1.0,1.0
+2022,British Grand Prix,VER,2.0,MEDIUM,2.0,12.0
+2022,British Grand Prix,VER,3.0,MEDIUM,13.0,23.0
+2022,British Grand Prix,VER,4.0,HARD,24.0,39.0
+2022,British Grand Prix,VER,5.0,SOFT,40.0,52.0
+2022,British Grand Prix,GAS,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,GAS,2.0,SOFT,2.0,16.0
+2022,British Grand Prix,GAS,3.0,HARD,17.0,26.0
+2022,British Grand Prix,PER,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,PER,2.0,MEDIUM,2.0,5.0
+2022,British Grand Prix,PER,3.0,MEDIUM,6.0,39.0
+2022,British Grand Prix,PER,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,ALO,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,ALO,2.0,MEDIUM,2.0,33.0
+2022,British Grand Prix,ALO,3.0,HARD,34.0,39.0
+2022,British Grand Prix,ALO,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,LEC,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,LEC,2.0,MEDIUM,2.0,25.0
+2022,British Grand Prix,LEC,3.0,HARD,26.0,52.0
+2022,British Grand Prix,STR,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,STR,2.0,MEDIUM,2.0,15.0
+2022,British Grand Prix,STR,3.0,HARD,16.0,40.0
+2022,British Grand Prix,STR,4.0,MEDIUM,41.0,52.0
+2022,British Grand Prix,MAG,1.0,SOFT,1.0,1.0
+2022,British Grand Prix,MAG,2.0,MEDIUM,2.0,22.0
+2022,British Grand Prix,MAG,3.0,MEDIUM,23.0,52.0
+2022,British Grand Prix,TSU,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,TSU,2.0,SOFT,2.0,18.0
+2022,British Grand Prix,TSU,3.0,HARD,19.0,38.0
+2022,British Grand Prix,TSU,4.0,SOFT,39.0,52.0
+2022,British Grand Prix,ALB,1.0,SOFT,1.0,1.0
+2022,British Grand Prix,ZHO,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,RIC,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,RIC,2.0,MEDIUM,2.0,20.0
+2022,British Grand Prix,RIC,3.0,HARD,21.0,32.0
+2022,British Grand Prix,RIC,4.0,SOFT,33.0,38.0
+2022,British Grand Prix,RIC,5.0,SOFT,39.0,52.0
+2022,British Grand Prix,OCO,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,OCO,2.0,SOFT,2.0,22.0
+2022,British Grand Prix,OCO,3.0,HARD,23.0,38.0
+2022,British Grand Prix,NOR,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,NOR,2.0,MEDIUM,2.0,34.0
+2022,British Grand Prix,NOR,3.0,HARD,35.0,40.0
+2022,British Grand Prix,NOR,4.0,SOFT,41.0,52.0
+2022,British Grand Prix,HAM,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,HAM,2.0,MEDIUM,2.0,33.0
+2022,British Grand Prix,HAM,3.0,HARD,34.0,39.0
+2022,British Grand Prix,HAM,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,MSC,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,MSC,2.0,MEDIUM,2.0,19.0
+2022,British Grand Prix,MSC,3.0,HARD,20.0,39.0
+2022,British Grand Prix,MSC,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,VET,1.0,SOFT,1.0,1.0
+2022,British Grand Prix,VET,2.0,SOFT,2.0,6.0
+2022,British Grand Prix,VET,3.0,MEDIUM,7.0,39.0
+2022,British Grand Prix,VET,4.0,MEDIUM,40.0,52.0
+2022,British Grand Prix,SAI,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,SAI,2.0,MEDIUM,2.0,20.0
+2022,British Grand Prix,SAI,3.0,HARD,21.0,39.0
+2022,British Grand Prix,SAI,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,LAT,1.0,SOFT,1.0,1.0
+2022,British Grand Prix,LAT,2.0,SOFT,2.0,19.0
+2022,British Grand Prix,LAT,3.0,MEDIUM,20.0,39.0
+2022,British Grand Prix,LAT,4.0,SOFT,40.0,52.0
+2022,British Grand Prix,RUS,1.0,HARD,1.0,1.0
+2022,British Grand Prix,BOT,1.0,MEDIUM,1.0,1.0
+2022,British Grand Prix,BOT,2.0,MEDIUM,2.0,20.0
+2022,Austrian Grand Prix,VER,1.0,MEDIUM,1.0,13.0
+2022,Austrian Grand Prix,VER,2.0,HARD,14.0,36.0
+2022,Austrian Grand Prix,VER,3.0,HARD,37.0,58.0
+2022,Austrian Grand Prix,VER,4.0,MEDIUM,59.0,71.0
+2022,Austrian Grand Prix,GAS,1.0,MEDIUM,1.0,12.0
+2022,Austrian Grand Prix,GAS,2.0,HARD,13.0,40.0
+2022,Austrian Grand Prix,GAS,3.0,None,41.0,70.0
+2022,Austrian Grand Prix,PER,1.0,MEDIUM,1.0,1.0
+2022,Austrian Grand Prix,PER,2.0,HARD,2.0,24.0
+2022,Austrian Grand Prix,ALO,1.0,HARD,1.0,27.0
+2022,Austrian Grand Prix,ALO,2.0,HARD,28.0,57.0
+2022,Austrian Grand Prix,ALO,3.0,MEDIUM,58.0,58.0
+2022,Austrian Grand Prix,ALO,4.0,MEDIUM,59.0,70.0
+2022,Austrian Grand Prix,LEC,1.0,MEDIUM,1.0,26.0
+2022,Austrian Grand Prix,LEC,2.0,HARD,27.0,49.0
+2022,Austrian Grand Prix,LEC,3.0,HARD,50.0,58.0
+2022,Austrian Grand Prix,LEC,4.0,MEDIUM,59.0,71.0
+2022,Austrian Grand Prix,STR,1.0,MEDIUM,1.0,29.0
+2022,Austrian Grand Prix,STR,2.0,HARD,30.0,48.0
+2022,Austrian Grand Prix,STR,3.0,MEDIUM,49.0,70.0
+2022,Austrian Grand Prix,MAG,1.0,MEDIUM,1.0,15.0
+2022,Austrian Grand Prix,MAG,2.0,HARD,16.0,41.0
+2022,Austrian Grand Prix,MAG,3.0,None,42.0,70.0
+2022,Austrian Grand Prix,TSU,1.0,HARD,1.0,26.0
+2022,Austrian Grand Prix,TSU,2.0,MEDIUM,27.0,46.0
+2022,Austrian Grand Prix,TSU,3.0,HARD,47.0,70.0
+2022,Austrian Grand Prix,ALB,1.0,MEDIUM,1.0,11.0
+2022,Austrian Grand Prix,ALB,2.0,HARD,12.0,42.0
+2022,Austrian Grand Prix,ALB,3.0,None,43.0,70.0
+2022,Austrian Grand Prix,ZHO,1.0,HARD,1.0,24.0
+2022,Austrian Grand Prix,ZHO,2.0,HARD,25.0,46.0
+2022,Austrian Grand Prix,ZHO,3.0,MEDIUM,47.0,70.0
+2022,Austrian Grand Prix,RIC,1.0,MEDIUM,1.0,12.0
+2022,Austrian Grand Prix,RIC,2.0,HARD,13.0,44.0
+2022,Austrian Grand Prix,RIC,3.0,None,45.0,70.0
+2022,Austrian Grand Prix,OCO,1.0,MEDIUM,1.0,16.0
+2022,Austrian Grand Prix,OCO,2.0,HARD,17.0,44.0
+2022,Austrian Grand Prix,OCO,3.0,None,45.0,71.0
+2022,Austrian Grand Prix,NOR,1.0,MEDIUM,1.0,14.0
+2022,Austrian Grand Prix,NOR,2.0,HARD,15.0,43.0
+2022,Austrian Grand Prix,NOR,3.0,None,44.0,70.0
+2022,Austrian Grand Prix,HAM,1.0,MEDIUM,1.0,28.0
+2022,Austrian Grand Prix,HAM,2.0,HARD,29.0,51.0
+2022,Austrian Grand Prix,HAM,3.0,MEDIUM,52.0,71.0
+2022,Austrian Grand Prix,MSC,1.0,MEDIUM,1.0,16.0
+2022,Austrian Grand Prix,MSC,2.0,HARD,17.0,43.0
+2022,Austrian Grand Prix,MSC,3.0,None,44.0,70.0
+2022,Austrian Grand Prix,VET,1.0,HARD,1.0,20.0
+2022,Austrian Grand Prix,VET,2.0,MEDIUM,21.0,45.0
+2022,Austrian Grand Prix,VET,3.0,None,46.0,70.0
+2022,Austrian Grand Prix,SAI,1.0,MEDIUM,1.0,27.0
+2022,Austrian Grand Prix,SAI,2.0,HARD,28.0,51.0
+2022,Austrian Grand Prix,SAI,3.0,None,52.0,57.0
+2022,Austrian Grand Prix,LAT,1.0,MEDIUM,1.0,12.0
+2022,Austrian Grand Prix,LAT,2.0,HARD,13.0,35.0
+2022,Austrian Grand Prix,LAT,3.0,None,36.0,48.0
+2022,Austrian Grand Prix,RUS,1.0,MEDIUM,1.0,11.0
+2022,Austrian Grand Prix,RUS,2.0,HARD,12.0,40.0
+2022,Austrian Grand Prix,RUS,3.0,None,41.0,71.0
+2022,Austrian Grand Prix,BOT,1.0,MEDIUM,1.0,6.0
+2022,Austrian Grand Prix,BOT,2.0,HARD,7.0,40.0
+2022,Austrian Grand Prix,BOT,3.0,None,41.0,70.0
+2022,French Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2022,French Grand Prix,VER,2.0,HARD,17.0,53.0
+2022,French Grand Prix,GAS,1.0,HARD,1.0,18.0
+2022,French Grand Prix,GAS,2.0,MEDIUM,19.0,53.0
+2022,French Grand Prix,PER,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,PER,2.0,HARD,19.0,53.0
+2022,French Grand Prix,ALO,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,ALO,2.0,HARD,19.0,53.0
+2022,French Grand Prix,LEC,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,STR,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,STR,2.0,HARD,19.0,53.0
+2022,French Grand Prix,MAG,1.0,MEDIUM,1.0,8.0
+2022,French Grand Prix,MAG,2.0,HARD,9.0,18.0
+2022,French Grand Prix,MAG,3.0,HARD,19.0,38.0
+2022,French Grand Prix,TSU,1.0,MEDIUM,1.0,11.0
+2022,French Grand Prix,TSU,2.0,HARD,12.0,18.0
+2022,French Grand Prix,ALB,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,ALB,2.0,HARD,19.0,53.0
+2022,French Grand Prix,ZHO,1.0,MEDIUM,1.0,9.0
+2022,French Grand Prix,ZHO,2.0,HARD,10.0,22.0
+2022,French Grand Prix,ZHO,3.0,HARD,23.0,48.0
+2022,French Grand Prix,RIC,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,RIC,2.0,HARD,19.0,53.0
+2022,French Grand Prix,OCO,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,OCO,2.0,HARD,19.0,53.0
+2022,French Grand Prix,NOR,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,NOR,2.0,HARD,19.0,53.0
+2022,French Grand Prix,HAM,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,HAM,2.0,HARD,19.0,53.0
+2022,French Grand Prix,MSC,1.0,MEDIUM,1.0,9.0
+2022,French Grand Prix,MSC,2.0,HARD,10.0,18.0
+2022,French Grand Prix,MSC,3.0,HARD,19.0,53.0
+2022,French Grand Prix,VET,1.0,MEDIUM,1.0,19.0
+2022,French Grand Prix,VET,2.0,HARD,20.0,53.0
+2022,French Grand Prix,SAI,1.0,HARD,1.0,18.0
+2022,French Grand Prix,SAI,2.0,MEDIUM,19.0,42.0
+2022,French Grand Prix,SAI,3.0,MEDIUM,43.0,53.0
+2022,French Grand Prix,LAT,1.0,MEDIUM,1.0,19.0
+2022,French Grand Prix,LAT,2.0,HARD,20.0,38.0
+2022,French Grand Prix,LAT,3.0,MEDIUM,39.0,41.0
+2022,French Grand Prix,RUS,1.0,MEDIUM,1.0,18.0
+2022,French Grand Prix,RUS,2.0,HARD,19.0,53.0
+2022,French Grand Prix,BOT,1.0,HARD,1.0,18.0
+2022,French Grand Prix,BOT,2.0,HARD,19.0,36.0
+2022,French Grand Prix,BOT,3.0,MEDIUM,37.0,53.0
+2022,Hungarian Grand Prix,VER,1.0,SOFT,1.0,16.0
+2022,Hungarian Grand Prix,VER,2.0,MEDIUM,17.0,38.0
+2022,Hungarian Grand Prix,VER,3.0,MEDIUM,39.0,70.0
+2022,Hungarian Grand Prix,GAS,1.0,SOFT,1.0,16.0
+2022,Hungarian Grand Prix,GAS,2.0,MEDIUM,17.0,46.0
+2022,Hungarian Grand Prix,GAS,3.0,SOFT,47.0,69.0
+2022,Hungarian Grand Prix,PER,1.0,SOFT,1.0,18.0
+2022,Hungarian Grand Prix,PER,2.0,MEDIUM,19.0,42.0
+2022,Hungarian Grand Prix,PER,3.0,MEDIUM,43.0,70.0
+2022,Hungarian Grand Prix,ALO,1.0,MEDIUM,1.0,21.0
+2022,Hungarian Grand Prix,ALO,2.0,HARD,22.0,69.0
+2022,Hungarian Grand Prix,LEC,1.0,MEDIUM,1.0,21.0
+2022,Hungarian Grand Prix,LEC,2.0,MEDIUM,22.0,39.0
+2022,Hungarian Grand Prix,LEC,3.0,HARD,40.0,54.0
+2022,Hungarian Grand Prix,LEC,4.0,SOFT,55.0,70.0
+2022,Hungarian Grand Prix,STR,1.0,SOFT,1.0,14.0
+2022,Hungarian Grand Prix,STR,2.0,MEDIUM,15.0,46.0
+2022,Hungarian Grand Prix,STR,3.0,SOFT,47.0,69.0
+2022,Hungarian Grand Prix,MAG,1.0,MEDIUM,1.0,6.0
+2022,Hungarian Grand Prix,MAG,2.0,HARD,7.0,35.0
+2022,Hungarian Grand Prix,MAG,3.0,MEDIUM,36.0,67.0
+2022,Hungarian Grand Prix,MAG,4.0,SOFT,68.0,69.0
+2022,Hungarian Grand Prix,TSU,1.0,SOFT,1.0,13.0
+2022,Hungarian Grand Prix,TSU,2.0,MEDIUM,14.0,33.0
+2022,Hungarian Grand Prix,TSU,3.0,SOFT,34.0,51.0
+2022,Hungarian Grand Prix,TSU,4.0,SOFT,52.0,68.0
+2022,Hungarian Grand Prix,ALB,1.0,SOFT,1.0,2.0
+2022,Hungarian Grand Prix,ALB,2.0,MEDIUM,3.0,21.0
+2022,Hungarian Grand Prix,ALB,3.0,MEDIUM,22.0,40.0
+2022,Hungarian Grand Prix,ALB,4.0,SOFT,41.0,69.0
+2022,Hungarian Grand Prix,ZHO,1.0,MEDIUM,1.0,27.0
+2022,Hungarian Grand Prix,ZHO,2.0,HARD,28.0,51.0
+2022,Hungarian Grand Prix,ZHO,3.0,SOFT,52.0,69.0
+2022,Hungarian Grand Prix,RIC,1.0,SOFT,1.0,15.0
+2022,Hungarian Grand Prix,RIC,2.0,MEDIUM,16.0,46.0
+2022,Hungarian Grand Prix,RIC,3.0,HARD,47.0,69.0
+2022,Hungarian Grand Prix,OCO,1.0,MEDIUM,1.0,23.0
+2022,Hungarian Grand Prix,OCO,2.0,HARD,24.0,69.0
+2022,Hungarian Grand Prix,NOR,1.0,SOFT,1.0,14.0
+2022,Hungarian Grand Prix,NOR,2.0,MEDIUM,15.0,42.0
+2022,Hungarian Grand Prix,NOR,3.0,HARD,43.0,70.0
+2022,Hungarian Grand Prix,HAM,1.0,MEDIUM,1.0,19.0
+2022,Hungarian Grand Prix,HAM,2.0,MEDIUM,20.0,51.0
+2022,Hungarian Grand Prix,HAM,3.0,SOFT,52.0,70.0
+2022,Hungarian Grand Prix,MSC,1.0,MEDIUM,1.0,21.0
+2022,Hungarian Grand Prix,MSC,2.0,HARD,22.0,41.0
+2022,Hungarian Grand Prix,MSC,3.0,MEDIUM,42.0,69.0
+2022,Hungarian Grand Prix,VET,1.0,SOFT,1.0,15.0
+2022,Hungarian Grand Prix,VET,2.0,MEDIUM,16.0,46.0
+2022,Hungarian Grand Prix,VET,3.0,MEDIUM,47.0,69.0
+2022,Hungarian Grand Prix,SAI,1.0,MEDIUM,1.0,17.0
+2022,Hungarian Grand Prix,SAI,2.0,MEDIUM,18.0,47.0
+2022,Hungarian Grand Prix,SAI,3.0,SOFT,48.0,70.0
+2022,Hungarian Grand Prix,LAT,1.0,MEDIUM,1.0,18.0
+2022,Hungarian Grand Prix,LAT,2.0,MEDIUM,19.0,39.0
+2022,Hungarian Grand Prix,LAT,3.0,SOFT,40.0,56.0
+2022,Hungarian Grand Prix,LAT,4.0,SOFT,57.0,69.0
+2022,Hungarian Grand Prix,RUS,1.0,SOFT,1.0,16.0
+2022,Hungarian Grand Prix,RUS,2.0,MEDIUM,17.0,39.0
+2022,Hungarian Grand Prix,RUS,3.0,MEDIUM,40.0,70.0
+2022,Hungarian Grand Prix,BOT,1.0,MEDIUM,1.0,26.0
+2022,Hungarian Grand Prix,BOT,2.0,HARD,27.0,66.0
+2022,Belgian Grand Prix,VER,1.0,SOFT,1.0,15.0
+2022,Belgian Grand Prix,VER,2.0,MEDIUM,16.0,30.0
+2022,Belgian Grand Prix,VER,3.0,MEDIUM,31.0,44.0
+2022,Belgian Grand Prix,GAS,1.0,MEDIUM,1.0,10.0
+2022,Belgian Grand Prix,GAS,2.0,HARD,11.0,22.0
+2022,Belgian Grand Prix,GAS,3.0,SOFT,23.0,44.0
+2022,Belgian Grand Prix,PER,1.0,MEDIUM,1.0,14.0
+2022,Belgian Grand Prix,PER,2.0,MEDIUM,15.0,27.0
+2022,Belgian Grand Prix,PER,3.0,HARD,28.0,44.0
+2022,Belgian Grand Prix,ALO,1.0,MEDIUM,1.0,11.0
+2022,Belgian Grand Prix,ALO,2.0,MEDIUM,12.0,25.0
+2022,Belgian Grand Prix,ALO,3.0,HARD,26.0,44.0
+2022,Belgian Grand Prix,LEC,1.0,SOFT,1.0,3.0
+2022,Belgian Grand Prix,LEC,2.0,MEDIUM,4.0,25.0
+2022,Belgian Grand Prix,LEC,3.0,MEDIUM,26.0,42.0
+2022,Belgian Grand Prix,LEC,4.0,SOFT,43.0,44.0
+2022,Belgian Grand Prix,STR,1.0,MEDIUM,1.0,15.0
+2022,Belgian Grand Prix,STR,2.0,MEDIUM,16.0,26.0
+2022,Belgian Grand Prix,STR,3.0,HARD,27.0,44.0
+2022,Belgian Grand Prix,MAG,1.0,MEDIUM,1.0,11.0
+2022,Belgian Grand Prix,MAG,2.0,HARD,12.0,27.0
+2022,Belgian Grand Prix,MAG,3.0,MEDIUM,28.0,43.0
+2022,Belgian Grand Prix,TSU,1.0,HARD,1.0,18.0
+2022,Belgian Grand Prix,TSU,2.0,MEDIUM,19.0,30.0
+2022,Belgian Grand Prix,TSU,3.0,SOFT,31.0,44.0
+2022,Belgian Grand Prix,ALB,1.0,MEDIUM,1.0,10.0
+2022,Belgian Grand Prix,ALB,2.0,HARD,11.0,26.0
+2022,Belgian Grand Prix,ALB,3.0,MEDIUM,27.0,44.0
+2022,Belgian Grand Prix,ZHO,1.0,MEDIUM,1.0,14.0
+2022,Belgian Grand Prix,ZHO,2.0,MEDIUM,15.0,28.0
+2022,Belgian Grand Prix,ZHO,3.0,SOFT,29.0,44.0
+2022,Belgian Grand Prix,RIC,1.0,MEDIUM,1.0,12.0
+2022,Belgian Grand Prix,RIC,2.0,HARD,13.0,32.0
+2022,Belgian Grand Prix,RIC,3.0,MEDIUM,33.0,44.0
+2022,Belgian Grand Prix,OCO,1.0,MEDIUM,1.0,12.0
+2022,Belgian Grand Prix,OCO,2.0,HARD,13.0,32.0
+2022,Belgian Grand Prix,OCO,3.0,MEDIUM,33.0,44.0
+2022,Belgian Grand Prix,NOR,1.0,MEDIUM,1.0,13.0
+2022,Belgian Grand Prix,NOR,2.0,HARD,14.0,29.0
+2022,Belgian Grand Prix,NOR,3.0,MEDIUM,30.0,44.0
+2022,Belgian Grand Prix,HAM,1.0,MEDIUM,1.0,1.0
+2022,Belgian Grand Prix,MSC,1.0,MEDIUM,1.0,14.0
+2022,Belgian Grand Prix,MSC,2.0,HARD,15.0,30.0
+2022,Belgian Grand Prix,MSC,3.0,MEDIUM,31.0,43.0
+2022,Belgian Grand Prix,VET,1.0,MEDIUM,1.0,14.0
+2022,Belgian Grand Prix,VET,2.0,HARD,15.0,33.0
+2022,Belgian Grand Prix,VET,3.0,MEDIUM,34.0,44.0
+2022,Belgian Grand Prix,SAI,1.0,SOFT,1.0,11.0
+2022,Belgian Grand Prix,SAI,2.0,MEDIUM,12.0,25.0
+2022,Belgian Grand Prix,SAI,3.0,HARD,26.0,44.0
+2022,Belgian Grand Prix,LAT,1.0,MEDIUM,1.0,3.0
+2022,Belgian Grand Prix,LAT,2.0,MEDIUM,4.0,15.0
+2022,Belgian Grand Prix,LAT,3.0,HARD,16.0,34.0
+2022,Belgian Grand Prix,LAT,4.0,SOFT,35.0,43.0
+2022,Belgian Grand Prix,RUS,1.0,MEDIUM,1.0,13.0
+2022,Belgian Grand Prix,RUS,2.0,MEDIUM,14.0,29.0
+2022,Belgian Grand Prix,RUS,3.0,HARD,30.0,44.0
+2022,Belgian Grand Prix,BOT,1.0,SOFT,1.0,2.0
+2022,Dutch Grand Prix,VER,1.0,SOFT,1.0,18.0
+2022,Dutch Grand Prix,VER,2.0,MEDIUM,19.0,48.0
+2022,Dutch Grand Prix,VER,3.0,HARD,49.0,56.0
+2022,Dutch Grand Prix,VER,4.0,SOFT,57.0,57.0
+2022,Dutch Grand Prix,VER,5.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,GAS,1.0,SOFT,1.0,11.0
+2022,Dutch Grand Prix,GAS,2.0,MEDIUM,12.0,32.0
+2022,Dutch Grand Prix,GAS,3.0,HARD,33.0,56.0
+2022,Dutch Grand Prix,GAS,4.0,SOFT,57.0,57.0
+2022,Dutch Grand Prix,GAS,5.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,PER,1.0,SOFT,1.0,14.0
+2022,Dutch Grand Prix,PER,2.0,MEDIUM,15.0,40.0
+2022,Dutch Grand Prix,PER,3.0,HARD,41.0,56.0
+2022,Dutch Grand Prix,PER,4.0,MEDIUM,57.0,57.0
+2022,Dutch Grand Prix,PER,5.0,MEDIUM,58.0,72.0
+2022,Dutch Grand Prix,ALO,1.0,SOFT,1.0,12.0
+2022,Dutch Grand Prix,ALO,2.0,HARD,13.0,47.0
+2022,Dutch Grand Prix,ALO,3.0,SOFT,48.0,57.0
+2022,Dutch Grand Prix,ALO,4.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,LEC,1.0,SOFT,1.0,17.0
+2022,Dutch Grand Prix,LEC,2.0,MEDIUM,18.0,45.0
+2022,Dutch Grand Prix,LEC,3.0,HARD,46.0,56.0
+2022,Dutch Grand Prix,LEC,4.0,SOFT,57.0,57.0
+2022,Dutch Grand Prix,LEC,5.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,STR,1.0,SOFT,1.0,16.0
+2022,Dutch Grand Prix,STR,2.0,MEDIUM,17.0,38.0
+2022,Dutch Grand Prix,STR,3.0,HARD,39.0,56.0
+2022,Dutch Grand Prix,STR,4.0,SOFT,57.0,57.0
+2022,Dutch Grand Prix,STR,5.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,MAG,1.0,MEDIUM,1.0,14.0
+2022,Dutch Grand Prix,MAG,2.0,MEDIUM,15.0,34.0
+2022,Dutch Grand Prix,MAG,3.0,HARD,35.0,47.0
+2022,Dutch Grand Prix,MAG,4.0,SOFT,48.0,56.0
+2022,Dutch Grand Prix,MAG,5.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,TSU,1.0,SOFT,1.0,13.0
+2022,Dutch Grand Prix,TSU,2.0,MEDIUM,14.0,42.0
+2022,Dutch Grand Prix,TSU,3.0,HARD,43.0,43.0
+2022,Dutch Grand Prix,ALB,1.0,MEDIUM,1.0,21.0
+2022,Dutch Grand Prix,ALB,2.0,MEDIUM,22.0,42.0
+2022,Dutch Grand Prix,ALB,3.0,HARD,43.0,55.0
+2022,Dutch Grand Prix,ALB,4.0,SOFT,56.0,56.0
+2022,Dutch Grand Prix,ALB,5.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,ZHO,1.0,SOFT,1.0,12.0
+2022,Dutch Grand Prix,ZHO,2.0,SOFT,13.0,37.0
+2022,Dutch Grand Prix,ZHO,3.0,MEDIUM,38.0,55.0
+2022,Dutch Grand Prix,ZHO,4.0,SOFT,56.0,56.0
+2022,Dutch Grand Prix,ZHO,5.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,RIC,1.0,SOFT,1.0,11.0
+2022,Dutch Grand Prix,RIC,2.0,MEDIUM,12.0,27.0
+2022,Dutch Grand Prix,RIC,3.0,HARD,28.0,47.0
+2022,Dutch Grand Prix,RIC,4.0,SOFT,48.0,55.0
+2022,Dutch Grand Prix,RIC,5.0,SOFT,56.0,56.0
+2022,Dutch Grand Prix,RIC,6.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,OCO,1.0,SOFT,1.0,18.0
+2022,Dutch Grand Prix,OCO,2.0,HARD,19.0,56.0
+2022,Dutch Grand Prix,OCO,3.0,SOFT,57.0,57.0
+2022,Dutch Grand Prix,OCO,4.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,NOR,1.0,MEDIUM,1.0,17.0
+2022,Dutch Grand Prix,NOR,2.0,HARD,18.0,47.0
+2022,Dutch Grand Prix,NOR,3.0,SOFT,48.0,57.0
+2022,Dutch Grand Prix,NOR,4.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,HAM,1.0,MEDIUM,1.0,29.0
+2022,Dutch Grand Prix,HAM,2.0,HARD,30.0,48.0
+2022,Dutch Grand Prix,HAM,3.0,MEDIUM,49.0,57.0
+2022,Dutch Grand Prix,HAM,4.0,MEDIUM,58.0,72.0
+2022,Dutch Grand Prix,MSC,1.0,MEDIUM,1.0,13.0
+2022,Dutch Grand Prix,MSC,2.0,MEDIUM,14.0,33.0
+2022,Dutch Grand Prix,MSC,3.0,HARD,34.0,47.0
+2022,Dutch Grand Prix,MSC,4.0,SOFT,48.0,56.0
+2022,Dutch Grand Prix,MSC,5.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,VET,1.0,SOFT,1.0,9.0
+2022,Dutch Grand Prix,VET,2.0,MEDIUM,10.0,35.0
+2022,Dutch Grand Prix,VET,3.0,HARD,36.0,48.0
+2022,Dutch Grand Prix,VET,4.0,SOFT,49.0,56.0
+2022,Dutch Grand Prix,VET,5.0,SOFT,57.0,72.0
+2022,Dutch Grand Prix,SAI,1.0,SOFT,1.0,14.0
+2022,Dutch Grand Prix,SAI,2.0,MEDIUM,15.0,43.0
+2022,Dutch Grand Prix,SAI,3.0,HARD,44.0,57.0
+2022,Dutch Grand Prix,SAI,4.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,LAT,1.0,SOFT,1.0,13.0
+2022,Dutch Grand Prix,LAT,2.0,MEDIUM,14.0,26.0
+2022,Dutch Grand Prix,LAT,3.0,HARD,27.0,54.0
+2022,Dutch Grand Prix,LAT,4.0,SOFT,55.0,55.0
+2022,Dutch Grand Prix,LAT,5.0,SOFT,56.0,71.0
+2022,Dutch Grand Prix,RUS,1.0,MEDIUM,1.0,31.0
+2022,Dutch Grand Prix,RUS,2.0,HARD,32.0,48.0
+2022,Dutch Grand Prix,RUS,3.0,MEDIUM,49.0,57.0
+2022,Dutch Grand Prix,RUS,4.0,SOFT,58.0,72.0
+2022,Dutch Grand Prix,BOT,1.0,SOFT,1.0,16.0
+2022,Dutch Grand Prix,BOT,2.0,SOFT,17.0,34.0
+2022,Dutch Grand Prix,BOT,3.0,MEDIUM,35.0,54.0
+2022,Italian Grand Prix,VER,1.0,SOFT,1.0,25.0
+2022,Italian Grand Prix,VER,2.0,MEDIUM,26.0,48.0
+2022,Italian Grand Prix,VER,3.0,SOFT,49.0,53.0
+2022,Italian Grand Prix,GAS,1.0,MEDIUM,1.0,18.0
+2022,Italian Grand Prix,GAS,2.0,HARD,19.0,53.0
+2022,Italian Grand Prix,PER,1.0,MEDIUM,1.0,7.0
+2022,Italian Grand Prix,PER,2.0,HARD,8.0,42.0
+2022,Italian Grand Prix,PER,3.0,SOFT,43.0,53.0
+2022,Italian Grand Prix,ALO,1.0,MEDIUM,1.0,31.0
+2022,Italian Grand Prix,LEC,1.0,SOFT,1.0,12.0
+2022,Italian Grand Prix,LEC,2.0,MEDIUM,13.0,33.0
+2022,Italian Grand Prix,LEC,3.0,SOFT,34.0,48.0
+2022,Italian Grand Prix,LEC,4.0,SOFT,49.0,53.0
+2022,Italian Grand Prix,STR,1.0,MEDIUM,1.0,18.0
+2022,Italian Grand Prix,STR,2.0,HARD,19.0,39.0
+2022,Italian Grand Prix,MAG,1.0,MEDIUM,1.0,24.0
+2022,Italian Grand Prix,MAG,2.0,HARD,25.0,46.0
+2022,Italian Grand Prix,MAG,3.0,SOFT,47.0,52.0
+2022,Italian Grand Prix,TSU,1.0,MEDIUM,1.0,19.0
+2022,Italian Grand Prix,TSU,2.0,HARD,20.0,47.0
+2022,Italian Grand Prix,TSU,3.0,SOFT,48.0,52.0
+2022,Italian Grand Prix,ZHO,1.0,MEDIUM,1.0,18.0
+2022,Italian Grand Prix,ZHO,2.0,HARD,19.0,53.0
+2022,Italian Grand Prix,RIC,1.0,MEDIUM,1.0,19.0
+2022,Italian Grand Prix,RIC,2.0,HARD,20.0,46.0
+2022,Italian Grand Prix,OCO,1.0,SOFT,1.0,19.0
+2022,Italian Grand Prix,OCO,2.0,HARD,20.0,53.0
+2022,Italian Grand Prix,NOR,1.0,MEDIUM,1.0,35.0
+2022,Italian Grand Prix,NOR,2.0,SOFT,36.0,47.0
+2022,Italian Grand Prix,NOR,3.0,SOFT,48.0,53.0
+2022,Italian Grand Prix,HAM,1.0,MEDIUM,1.0,33.0
+2022,Italian Grand Prix,HAM,2.0,SOFT,34.0,53.0
+2022,Italian Grand Prix,DEV,1.0,SOFT,1.0,19.0
+2022,Italian Grand Prix,DEV,2.0,MEDIUM,20.0,53.0
+2022,Italian Grand Prix,MSC,1.0,MEDIUM,1.0,33.0
+2022,Italian Grand Prix,MSC,2.0,SOFT,34.0,53.0
+2022,Italian Grand Prix,VET,1.0,MEDIUM,1.0,11.0
+2022,Italian Grand Prix,SAI,1.0,MEDIUM,1.0,30.0
+2022,Italian Grand Prix,SAI,2.0,SOFT,31.0,47.0
+2022,Italian Grand Prix,SAI,3.0,SOFT,48.0,53.0
+2022,Italian Grand Prix,LAT,1.0,MEDIUM,1.0,15.0
+2022,Italian Grand Prix,LAT,2.0,HARD,16.0,47.0
+2022,Italian Grand Prix,LAT,3.0,SOFT,48.0,52.0
+2022,Italian Grand Prix,RUS,1.0,SOFT,1.0,23.0
+2022,Italian Grand Prix,RUS,2.0,HARD,24.0,47.0
+2022,Italian Grand Prix,RUS,3.0,SOFT,48.0,53.0
+2022,Italian Grand Prix,BOT,1.0,MEDIUM,1.0,35.0
+2022,Italian Grand Prix,BOT,2.0,SOFT,36.0,52.0
+2022,Singapore Grand Prix,VER,1.0,INTERMEDIATE,1.0,35.0
+2022,Singapore Grand Prix,VER,2.0,MEDIUM,36.0,40.0
+2022,Singapore Grand Prix,VER,3.0,SOFT,41.0,59.0
+2022,Singapore Grand Prix,GAS,1.0,INTERMEDIATE,1.0,33.0
+2022,Singapore Grand Prix,GAS,2.0,MEDIUM,34.0,59.0
+2022,Singapore Grand Prix,PER,1.0,INTERMEDIATE,1.0,35.0
+2022,Singapore Grand Prix,PER,2.0,MEDIUM,36.0,59.0
+2022,Singapore Grand Prix,ALO,1.0,INTERMEDIATE,1.0,21.0
+2022,Singapore Grand Prix,LEC,1.0,INTERMEDIATE,1.0,34.0
+2022,Singapore Grand Prix,LEC,2.0,MEDIUM,35.0,59.0
+2022,Singapore Grand Prix,STR,1.0,INTERMEDIATE,1.0,35.0
+2022,Singapore Grand Prix,STR,2.0,MEDIUM,36.0,59.0
+2022,Singapore Grand Prix,MAG,1.0,INTERMEDIATE,1.0,7.0
+2022,Singapore Grand Prix,MAG,2.0,INTERMEDIATE,8.0,33.0
+2022,Singapore Grand Prix,MAG,3.0,MEDIUM,34.0,59.0
+2022,Singapore Grand Prix,TSU,1.0,INTERMEDIATE,1.0,33.0
+2022,Singapore Grand Prix,TSU,2.0,MEDIUM,34.0,35.0
+2022,Singapore Grand Prix,ALB,1.0,INTERMEDIATE,1.0,25.0
+2022,Singapore Grand Prix,ZHO,1.0,INTERMEDIATE,1.0,7.0
+2022,Singapore Grand Prix,RIC,1.0,INTERMEDIATE,1.0,36.0
+2022,Singapore Grand Prix,RIC,2.0,SOFT,37.0,59.0
+2022,Singapore Grand Prix,OCO,1.0,INTERMEDIATE,1.0,27.0
+2022,Singapore Grand Prix,NOR,1.0,INTERMEDIATE,1.0,36.0
+2022,Singapore Grand Prix,NOR,2.0,MEDIUM,37.0,59.0
+2022,Singapore Grand Prix,HAM,1.0,INTERMEDIATE,1.0,34.0
+2022,Singapore Grand Prix,HAM,2.0,MEDIUM,35.0,59.0
+2022,Singapore Grand Prix,MSC,1.0,INTERMEDIATE,1.0,34.0
+2022,Singapore Grand Prix,MSC,2.0,MEDIUM,35.0,41.0
+2022,Singapore Grand Prix,MSC,3.0,SOFT,42.0,58.0
+2022,Singapore Grand Prix,VET,1.0,INTERMEDIATE,1.0,34.0
+2022,Singapore Grand Prix,VET,2.0,MEDIUM,35.0,59.0
+2022,Singapore Grand Prix,SAI,1.0,INTERMEDIATE,1.0,35.0
+2022,Singapore Grand Prix,SAI,2.0,MEDIUM,36.0,59.0
+2022,Singapore Grand Prix,LAT,1.0,INTERMEDIATE,1.0,7.0
+2022,Singapore Grand Prix,RUS,1.0,INTERMEDIATE,1.0,21.0
+2022,Singapore Grand Prix,RUS,2.0,MEDIUM,22.0,35.0
+2022,Singapore Grand Prix,RUS,3.0,MEDIUM,36.0,41.0
+2022,Singapore Grand Prix,RUS,4.0,SOFT,42.0,51.0
+2022,Singapore Grand Prix,RUS,5.0,SOFT,52.0,57.0
+2022,Singapore Grand Prix,BOT,1.0,INTERMEDIATE,1.0,33.0
+2022,Singapore Grand Prix,BOT,2.0,SOFT,34.0,59.0
+2022,Japanese Grand Prix,VER,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,VER,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,VER,3.0,INTERMEDIATE,8.0,29.0
+2022,Japanese Grand Prix,GAS,1.0,INTERMEDIATE,1.0,1.0
+2022,Japanese Grand Prix,GAS,2.0,WET,2.0,2.0
+2022,Japanese Grand Prix,GAS,3.0,WET,3.0,7.0
+2022,Japanese Grand Prix,GAS,4.0,INTERMEDIATE,8.0,19.0
+2022,Japanese Grand Prix,GAS,5.0,INTERMEDIATE,20.0,28.0
+2022,Japanese Grand Prix,PER,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,PER,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,PER,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,ALO,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,ALO,2.0,WET,3.0,8.0
+2022,Japanese Grand Prix,ALO,3.0,INTERMEDIATE,9.0,22.0
+2022,Japanese Grand Prix,ALO,4.0,INTERMEDIATE,23.0,28.0
+2022,Japanese Grand Prix,LEC,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,LEC,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,LEC,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,STR,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,STR,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,STR,3.0,INTERMEDIATE,8.0,19.0
+2022,Japanese Grand Prix,STR,4.0,INTERMEDIATE,20.0,28.0
+2022,Japanese Grand Prix,MAG,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,MAG,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,MAG,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,TSU,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,TSU,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,TSU,3.0,INTERMEDIATE,8.0,20.0
+2022,Japanese Grand Prix,TSU,4.0,INTERMEDIATE,21.0,28.0
+2022,Japanese Grand Prix,ALB,1.0,INTERMEDIATE,1.0,1.0
+2022,Japanese Grand Prix,ZHO,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,ZHO,2.0,WET,3.0,9.0
+2022,Japanese Grand Prix,ZHO,3.0,INTERMEDIATE,10.0,18.0
+2022,Japanese Grand Prix,ZHO,4.0,INTERMEDIATE,19.0,28.0
+2022,Japanese Grand Prix,RIC,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,RIC,2.0,WET,3.0,8.0
+2022,Japanese Grand Prix,RIC,3.0,INTERMEDIATE,9.0,28.0
+2022,Japanese Grand Prix,OCO,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,OCO,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,OCO,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,NOR,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,NOR,2.0,WET,3.0,6.0
+2022,Japanese Grand Prix,NOR,3.0,INTERMEDIATE,7.0,28.0
+2022,Japanese Grand Prix,HAM,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,HAM,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,HAM,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,MSC,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,MSC,2.0,WET,3.0,11.0
+2022,Japanese Grand Prix,MSC,3.0,INTERMEDIATE,12.0,28.0
+2022,Japanese Grand Prix,VET,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,VET,2.0,WET,3.0,5.0
+2022,Japanese Grand Prix,VET,3.0,INTERMEDIATE,6.0,28.0
+2022,Japanese Grand Prix,SAI,1.0,INTERMEDIATE,1.0,1.0
+2022,Japanese Grand Prix,LAT,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,LAT,2.0,WET,3.0,5.0
+2022,Japanese Grand Prix,LAT,3.0,INTERMEDIATE,6.0,28.0
+2022,Japanese Grand Prix,RUS,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,RUS,2.0,WET,3.0,7.0
+2022,Japanese Grand Prix,RUS,3.0,INTERMEDIATE,8.0,28.0
+2022,Japanese Grand Prix,BOT,1.0,INTERMEDIATE,1.0,2.0
+2022,Japanese Grand Prix,BOT,2.0,WET,3.0,6.0
+2022,Japanese Grand Prix,BOT,3.0,INTERMEDIATE,7.0,28.0
+2022,United States Grand Prix,VER,1.0,MEDIUM,1.0,13.0
+2022,United States Grand Prix,VER,2.0,HARD,14.0,35.0
+2022,United States Grand Prix,VER,3.0,MEDIUM,36.0,56.0
+2022,United States Grand Prix,GAS,1.0,MEDIUM,1.0,11.0
+2022,United States Grand Prix,GAS,2.0,HARD,12.0,32.0
+2022,United States Grand Prix,GAS,3.0,HARD,33.0,56.0
+2022,United States Grand Prix,PER,1.0,MEDIUM,1.0,14.0
+2022,United States Grand Prix,PER,2.0,HARD,15.0,38.0
+2022,United States Grand Prix,PER,3.0,MEDIUM,39.0,56.0
+2022,United States Grand Prix,ALO,1.0,HARD,1.0,18.0
+2022,United States Grand Prix,ALO,2.0,MEDIUM,19.0,22.0
+2022,United States Grand Prix,ALO,3.0,HARD,23.0,56.0
+2022,United States Grand Prix,LEC,1.0,MEDIUM,1.0,18.0
+2022,United States Grand Prix,LEC,2.0,HARD,19.0,35.0
+2022,United States Grand Prix,LEC,3.0,MEDIUM,36.0,56.0
+2022,United States Grand Prix,STR,1.0,MEDIUM,1.0,15.0
+2022,United States Grand Prix,STR,2.0,MEDIUM,16.0,22.0
+2022,United States Grand Prix,MAG,1.0,HARD,1.0,18.0
+2022,United States Grand Prix,MAG,2.0,MEDIUM,19.0,56.0
+2022,United States Grand Prix,TSU,1.0,MEDIUM,1.0,10.0
+2022,United States Grand Prix,TSU,2.0,MEDIUM,11.0,33.0
+2022,United States Grand Prix,TSU,3.0,HARD,34.0,56.0
+2022,United States Grand Prix,ALB,1.0,MEDIUM,1.0,9.0
+2022,United States Grand Prix,ALB,2.0,MEDIUM,10.0,18.0
+2022,United States Grand Prix,ALB,3.0,HARD,19.0,56.0
+2022,United States Grand Prix,ZHO,1.0,MEDIUM,1.0,9.0
+2022,United States Grand Prix,ZHO,2.0,HARD,10.0,23.0
+2022,United States Grand Prix,ZHO,3.0,HARD,24.0,56.0
+2022,United States Grand Prix,RIC,1.0,MEDIUM,1.0,10.0
+2022,United States Grand Prix,RIC,2.0,HARD,11.0,35.0
+2022,United States Grand Prix,RIC,3.0,HARD,36.0,56.0
+2022,United States Grand Prix,OCO,1.0,HARD,1.0,18.0
+2022,United States Grand Prix,OCO,2.0,HARD,19.0,45.0
+2022,United States Grand Prix,OCO,3.0,MEDIUM,46.0,56.0
+2022,United States Grand Prix,NOR,1.0,MEDIUM,1.0,14.0
+2022,United States Grand Prix,NOR,2.0,HARD,15.0,34.0
+2022,United States Grand Prix,NOR,3.0,HARD,35.0,56.0
+2022,United States Grand Prix,HAM,1.0,MEDIUM,1.0,12.0
+2022,United States Grand Prix,HAM,2.0,HARD,13.0,34.0
+2022,United States Grand Prix,HAM,3.0,HARD,35.0,56.0
+2022,United States Grand Prix,MSC,1.0,HARD,1.0,18.0
+2022,United States Grand Prix,MSC,2.0,MEDIUM,19.0,33.0
+2022,United States Grand Prix,MSC,3.0,HARD,34.0,56.0
+2022,United States Grand Prix,VET,1.0,MEDIUM,1.0,18.0
+2022,United States Grand Prix,VET,2.0,MEDIUM,19.0,41.0
+2022,United States Grand Prix,VET,3.0,HARD,42.0,56.0
+2022,United States Grand Prix,SAI,1.0,MEDIUM,1.0,1.0
+2022,United States Grand Prix,LAT,1.0,MEDIUM,1.0,5.0
+2022,United States Grand Prix,LAT,2.0,MEDIUM,6.0,18.0
+2022,United States Grand Prix,LAT,3.0,HARD,19.0,56.0
+2022,United States Grand Prix,RUS,1.0,MEDIUM,1.0,13.0
+2022,United States Grand Prix,RUS,2.0,HARD,14.0,36.0
+2022,United States Grand Prix,RUS,3.0,HARD,37.0,54.0
+2022,United States Grand Prix,RUS,4.0,SOFT,55.0,56.0
+2022,United States Grand Prix,BOT,1.0,MEDIUM,1.0,10.0
+2022,United States Grand Prix,BOT,2.0,HARD,11.0,17.0
+2022,Mexico City Grand Prix,VER,1.0,SOFT,1.0,25.0
+2022,Mexico City Grand Prix,VER,2.0,MEDIUM,26.0,71.0
+2022,Mexico City Grand Prix,GAS,1.0,MEDIUM,1.0,40.0
+2022,Mexico City Grand Prix,GAS,2.0,SOFT,41.0,70.0
+2022,Mexico City Grand Prix,PER,1.0,SOFT,1.0,23.0
+2022,Mexico City Grand Prix,PER,2.0,MEDIUM,24.0,71.0
+2022,Mexico City Grand Prix,ALO,1.0,MEDIUM,1.0,40.0
+2022,Mexico City Grand Prix,ALO,2.0,HARD,41.0,64.0
+2022,Mexico City Grand Prix,LEC,1.0,SOFT,1.0,28.0
+2022,Mexico City Grand Prix,LEC,2.0,MEDIUM,29.0,71.0
+2022,Mexico City Grand Prix,STR,1.0,MEDIUM,1.0,17.0
+2022,Mexico City Grand Prix,STR,2.0,SOFT,18.0,40.0
+2022,Mexico City Grand Prix,STR,3.0,SOFT,41.0,70.0
+2022,Mexico City Grand Prix,MAG,1.0,MEDIUM,1.0,38.0
+2022,Mexico City Grand Prix,MAG,2.0,SOFT,39.0,70.0
+2022,Mexico City Grand Prix,TSU,1.0,SOFT,1.0,29.0
+2022,Mexico City Grand Prix,TSU,2.0,MEDIUM,30.0,50.0
+2022,Mexico City Grand Prix,ALB,1.0,MEDIUM,1.0,38.0
+2022,Mexico City Grand Prix,ALB,2.0,SOFT,39.0,70.0
+2022,Mexico City Grand Prix,ZHO,1.0,MEDIUM,1.0,45.0
+2022,Mexico City Grand Prix,ZHO,2.0,SOFT,46.0,70.0
+2022,Mexico City Grand Prix,RIC,1.0,MEDIUM,1.0,44.0
+2022,Mexico City Grand Prix,RIC,2.0,SOFT,45.0,70.0
+2022,Mexico City Grand Prix,OCO,1.0,MEDIUM,1.0,33.0
+2022,Mexico City Grand Prix,OCO,2.0,HARD,34.0,70.0
+2022,Mexico City Grand Prix,NOR,1.0,MEDIUM,1.0,31.0
+2022,Mexico City Grand Prix,NOR,2.0,HARD,32.0,70.0
+2022,Mexico City Grand Prix,HAM,1.0,MEDIUM,1.0,29.0
+2022,Mexico City Grand Prix,HAM,2.0,HARD,30.0,71.0
+2022,Mexico City Grand Prix,MSC,1.0,SOFT,1.0,24.0
+2022,Mexico City Grand Prix,MSC,2.0,MEDIUM,25.0,70.0
+2022,Mexico City Grand Prix,VET,1.0,SOFT,1.0,38.0
+2022,Mexico City Grand Prix,VET,2.0,MEDIUM,39.0,70.0
+2022,Mexico City Grand Prix,SAI,1.0,SOFT,1.0,29.0
+2022,Mexico City Grand Prix,SAI,2.0,MEDIUM,30.0,71.0
+2022,Mexico City Grand Prix,LAT,1.0,SOFT,1.0,23.0
+2022,Mexico City Grand Prix,LAT,2.0,HARD,24.0,52.0
+2022,Mexico City Grand Prix,LAT,3.0,SOFT,53.0,69.0
+2022,Mexico City Grand Prix,RUS,1.0,MEDIUM,1.0,34.0
+2022,Mexico City Grand Prix,RUS,2.0,HARD,35.0,69.0
+2022,Mexico City Grand Prix,RUS,3.0,SOFT,70.0,71.0
+2022,Mexico City Grand Prix,BOT,1.0,MEDIUM,1.0,39.0
+2022,Mexico City Grand Prix,BOT,2.0,HARD,40.0,70.0
+2022,São Paulo Grand Prix,VER,1.0,SOFT,1.0,7.0
+2022,São Paulo Grand Prix,VER,2.0,MEDIUM,8.0,23.0
+2022,São Paulo Grand Prix,VER,3.0,SOFT,24.0,48.0
+2022,São Paulo Grand Prix,VER,4.0,SOFT,49.0,71.0
+2022,São Paulo Grand Prix,GAS,1.0,SOFT,1.0,19.0
+2022,São Paulo Grand Prix,GAS,2.0,MEDIUM,20.0,35.0
+2022,São Paulo Grand Prix,GAS,3.0,SOFT,36.0,52.0
+2022,São Paulo Grand Prix,GAS,4.0,MEDIUM,53.0,71.0
+2022,São Paulo Grand Prix,PER,1.0,SOFT,1.0,23.0
+2022,São Paulo Grand Prix,PER,2.0,MEDIUM,24.0,47.0
+2022,São Paulo Grand Prix,PER,3.0,MEDIUM,48.0,71.0
+2022,São Paulo Grand Prix,ALO,1.0,MEDIUM,1.0,14.0
+2022,São Paulo Grand Prix,ALO,2.0,MEDIUM,15.0,35.0
+2022,São Paulo Grand Prix,ALO,3.0,MEDIUM,36.0,52.0
+2022,São Paulo Grand Prix,ALO,4.0,SOFT,53.0,71.0
+2022,São Paulo Grand Prix,LEC,1.0,MEDIUM,1.0,7.0
+2022,São Paulo Grand Prix,LEC,2.0,MEDIUM,8.0,21.0
+2022,São Paulo Grand Prix,LEC,3.0,SOFT,22.0,44.0
+2022,São Paulo Grand Prix,LEC,4.0,SOFT,45.0,71.0
+2022,São Paulo Grand Prix,STR,1.0,MEDIUM,1.0,29.0
+2022,São Paulo Grand Prix,STR,2.0,MEDIUM,30.0,48.0
+2022,São Paulo Grand Prix,STR,3.0,SOFT,49.0,71.0
+2022,São Paulo Grand Prix,MAG,1.0,MEDIUM,1.0,1.0
+2022,São Paulo Grand Prix,TSU,1.0,MEDIUM,1.0,20.0
+2022,São Paulo Grand Prix,TSU,2.0,SOFT,21.0,40.0
+2022,São Paulo Grand Prix,TSU,3.0,SOFT,41.0,54.0
+2022,São Paulo Grand Prix,TSU,4.0,MEDIUM,55.0,70.0
+2022,São Paulo Grand Prix,ALB,1.0,HARD,1.0,4.0
+2022,São Paulo Grand Prix,ALB,2.0,MEDIUM,5.0,25.0
+2022,São Paulo Grand Prix,ALB,3.0,MEDIUM,26.0,47.0
+2022,São Paulo Grand Prix,ALB,4.0,MEDIUM,48.0,71.0
+2022,São Paulo Grand Prix,ZHO,1.0,SOFT,1.0,16.0
+2022,São Paulo Grand Prix,ZHO,2.0,MEDIUM,17.0,37.0
+2022,São Paulo Grand Prix,ZHO,3.0,SOFT,38.0,71.0
+2022,São Paulo Grand Prix,RIC,1.0,SOFT,1.0,1.0
+2022,São Paulo Grand Prix,OCO,1.0,SOFT,1.0,24.0
+2022,São Paulo Grand Prix,OCO,2.0,MEDIUM,25.0,47.0
+2022,São Paulo Grand Prix,OCO,3.0,SOFT,48.0,71.0
+2022,São Paulo Grand Prix,NOR,1.0,SOFT,1.0,24.0
+2022,São Paulo Grand Prix,NOR,2.0,MEDIUM,25.0,45.0
+2022,São Paulo Grand Prix,NOR,3.0,SOFT,46.0,51.0
+2022,São Paulo Grand Prix,HAM,1.0,SOFT,1.0,29.0
+2022,São Paulo Grand Prix,HAM,2.0,MEDIUM,30.0,48.0
+2022,São Paulo Grand Prix,HAM,3.0,SOFT,49.0,71.0
+2022,São Paulo Grand Prix,MSC,1.0,MEDIUM,1.0,24.0
+2022,São Paulo Grand Prix,MSC,2.0,SOFT,25.0,46.0
+2022,São Paulo Grand Prix,MSC,3.0,SOFT,47.0,71.0
+2022,São Paulo Grand Prix,VET,1.0,SOFT,1.0,26.0
+2022,São Paulo Grand Prix,VET,2.0,MEDIUM,27.0,45.0
+2022,São Paulo Grand Prix,VET,3.0,MEDIUM,46.0,71.0
+2022,São Paulo Grand Prix,SAI,1.0,MEDIUM,1.0,17.0
+2022,São Paulo Grand Prix,SAI,2.0,SOFT,18.0,36.0
+2022,São Paulo Grand Prix,SAI,3.0,MEDIUM,37.0,53.0
+2022,São Paulo Grand Prix,SAI,4.0,SOFT,54.0,71.0
+2022,São Paulo Grand Prix,LAT,1.0,MEDIUM,1.0,20.0
+2022,São Paulo Grand Prix,LAT,2.0,HARD,21.0,32.0
+2022,São Paulo Grand Prix,LAT,3.0,MEDIUM,33.0,52.0
+2022,São Paulo Grand Prix,LAT,4.0,SOFT,53.0,71.0
+2022,São Paulo Grand Prix,RUS,1.0,SOFT,1.0,24.0
+2022,São Paulo Grand Prix,RUS,2.0,MEDIUM,25.0,49.0
+2022,São Paulo Grand Prix,RUS,3.0,SOFT,50.0,71.0
+2022,São Paulo Grand Prix,BOT,1.0,SOFT,1.0,24.0
+2022,São Paulo Grand Prix,BOT,2.0,MEDIUM,25.0,45.0
+2022,São Paulo Grand Prix,BOT,3.0,SOFT,46.0,71.0
+2022,Abu Dhabi Grand Prix,VER,1.0,MEDIUM,1.0,20.0
+2022,Abu Dhabi Grand Prix,VER,2.0,HARD,21.0,58.0
+2022,Abu Dhabi Grand Prix,LEC,1.0,MEDIUM,1.0,21.0
+2022,Abu Dhabi Grand Prix,LEC,2.0,HARD,22.0,58.0
+2022,Abu Dhabi Grand Prix,PER,1.0,MEDIUM,1.0,15.0
+2022,Abu Dhabi Grand Prix,PER,2.0,HARD,16.0,33.0
+2022,Abu Dhabi Grand Prix,PER,3.0,HARD,34.0,58.0
+2022,Abu Dhabi Grand Prix,SAI,1.0,MEDIUM,1.0,17.0
+2022,Abu Dhabi Grand Prix,SAI,2.0,HARD,18.0,39.0
+2022,Abu Dhabi Grand Prix,SAI,3.0,HARD,40.0,58.0
+2022,Abu Dhabi Grand Prix,RUS,1.0,MEDIUM,1.0,15.0
+2022,Abu Dhabi Grand Prix,RUS,2.0,HARD,16.0,39.0
+2022,Abu Dhabi Grand Prix,RUS,3.0,MEDIUM,40.0,58.0
+2022,Abu Dhabi Grand Prix,NOR,1.0,MEDIUM,1.0,15.0
+2022,Abu Dhabi Grand Prix,NOR,2.0,HARD,16.0,42.0
+2022,Abu Dhabi Grand Prix,NOR,3.0,MEDIUM,43.0,58.0
+2022,Abu Dhabi Grand Prix,OCO,1.0,MEDIUM,1.0,14.0
+2022,Abu Dhabi Grand Prix,OCO,2.0,HARD,15.0,41.0
+2022,Abu Dhabi Grand Prix,OCO,3.0,HARD,42.0,58.0
+2022,Abu Dhabi Grand Prix,STR,1.0,MEDIUM,1.0,13.0
+2022,Abu Dhabi Grand Prix,STR,2.0,HARD,14.0,40.0
+2022,Abu Dhabi Grand Prix,STR,3.0,MEDIUM,41.0,58.0
+2022,Abu Dhabi Grand Prix,RIC,1.0,MEDIUM,1.0,19.0
+2022,Abu Dhabi Grand Prix,RIC,2.0,HARD,20.0,58.0
+2022,Abu Dhabi Grand Prix,VET,1.0,MEDIUM,1.0,25.0
+2022,Abu Dhabi Grand Prix,VET,2.0,HARD,26.0,58.0
+2022,Abu Dhabi Grand Prix,TSU,1.0,MEDIUM,1.0,14.0
+2022,Abu Dhabi Grand Prix,TSU,2.0,HARD,15.0,38.0
+2022,Abu Dhabi Grand Prix,TSU,3.0,SOFT,39.0,58.0
+2022,Abu Dhabi Grand Prix,ZHO,1.0,MEDIUM,1.0,15.0
+2022,Abu Dhabi Grand Prix,ZHO,2.0,HARD,16.0,44.0
+2022,Abu Dhabi Grand Prix,ZHO,3.0,SOFT,45.0,57.0
+2022,Abu Dhabi Grand Prix,ALB,1.0,MEDIUM,1.0,12.0
+2022,Abu Dhabi Grand Prix,ALB,2.0,HARD,13.0,35.0
+2022,Abu Dhabi Grand Prix,ALB,3.0,MEDIUM,36.0,57.0
+2022,Abu Dhabi Grand Prix,GAS,1.0,SOFT,1.0,14.0
+2022,Abu Dhabi Grand Prix,GAS,2.0,HARD,15.0,57.0
+2022,Abu Dhabi Grand Prix,BOT,1.0,HARD,1.0,30.0
+2022,Abu Dhabi Grand Prix,BOT,2.0,MEDIUM,31.0,57.0
+2022,Abu Dhabi Grand Prix,MSC,1.0,MEDIUM,1.0,14.0
+2022,Abu Dhabi Grand Prix,MSC,2.0,HARD,15.0,34.0
+2022,Abu Dhabi Grand Prix,MSC,3.0,MEDIUM,35.0,57.0
+2022,Abu Dhabi Grand Prix,MAG,1.0,HARD,1.0,28.0
+2022,Abu Dhabi Grand Prix,MAG,2.0,MEDIUM,29.0,57.0
+2022,Abu Dhabi Grand Prix,HAM,1.0,MEDIUM,1.0,18.0
+2022,Abu Dhabi Grand Prix,HAM,2.0,HARD,19.0,55.0
+2022,Abu Dhabi Grand Prix,LAT,1.0,MEDIUM,1.0,15.0
+2022,Abu Dhabi Grand Prix,LAT,2.0,HARD,16.0,38.0
+2022,Abu Dhabi Grand Prix,LAT,3.0,MEDIUM,39.0,55.0
+2022,Abu Dhabi Grand Prix,ALO,1.0,MEDIUM,1.0,19.0
+2022,Abu Dhabi Grand Prix,ALO,2.0,HARD,20.0,27.0
+2023,Bahrain Grand Prix,VER,1.0,SOFT,1.0,14.0
+2023,Bahrain Grand Prix,VER,2.0,SOFT,15.0,36.0
+2023,Bahrain Grand Prix,VER,3.0,HARD,37.0,57.0
+2023,Bahrain Grand Prix,GAS,1.0,SOFT,1.0,9.0
+2023,Bahrain Grand Prix,GAS,2.0,HARD,10.0,25.0
+2023,Bahrain Grand Prix,GAS,3.0,HARD,26.0,40.0
+2023,Bahrain Grand Prix,GAS,4.0,SOFT,41.0,57.0
+2023,Bahrain Grand Prix,PER,1.0,SOFT,1.0,17.0
+2023,Bahrain Grand Prix,PER,2.0,SOFT,18.0,34.0
+2023,Bahrain Grand Prix,PER,3.0,HARD,35.0,57.0
+2023,Bahrain Grand Prix,ALO,1.0,SOFT,1.0,14.0
+2023,Bahrain Grand Prix,ALO,2.0,HARD,15.0,34.0
+2023,Bahrain Grand Prix,ALO,3.0,HARD,35.0,57.0
+2023,Bahrain Grand Prix,LEC,1.0,SOFT,1.0,13.0
+2023,Bahrain Grand Prix,LEC,2.0,HARD,14.0,33.0
+2023,Bahrain Grand Prix,LEC,3.0,HARD,34.0,40.0
+2023,Bahrain Grand Prix,STR,1.0,SOFT,1.0,15.0
+2023,Bahrain Grand Prix,STR,2.0,HARD,16.0,30.0
+2023,Bahrain Grand Prix,STR,3.0,HARD,31.0,57.0
+2023,Bahrain Grand Prix,SAR,1.0,SOFT,1.0,12.0
+2023,Bahrain Grand Prix,SAR,2.0,SOFT,13.0,30.0
+2023,Bahrain Grand Prix,SAR,3.0,HARD,31.0,40.0
+2023,Bahrain Grand Prix,SAR,4.0,SOFT,41.0,56.0
+2023,Bahrain Grand Prix,MAG,1.0,HARD,1.0,15.0
+2023,Bahrain Grand Prix,MAG,2.0,HARD,16.0,29.0
+2023,Bahrain Grand Prix,MAG,3.0,SOFT,30.0,40.0
+2023,Bahrain Grand Prix,MAG,4.0,SOFT,41.0,56.0
+2023,Bahrain Grand Prix,DEV,1.0,SOFT,1.0,11.0
+2023,Bahrain Grand Prix,DEV,2.0,HARD,12.0,27.0
+2023,Bahrain Grand Prix,DEV,3.0,HARD,28.0,56.0
+2023,Bahrain Grand Prix,TSU,1.0,SOFT,1.0,10.0
+2023,Bahrain Grand Prix,TSU,2.0,HARD,11.0,26.0
+2023,Bahrain Grand Prix,TSU,3.0,HARD,27.0,40.0
+2023,Bahrain Grand Prix,TSU,4.0,SOFT,41.0,57.0
+2023,Bahrain Grand Prix,ALB,1.0,SOFT,1.0,11.0
+2023,Bahrain Grand Prix,ALB,2.0,SOFT,12.0,26.0
+2023,Bahrain Grand Prix,ALB,3.0,HARD,27.0,40.0
+2023,Bahrain Grand Prix,ALB,4.0,SOFT,41.0,57.0
+2023,Bahrain Grand Prix,ZHO,1.0,SOFT,1.0,12.0
+2023,Bahrain Grand Prix,ZHO,2.0,HARD,13.0,32.0
+2023,Bahrain Grand Prix,ZHO,3.0,SOFT,33.0,54.0
+2023,Bahrain Grand Prix,ZHO,4.0,SOFT,55.0,56.0
+2023,Bahrain Grand Prix,HUL,1.0,SOFT,1.0,11.0
+2023,Bahrain Grand Prix,HUL,2.0,HARD,12.0,26.0
+2023,Bahrain Grand Prix,HUL,3.0,HARD,27.0,40.0
+2023,Bahrain Grand Prix,HUL,4.0,SOFT,41.0,56.0
+2023,Bahrain Grand Prix,OCO,1.0,SOFT,1.0,12.0
+2023,Bahrain Grand Prix,OCO,2.0,HARD,13.0,15.0
+2023,Bahrain Grand Prix,OCO,3.0,HARD,16.0,32.0
+2023,Bahrain Grand Prix,OCO,4.0,HARD,33.0,41.0
+2023,Bahrain Grand Prix,NOR,1.0,SOFT,1.0,10.0
+2023,Bahrain Grand Prix,NOR,2.0,HARD,11.0,17.0
+2023,Bahrain Grand Prix,NOR,3.0,SOFT,18.0,27.0
+2023,Bahrain Grand Prix,NOR,4.0,MEDIUM,28.0,37.0
+2023,Bahrain Grand Prix,NOR,5.0,HARD,38.0,47.0
+2023,Bahrain Grand Prix,NOR,6.0,SOFT,48.0,54.0
+2023,Bahrain Grand Prix,NOR,7.0,SOFT,55.0,55.0
+2023,Bahrain Grand Prix,HAM,1.0,SOFT,1.0,12.0
+2023,Bahrain Grand Prix,HAM,2.0,HARD,13.0,30.0
+2023,Bahrain Grand Prix,HAM,3.0,HARD,31.0,57.0
+2023,Bahrain Grand Prix,SAI,1.0,SOFT,1.0,13.0
+2023,Bahrain Grand Prix,SAI,2.0,HARD,14.0,31.0
+2023,Bahrain Grand Prix,SAI,3.0,HARD,32.0,57.0
+2023,Bahrain Grand Prix,RUS,1.0,SOFT,1.0,13.0
+2023,Bahrain Grand Prix,RUS,2.0,HARD,14.0,31.0
+2023,Bahrain Grand Prix,RUS,3.0,HARD,32.0,57.0
+2023,Bahrain Grand Prix,BOT,1.0,SOFT,1.0,11.0
+2023,Bahrain Grand Prix,BOT,2.0,HARD,12.0,29.0
+2023,Bahrain Grand Prix,BOT,3.0,HARD,30.0,57.0
+2023,Bahrain Grand Prix,PIA,1.0,SOFT,1.0,13.0
+2023,Saudi Arabian Grand Prix,VER,1.0,MEDIUM,1.0,18.0
+2023,Saudi Arabian Grand Prix,VER,2.0,HARD,19.0,50.0
+2023,Saudi Arabian Grand Prix,GAS,1.0,MEDIUM,1.0,14.0
+2023,Saudi Arabian Grand Prix,GAS,2.0,HARD,15.0,50.0
+2023,Saudi Arabian Grand Prix,PER,1.0,MEDIUM,1.0,18.0
+2023,Saudi Arabian Grand Prix,PER,2.0,HARD,19.0,50.0
+2023,Saudi Arabian Grand Prix,ALO,1.0,MEDIUM,1.0,18.0
+2023,Saudi Arabian Grand Prix,ALO,2.0,HARD,19.0,50.0
+2023,Saudi Arabian Grand Prix,LEC,1.0,SOFT,1.0,16.0
+2023,Saudi Arabian Grand Prix,LEC,2.0,HARD,17.0,50.0
+2023,Saudi Arabian Grand Prix,STR,1.0,MEDIUM,1.0,13.0
+2023,Saudi Arabian Grand Prix,STR,2.0,HARD,14.0,17.0
+2023,Saudi Arabian Grand Prix,SAR,1.0,HARD,1.0,18.0
+2023,Saudi Arabian Grand Prix,SAR,2.0,MEDIUM,19.0,50.0
+2023,Saudi Arabian Grand Prix,MAG,1.0,MEDIUM,1.0,8.0
+2023,Saudi Arabian Grand Prix,MAG,2.0,HARD,9.0,50.0
+2023,Saudi Arabian Grand Prix,DEV,1.0,MEDIUM,1.0,17.0
+2023,Saudi Arabian Grand Prix,DEV,2.0,HARD,18.0,50.0
+2023,Saudi Arabian Grand Prix,TSU,1.0,MEDIUM,1.0,17.0
+2023,Saudi Arabian Grand Prix,TSU,2.0,HARD,18.0,50.0
+2023,Saudi Arabian Grand Prix,ALB,1.0,MEDIUM,1.0,17.0
+2023,Saudi Arabian Grand Prix,ALB,2.0,HARD,18.0,27.0
+2023,Saudi Arabian Grand Prix,ZHO,1.0,MEDIUM,1.0,11.0
+2023,Saudi Arabian Grand Prix,ZHO,2.0,HARD,12.0,18.0
+2023,Saudi Arabian Grand Prix,ZHO,3.0,MEDIUM,19.0,50.0
+2023,Saudi Arabian Grand Prix,HUL,1.0,MEDIUM,1.0,11.0
+2023,Saudi Arabian Grand Prix,HUL,2.0,HARD,12.0,50.0
+2023,Saudi Arabian Grand Prix,OCO,1.0,MEDIUM,1.0,16.0
+2023,Saudi Arabian Grand Prix,OCO,2.0,HARD,17.0,50.0
+2023,Saudi Arabian Grand Prix,NOR,1.0,SOFT,1.0,2.0
+2023,Saudi Arabian Grand Prix,NOR,2.0,HARD,3.0,19.0
+2023,Saudi Arabian Grand Prix,NOR,3.0,MEDIUM,20.0,50.0
+2023,Saudi Arabian Grand Prix,HAM,1.0,HARD,1.0,18.0
+2023,Saudi Arabian Grand Prix,HAM,2.0,MEDIUM,19.0,50.0
+2023,Saudi Arabian Grand Prix,SAI,1.0,MEDIUM,1.0,15.0
+2023,Saudi Arabian Grand Prix,SAI,2.0,HARD,16.0,50.0
+2023,Saudi Arabian Grand Prix,RUS,1.0,MEDIUM,1.0,18.0
+2023,Saudi Arabian Grand Prix,RUS,2.0,HARD,19.0,50.0
+2023,Saudi Arabian Grand Prix,BOT,1.0,MEDIUM,1.0,9.0
+2023,Saudi Arabian Grand Prix,BOT,2.0,HARD,10.0,17.0
+2023,Saudi Arabian Grand Prix,BOT,3.0,MEDIUM,18.0,35.0
+2023,Saudi Arabian Grand Prix,BOT,4.0,SOFT,36.0,49.0
+2023,Saudi Arabian Grand Prix,PIA,1.0,MEDIUM,1.0,1.0
+2023,Saudi Arabian Grand Prix,PIA,2.0,HARD,2.0,50.0
+2023,Australian Grand Prix,VER,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,VER,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,VER,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,VER,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,GAS,1.0,SOFT,1.0,8.0
+2023,Australian Grand Prix,GAS,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,GAS,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,PER,1.0,HARD,1.0,1.0
+2023,Australian Grand Prix,PER,2.0,MEDIUM,2.0,2.0
+2023,Australian Grand Prix,PER,3.0,HARD,3.0,8.0
+2023,Australian Grand Prix,PER,4.0,HARD,9.0,55.0
+2023,Australian Grand Prix,PER,5.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,PER,6.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,ALO,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,ALO,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,ALO,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,ALO,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,LEC,1.0,MEDIUM,1.0,1.0
+2023,Australian Grand Prix,STR,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,STR,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,STR,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,STR,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,SAR,1.0,HARD,1.0,1.0
+2023,Australian Grand Prix,SAR,2.0,MEDIUM,2.0,2.0
+2023,Australian Grand Prix,SAR,3.0,HARD,3.0,8.0
+2023,Australian Grand Prix,SAR,4.0,MEDIUM,9.0,36.0
+2023,Australian Grand Prix,SAR,5.0,HARD,37.0,54.0
+2023,Australian Grand Prix,SAR,6.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,SAR,7.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,MAG,1.0,MEDIUM,1.0,7.0
+2023,Australian Grand Prix,MAG,2.0,HARD,8.0,8.0
+2023,Australian Grand Prix,MAG,3.0,HARD,9.0,53.0
+2023,Australian Grand Prix,DEV,1.0,HARD,1.0,8.0
+2023,Australian Grand Prix,DEV,2.0,MEDIUM,9.0,45.0
+2023,Australian Grand Prix,DEV,3.0,SOFT,46.0,54.0
+2023,Australian Grand Prix,DEV,4.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,DEV,5.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,TSU,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,TSU,2.0,HARD,9.0,54.0
+2023,Australian Grand Prix,TSU,3.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,TSU,4.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,TSU,5.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,ALB,1.0,MEDIUM,1.0,7.0
+2023,Australian Grand Prix,ZHO,1.0,SOFT,1.0,1.0
+2023,Australian Grand Prix,ZHO,2.0,HARD,2.0,8.0
+2023,Australian Grand Prix,ZHO,3.0,HARD,9.0,54.0
+2023,Australian Grand Prix,ZHO,4.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,ZHO,5.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,ZHO,6.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,HUL,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,HUL,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,HUL,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,HUL,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,OCO,1.0,SOFT,1.0,1.0
+2023,Australian Grand Prix,OCO,2.0,HARD,2.0,8.0
+2023,Australian Grand Prix,OCO,3.0,HARD,9.0,55.0
+2023,Australian Grand Prix,OCO,4.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,NOR,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,NOR,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,NOR,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,NOR,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,HAM,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,HAM,2.0,HARD,9.0,55.0
+2023,Australian Grand Prix,HAM,3.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,HAM,4.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,SAI,1.0,MEDIUM,1.0,7.0
+2023,Australian Grand Prix,SAI,2.0,HARD,8.0,8.0
+2023,Australian Grand Prix,SAI,3.0,HARD,9.0,55.0
+2023,Australian Grand Prix,SAI,4.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,SAI,5.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,RUS,1.0,MEDIUM,1.0,7.0
+2023,Australian Grand Prix,RUS,2.0,HARD,8.0,8.0
+2023,Australian Grand Prix,RUS,3.0,HARD,9.0,18.0
+2023,Australian Grand Prix,BOT,1.0,SOFT,1.0,1.0
+2023,Australian Grand Prix,BOT,2.0,HARD,2.0,8.0
+2023,Australian Grand Prix,BOT,3.0,HARD,9.0,53.0
+2023,Australian Grand Prix,BOT,4.0,SOFT,54.0,54.0
+2023,Australian Grand Prix,BOT,5.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,BOT,6.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,BOT,7.0,SOFT,58.0,58.0
+2023,Australian Grand Prix,PIA,1.0,MEDIUM,1.0,8.0
+2023,Australian Grand Prix,PIA,2.0,HARD,9.0,54.0
+2023,Australian Grand Prix,PIA,3.0,SOFT,55.0,55.0
+2023,Australian Grand Prix,PIA,4.0,SOFT,56.0,57.0
+2023,Australian Grand Prix,PIA,5.0,SOFT,58.0,58.0
+2023,Azerbaijan Grand Prix,VER,1.0,MEDIUM,1.0,10.0
+2023,Azerbaijan Grand Prix,VER,2.0,HARD,11.0,51.0
+2023,Azerbaijan Grand Prix,GAS,1.0,MEDIUM,1.0,5.0
+2023,Azerbaijan Grand Prix,GAS,2.0,HARD,6.0,23.0
+2023,Azerbaijan Grand Prix,GAS,3.0,HARD,24.0,51.0
+2023,Azerbaijan Grand Prix,PER,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,PER,2.0,HARD,12.0,51.0
+2023,Azerbaijan Grand Prix,ALO,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,ALO,2.0,HARD,12.0,51.0
+2023,Azerbaijan Grand Prix,LEC,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,LEC,2.0,HARD,12.0,51.0
+2023,Azerbaijan Grand Prix,STR,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,STR,2.0,HARD,12.0,51.0
+2023,Azerbaijan Grand Prix,SAR,1.0,MEDIUM,1.0,8.0
+2023,Azerbaijan Grand Prix,SAR,2.0,HARD,9.0,51.0
+2023,Azerbaijan Grand Prix,MAG,1.0,MEDIUM,1.0,10.0
+2023,Azerbaijan Grand Prix,MAG,2.0,HARD,11.0,51.0
+2023,Azerbaijan Grand Prix,DEV,1.0,HARD,1.0,10.0
+2023,Azerbaijan Grand Prix,TSU,1.0,MEDIUM,1.0,8.0
+2023,Azerbaijan Grand Prix,TSU,2.0,HARD,9.0,51.0
+2023,Azerbaijan Grand Prix,ALB,1.0,MEDIUM,1.0,7.0
+2023,Azerbaijan Grand Prix,ALB,2.0,HARD,8.0,51.0
+2023,Azerbaijan Grand Prix,ZHO,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,ZHO,2.0,HARD,12.0,36.0
+2023,Azerbaijan Grand Prix,HUL,1.0,HARD,1.0,49.0
+2023,Azerbaijan Grand Prix,HUL,2.0,SOFT,50.0,50.0
+2023,Azerbaijan Grand Prix,OCO,1.0,HARD,1.0,50.0
+2023,Azerbaijan Grand Prix,OCO,2.0,SOFT,51.0,51.0
+2023,Azerbaijan Grand Prix,NOR,1.0,MEDIUM,1.0,9.0
+2023,Azerbaijan Grand Prix,NOR,2.0,HARD,10.0,51.0
+2023,Azerbaijan Grand Prix,HAM,1.0,MEDIUM,1.0,9.0
+2023,Azerbaijan Grand Prix,HAM,2.0,HARD,10.0,51.0
+2023,Azerbaijan Grand Prix,SAI,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,SAI,2.0,HARD,12.0,51.0
+2023,Azerbaijan Grand Prix,RUS,1.0,MEDIUM,1.0,11.0
+2023,Azerbaijan Grand Prix,RUS,2.0,HARD,12.0,49.0
+2023,Azerbaijan Grand Prix,RUS,3.0,SOFT,50.0,51.0
+2023,Azerbaijan Grand Prix,BOT,1.0,MEDIUM,1.0,6.0
+2023,Azerbaijan Grand Prix,BOT,2.0,HARD,7.0,12.0
+2023,Azerbaijan Grand Prix,BOT,3.0,HARD,13.0,34.0
+2023,Azerbaijan Grand Prix,BOT,4.0,MEDIUM,35.0,50.0
+2023,Azerbaijan Grand Prix,PIA,1.0,MEDIUM,1.0,8.0
+2023,Azerbaijan Grand Prix,PIA,2.0,HARD,9.0,51.0
+2023,Miami Grand Prix,VER,1.0,HARD,1.0,45.0
+2023,Miami Grand Prix,VER,2.0,MEDIUM,46.0,57.0
+2023,Miami Grand Prix,PER,1.0,MEDIUM,1.0,20.0
+2023,Miami Grand Prix,PER,2.0,HARD,21.0,57.0
+2023,Miami Grand Prix,ALO,1.0,MEDIUM,1.0,24.0
+2023,Miami Grand Prix,ALO,2.0,HARD,25.0,57.0
+2023,Miami Grand Prix,RUS,1.0,MEDIUM,1.0,17.0
+2023,Miami Grand Prix,RUS,2.0,HARD,18.0,57.0
+2023,Miami Grand Prix,SAI,1.0,MEDIUM,1.0,18.0
+2023,Miami Grand Prix,SAI,2.0,HARD,19.0,57.0
+2023,Miami Grand Prix,HAM,1.0,HARD,1.0,37.0
+2023,Miami Grand Prix,HAM,2.0,MEDIUM,38.0,57.0
+2023,Miami Grand Prix,LEC,1.0,MEDIUM,1.0,17.0
+2023,Miami Grand Prix,LEC,2.0,HARD,18.0,57.0
+2023,Miami Grand Prix,GAS,1.0,MEDIUM,1.0,15.0
+2023,Miami Grand Prix,GAS,2.0,HARD,16.0,57.0
+2023,Miami Grand Prix,OCO,1.0,HARD,1.0,39.0
+2023,Miami Grand Prix,OCO,2.0,MEDIUM,40.0,57.0
+2023,Miami Grand Prix,MAG,1.0,MEDIUM,1.0,14.0
+2023,Miami Grand Prix,MAG,2.0,HARD,15.0,57.0
+2023,Miami Grand Prix,TSU,1.0,HARD,1.0,36.0
+2023,Miami Grand Prix,TSU,2.0,MEDIUM,37.0,57.0
+2023,Miami Grand Prix,STR,1.0,HARD,1.0,42.0
+2023,Miami Grand Prix,STR,2.0,MEDIUM,43.0,57.0
+2023,Miami Grand Prix,BOT,1.0,MEDIUM,1.0,15.0
+2023,Miami Grand Prix,BOT,2.0,HARD,16.0,57.0
+2023,Miami Grand Prix,ALB,1.0,MEDIUM,1.0,22.0
+2023,Miami Grand Prix,ALB,2.0,HARD,23.0,57.0
+2023,Miami Grand Prix,HUL,1.0,HARD,1.0,33.0
+2023,Miami Grand Prix,HUL,2.0,MEDIUM,34.0,57.0
+2023,Miami Grand Prix,ZHO,1.0,HARD,1.0,31.0
+2023,Miami Grand Prix,ZHO,2.0,MEDIUM,32.0,57.0
+2023,Miami Grand Prix,NOR,1.0,SOFT,1.0,4.0
+2023,Miami Grand Prix,NOR,2.0,HARD,5.0,57.0
+2023,Miami Grand Prix,DEV,1.0,MEDIUM,1.0,15.0
+2023,Miami Grand Prix,DEV,2.0,HARD,16.0,57.0
+2023,Miami Grand Prix,PIA,1.0,SOFT,1.0,5.0
+2023,Miami Grand Prix,PIA,2.0,HARD,6.0,56.0
+2023,Miami Grand Prix,SAR,1.0,MEDIUM,1.0,2.0
+2023,Miami Grand Prix,SAR,2.0,HARD,3.0,56.0
+2023,Monaco Grand Prix,VER,1.0,MEDIUM,1.0,55.0
+2023,Monaco Grand Prix,VER,2.0,INTERMEDIATE,56.0,78.0
+2023,Monaco Grand Prix,GAS,1.0,HARD,1.0,47.0
+2023,Monaco Grand Prix,GAS,2.0,MEDIUM,48.0,54.0
+2023,Monaco Grand Prix,GAS,3.0,INTERMEDIATE,55.0,78.0
+2023,Monaco Grand Prix,PER,1.0,MEDIUM,1.0,1.0
+2023,Monaco Grand Prix,PER,2.0,HARD,2.0,34.0
+2023,Monaco Grand Prix,PER,3.0,MEDIUM,35.0,53.0
+2023,Monaco Grand Prix,PER,4.0,INTERMEDIATE,54.0,57.0
+2023,Monaco Grand Prix,PER,5.0,WET,58.0,70.0
+2023,Monaco Grand Prix,PER,6.0,INTERMEDIATE,71.0,76.0
+2023,Monaco Grand Prix,ALO,1.0,HARD,1.0,54.0
+2023,Monaco Grand Prix,ALO,2.0,MEDIUM,55.0,55.0
+2023,Monaco Grand Prix,ALO,3.0,INTERMEDIATE,56.0,78.0
+2023,Monaco Grand Prix,LEC,1.0,HARD,1.0,44.0
+2023,Monaco Grand Prix,LEC,2.0,MEDIUM,45.0,55.0
+2023,Monaco Grand Prix,LEC,3.0,INTERMEDIATE,56.0,78.0
+2023,Monaco Grand Prix,STR,1.0,HARD,1.0,51.0
+2023,Monaco Grand Prix,STR,2.0,INTERMEDIATE,52.0,54.0
+2023,Monaco Grand Prix,SAR,1.0,MEDIUM,1.0,20.0
+2023,Monaco Grand Prix,SAR,2.0,HARD,21.0,23.0
+2023,Monaco Grand Prix,SAR,3.0,SOFT,24.0,52.0
+2023,Monaco Grand Prix,SAR,4.0,INTERMEDIATE,53.0,76.0
+2023,Monaco Grand Prix,MAG,1.0,HARD,1.0,56.0
+2023,Monaco Grand Prix,MAG,2.0,WET,57.0,71.0
+2023,Monaco Grand Prix,DEV,1.0,MEDIUM,1.0,53.0
+2023,Monaco Grand Prix,DEV,2.0,INTERMEDIATE,54.0,77.0
+2023,Monaco Grand Prix,TSU,1.0,MEDIUM,1.0,53.0
+2023,Monaco Grand Prix,TSU,2.0,INTERMEDIATE,54.0,76.0
+2023,Monaco Grand Prix,ALB,1.0,MEDIUM,1.0,18.0
+2023,Monaco Grand Prix,ALB,2.0,HARD,19.0,52.0
+2023,Monaco Grand Prix,ALB,3.0,INTERMEDIATE,53.0,77.0
+2023,Monaco Grand Prix,ZHO,1.0,SOFT,1.0,1.0
+2023,Monaco Grand Prix,ZHO,2.0,HARD,2.0,52.0
+2023,Monaco Grand Prix,ZHO,3.0,INTERMEDIATE,53.0,77.0
+2023,Monaco Grand Prix,HUL,1.0,MEDIUM,1.0,1.0
+2023,Monaco Grand Prix,HUL,2.0,HARD,2.0,54.0
+2023,Monaco Grand Prix,HUL,3.0,INTERMEDIATE,55.0,59.0
+2023,Monaco Grand Prix,HUL,4.0,WET,60.0,76.0
+2023,Monaco Grand Prix,OCO,1.0,MEDIUM,1.0,32.0
+2023,Monaco Grand Prix,OCO,2.0,HARD,33.0,54.0
+2023,Monaco Grand Prix,OCO,3.0,INTERMEDIATE,55.0,78.0
+2023,Monaco Grand Prix,NOR,1.0,MEDIUM,1.0,50.0
+2023,Monaco Grand Prix,NOR,2.0,HARD,51.0,54.0
+2023,Monaco Grand Prix,NOR,3.0,INTERMEDIATE,55.0,77.0
+2023,Monaco Grand Prix,HAM,1.0,MEDIUM,1.0,31.0
+2023,Monaco Grand Prix,HAM,2.0,HARD,32.0,54.0
+2023,Monaco Grand Prix,HAM,3.0,INTERMEDIATE,55.0,78.0
+2023,Monaco Grand Prix,SAI,1.0,HARD,1.0,33.0
+2023,Monaco Grand Prix,SAI,2.0,MEDIUM,34.0,55.0
+2023,Monaco Grand Prix,SAI,3.0,INTERMEDIATE,56.0,78.0
+2023,Monaco Grand Prix,RUS,1.0,HARD,1.0,54.0
+2023,Monaco Grand Prix,RUS,2.0,INTERMEDIATE,55.0,78.0
+2023,Monaco Grand Prix,BOT,1.0,HARD,1.0,51.0
+2023,Monaco Grand Prix,BOT,2.0,INTERMEDIATE,52.0,77.0
+2023,Monaco Grand Prix,PIA,1.0,HARD,1.0,54.0
+2023,Monaco Grand Prix,PIA,2.0,INTERMEDIATE,55.0,77.0
+2023,Spanish Grand Prix,VER,1.0,MEDIUM,1.0,26.0
+2023,Spanish Grand Prix,VER,2.0,HARD,27.0,52.0
+2023,Spanish Grand Prix,VER,3.0,SOFT,53.0,66.0
+2023,Spanish Grand Prix,HAM,1.0,SOFT,1.0,24.0
+2023,Spanish Grand Prix,HAM,2.0,MEDIUM,25.0,50.0
+2023,Spanish Grand Prix,HAM,3.0,SOFT,51.0,66.0
+2023,Spanish Grand Prix,RUS,1.0,SOFT,1.0,25.0
+2023,Spanish Grand Prix,RUS,2.0,MEDIUM,26.0,45.0
+2023,Spanish Grand Prix,RUS,3.0,SOFT,46.0,66.0
+2023,Spanish Grand Prix,PER,1.0,MEDIUM,1.0,27.0
+2023,Spanish Grand Prix,PER,2.0,HARD,28.0,50.0
+2023,Spanish Grand Prix,PER,3.0,SOFT,51.0,66.0
+2023,Spanish Grand Prix,SAI,1.0,SOFT,1.0,15.0
+2023,Spanish Grand Prix,SAI,2.0,MEDIUM,16.0,41.0
+2023,Spanish Grand Prix,SAI,3.0,HARD,42.0,66.0
+2023,Spanish Grand Prix,STR,1.0,SOFT,1.0,14.0
+2023,Spanish Grand Prix,STR,2.0,SOFT,15.0,34.0
+2023,Spanish Grand Prix,STR,3.0,HARD,35.0,66.0
+2023,Spanish Grand Prix,ALO,1.0,SOFT,1.0,19.0
+2023,Spanish Grand Prix,ALO,2.0,SOFT,20.0,44.0
+2023,Spanish Grand Prix,ALO,3.0,HARD,45.0,66.0
+2023,Spanish Grand Prix,OCO,1.0,SOFT,1.0,13.0
+2023,Spanish Grand Prix,OCO,2.0,MEDIUM,14.0,35.0
+2023,Spanish Grand Prix,OCO,3.0,HARD,36.0,66.0
+2023,Spanish Grand Prix,ZHO,1.0,SOFT,1.0,9.0
+2023,Spanish Grand Prix,ZHO,2.0,HARD,10.0,36.0
+2023,Spanish Grand Prix,ZHO,3.0,HARD,37.0,66.0
+2023,Spanish Grand Prix,GAS,1.0,SOFT,1.0,19.0
+2023,Spanish Grand Prix,GAS,2.0,MEDIUM,20.0,39.0
+2023,Spanish Grand Prix,GAS,3.0,HARD,40.0,66.0
+2023,Spanish Grand Prix,LEC,1.0,HARD,1.0,16.0
+2023,Spanish Grand Prix,LEC,2.0,SOFT,17.0,41.0
+2023,Spanish Grand Prix,LEC,3.0,HARD,42.0,66.0
+2023,Spanish Grand Prix,TSU,1.0,SOFT,1.0,10.0
+2023,Spanish Grand Prix,TSU,2.0,HARD,11.0,34.0
+2023,Spanish Grand Prix,TSU,3.0,MEDIUM,35.0,66.0
+2023,Spanish Grand Prix,PIA,1.0,SOFT,1.0,17.0
+2023,Spanish Grand Prix,PIA,2.0,HARD,18.0,39.0
+2023,Spanish Grand Prix,PIA,3.0,MEDIUM,40.0,65.0
+2023,Spanish Grand Prix,DEV,1.0,SOFT,1.0,9.0
+2023,Spanish Grand Prix,DEV,2.0,HARD,10.0,38.0
+2023,Spanish Grand Prix,DEV,3.0,MEDIUM,39.0,65.0
+2023,Spanish Grand Prix,HUL,1.0,SOFT,1.0,8.0
+2023,Spanish Grand Prix,HUL,2.0,MEDIUM,9.0,26.0
+2023,Spanish Grand Prix,HUL,3.0,HARD,27.0,43.0
+2023,Spanish Grand Prix,HUL,4.0,MEDIUM,44.0,65.0
+2023,Spanish Grand Prix,ALB,1.0,SOFT,1.0,16.0
+2023,Spanish Grand Prix,ALB,2.0,HARD,17.0,37.0
+2023,Spanish Grand Prix,ALB,3.0,MEDIUM,38.0,65.0
+2023,Spanish Grand Prix,NOR,1.0,SOFT,1.0,1.0
+2023,Spanish Grand Prix,NOR,2.0,HARD,2.0,22.0
+2023,Spanish Grand Prix,NOR,3.0,MEDIUM,23.0,50.0
+2023,Spanish Grand Prix,NOR,4.0,SOFT,51.0,65.0
+2023,Spanish Grand Prix,MAG,1.0,SOFT,1.0,10.0
+2023,Spanish Grand Prix,MAG,2.0,MEDIUM,11.0,24.0
+2023,Spanish Grand Prix,MAG,3.0,HARD,25.0,42.0
+2023,Spanish Grand Prix,MAG,4.0,MEDIUM,43.0,65.0
+2023,Spanish Grand Prix,BOT,1.0,SOFT,1.0,5.0
+2023,Spanish Grand Prix,BOT,2.0,HARD,6.0,39.0
+2023,Spanish Grand Prix,BOT,3.0,HARD,40.0,65.0
+2023,Spanish Grand Prix,SAR,1.0,MEDIUM,1.0,17.0
+2023,Spanish Grand Prix,SAR,2.0,HARD,18.0,36.0
+2023,Spanish Grand Prix,SAR,3.0,HARD,37.0,65.0
+2023,Canadian Grand Prix,VER,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,VER,2.0,HARD,13.0,42.0
+2023,Canadian Grand Prix,VER,3.0,MEDIUM,43.0,70.0
+2023,Canadian Grand Prix,GAS,1.0,SOFT,1.0,10.0
+2023,Canadian Grand Prix,GAS,2.0,HARD,11.0,33.0
+2023,Canadian Grand Prix,GAS,3.0,HARD,34.0,70.0
+2023,Canadian Grand Prix,PER,1.0,HARD,1.0,37.0
+2023,Canadian Grand Prix,PER,2.0,MEDIUM,38.0,68.0
+2023,Canadian Grand Prix,PER,3.0,SOFT,69.0,70.0
+2023,Canadian Grand Prix,ALO,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,ALO,2.0,HARD,13.0,41.0
+2023,Canadian Grand Prix,ALO,3.0,HARD,42.0,70.0
+2023,Canadian Grand Prix,LEC,1.0,MEDIUM,1.0,39.0
+2023,Canadian Grand Prix,LEC,2.0,HARD,40.0,70.0
+2023,Canadian Grand Prix,STR,1.0,MEDIUM,1.0,11.0
+2023,Canadian Grand Prix,STR,2.0,HARD,12.0,27.0
+2023,Canadian Grand Prix,STR,3.0,HARD,28.0,70.0
+2023,Canadian Grand Prix,SAR,1.0,MEDIUM,1.0,7.0
+2023,Canadian Grand Prix,MAG,1.0,HARD,1.0,35.0
+2023,Canadian Grand Prix,MAG,2.0,MEDIUM,36.0,53.0
+2023,Canadian Grand Prix,MAG,3.0,MEDIUM,54.0,69.0
+2023,Canadian Grand Prix,DEV,1.0,MEDIUM,1.0,11.0
+2023,Canadian Grand Prix,DEV,2.0,HARD,12.0,50.0
+2023,Canadian Grand Prix,DEV,3.0,HARD,51.0,69.0
+2023,Canadian Grand Prix,TSU,1.0,MEDIUM,1.0,1.0
+2023,Canadian Grand Prix,TSU,2.0,HARD,2.0,35.0
+2023,Canadian Grand Prix,TSU,3.0,None,36.0,70.0
+2023,Canadian Grand Prix,ALB,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,ALB,2.0,HARD,13.0,70.0
+2023,Canadian Grand Prix,ZHO,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,ZHO,2.0,HARD,13.0,32.0
+2023,Canadian Grand Prix,ZHO,3.0,HARD,33.0,69.0
+2023,Canadian Grand Prix,HUL,1.0,MEDIUM,1.0,11.0
+2023,Canadian Grand Prix,HUL,2.0,HARD,12.0,31.0
+2023,Canadian Grand Prix,HUL,3.0,HARD,32.0,69.0
+2023,Canadian Grand Prix,OCO,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,OCO,2.0,HARD,13.0,36.0
+2023,Canadian Grand Prix,OCO,3.0,HARD,37.0,70.0
+2023,Canadian Grand Prix,NOR,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,NOR,2.0,HARD,13.0,35.0
+2023,Canadian Grand Prix,NOR,3.0,HARD,36.0,70.0
+2023,Canadian Grand Prix,HAM,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,HAM,2.0,HARD,13.0,40.0
+2023,Canadian Grand Prix,HAM,3.0,MEDIUM,41.0,70.0
+2023,Canadian Grand Prix,SAI,1.0,MEDIUM,1.0,38.0
+2023,Canadian Grand Prix,SAI,2.0,HARD,39.0,70.0
+2023,Canadian Grand Prix,RUS,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,RUS,2.0,HARD,13.0,54.0
+2023,Canadian Grand Prix,BOT,1.0,HARD,1.0,36.0
+2023,Canadian Grand Prix,BOT,2.0,MEDIUM,37.0,70.0
+2023,Canadian Grand Prix,PIA,1.0,MEDIUM,1.0,12.0
+2023,Canadian Grand Prix,PIA,2.0,HARD,13.0,37.0
+2023,Canadian Grand Prix,PIA,3.0,HARD,38.0,70.0
+2023,Austrian Grand Prix,VER,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,VER,2.0,MEDIUM,3.0,24.0
+2023,Austrian Grand Prix,VER,3.0,HARD,25.0,49.0
+2023,Austrian Grand Prix,VER,4.0,MEDIUM,50.0,69.0
+2023,Austrian Grand Prix,VER,5.0,SOFT,70.0,71.0
+2023,Austrian Grand Prix,GAS,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,GAS,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,GAS,3.0,HARD,15.0,44.0
+2023,Austrian Grand Prix,GAS,4.0,MEDIUM,45.0,71.0
+2023,Austrian Grand Prix,PER,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,PER,2.0,MEDIUM,3.0,25.0
+2023,Austrian Grand Prix,PER,3.0,MEDIUM,26.0,50.0
+2023,Austrian Grand Prix,PER,4.0,HARD,51.0,71.0
+2023,Austrian Grand Prix,ALO,1.0,HARD,1.0,2.0
+2023,Austrian Grand Prix,ALO,2.0,HARD,3.0,15.0
+2023,Austrian Grand Prix,ALO,3.0,MEDIUM,16.0,44.0
+2023,Austrian Grand Prix,ALO,4.0,MEDIUM,45.0,71.0
+2023,Austrian Grand Prix,LEC,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,LEC,2.0,MEDIUM,3.0,15.0
+2023,Austrian Grand Prix,LEC,3.0,MEDIUM,16.0,47.0
+2023,Austrian Grand Prix,LEC,4.0,HARD,48.0,71.0
+2023,Austrian Grand Prix,STR,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,STR,2.0,MEDIUM,3.0,15.0
+2023,Austrian Grand Prix,STR,3.0,HARD,16.0,36.0
+2023,Austrian Grand Prix,STR,4.0,HARD,37.0,54.0
+2023,Austrian Grand Prix,STR,5.0,MEDIUM,55.0,71.0
+2023,Austrian Grand Prix,SAR,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,SAR,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,SAR,3.0,HARD,15.0,43.0
+2023,Austrian Grand Prix,SAR,4.0,HARD,44.0,70.0
+2023,Austrian Grand Prix,MAG,1.0,HARD,1.0,1.0
+2023,Austrian Grand Prix,MAG,2.0,MEDIUM,2.0,2.0
+2023,Austrian Grand Prix,MAG,3.0,HARD,3.0,34.0
+2023,Austrian Grand Prix,MAG,4.0,HARD,35.0,70.0
+2023,Austrian Grand Prix,DEV,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,DEV,2.0,MEDIUM,3.0,12.0
+2023,Austrian Grand Prix,DEV,3.0,HARD,13.0,37.0
+2023,Austrian Grand Prix,DEV,4.0,MEDIUM,38.0,70.0
+2023,Austrian Grand Prix,TSU,1.0,MEDIUM,1.0,1.0
+2023,Austrian Grand Prix,TSU,2.0,HARD,2.0,2.0
+2023,Austrian Grand Prix,TSU,3.0,HARD,3.0,23.0
+2023,Austrian Grand Prix,TSU,4.0,HARD,24.0,43.0
+2023,Austrian Grand Prix,TSU,5.0,MEDIUM,44.0,70.0
+2023,Austrian Grand Prix,ALB,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,ALB,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,ALB,3.0,HARD,15.0,41.0
+2023,Austrian Grand Prix,ALB,4.0,HARD,42.0,71.0
+2023,Austrian Grand Prix,ZHO,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,ZHO,2.0,MEDIUM,3.0,8.0
+2023,Austrian Grand Prix,ZHO,3.0,HARD,9.0,38.0
+2023,Austrian Grand Prix,ZHO,4.0,HARD,39.0,70.0
+2023,Austrian Grand Prix,HUL,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,HUL,2.0,MEDIUM,3.0,11.0
+2023,Austrian Grand Prix,HUL,3.0,HARD,12.0,13.0
+2023,Austrian Grand Prix,OCO,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,OCO,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,OCO,3.0,HARD,15.0,40.0
+2023,Austrian Grand Prix,OCO,4.0,HARD,41.0,70.0
+2023,Austrian Grand Prix,NOR,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,NOR,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,NOR,3.0,HARD,15.0,41.0
+2023,Austrian Grand Prix,NOR,4.0,HARD,42.0,71.0
+2023,Austrian Grand Prix,HAM,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,HAM,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,HAM,3.0,HARD,15.0,42.0
+2023,Austrian Grand Prix,HAM,4.0,MEDIUM,43.0,71.0
+2023,Austrian Grand Prix,SAI,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,SAI,2.0,MEDIUM,3.0,15.0
+2023,Austrian Grand Prix,SAI,3.0,MEDIUM,16.0,45.0
+2023,Austrian Grand Prix,SAI,4.0,HARD,46.0,71.0
+2023,Austrian Grand Prix,RUS,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,RUS,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,RUS,3.0,HARD,15.0,41.0
+2023,Austrian Grand Prix,RUS,4.0,MEDIUM,42.0,71.0
+2023,Austrian Grand Prix,BOT,1.0,HARD,1.0,2.0
+2023,Austrian Grand Prix,BOT,2.0,HARD,3.0,21.0
+2023,Austrian Grand Prix,BOT,3.0,MEDIUM,22.0,40.0
+2023,Austrian Grand Prix,BOT,4.0,HARD,41.0,70.0
+2023,Austrian Grand Prix,PIA,1.0,MEDIUM,1.0,2.0
+2023,Austrian Grand Prix,PIA,2.0,MEDIUM,3.0,14.0
+2023,Austrian Grand Prix,PIA,3.0,HARD,15.0,22.0
+2023,Austrian Grand Prix,PIA,4.0,HARD,23.0,41.0
+2023,Austrian Grand Prix,PIA,5.0,MEDIUM,42.0,70.0
+2023,British Grand Prix,VER,1.0,MEDIUM,1.0,33.0
+2023,British Grand Prix,VER,2.0,SOFT,34.0,52.0
+2023,British Grand Prix,GAS,1.0,MEDIUM,1.0,31.0
+2023,British Grand Prix,GAS,2.0,SOFT,32.0,46.0
+2023,British Grand Prix,PER,1.0,MEDIUM,1.0,28.0
+2023,British Grand Prix,PER,2.0,SOFT,29.0,52.0
+2023,British Grand Prix,ALO,1.0,MEDIUM,1.0,33.0
+2023,British Grand Prix,ALO,2.0,SOFT,34.0,52.0
+2023,British Grand Prix,LEC,1.0,MEDIUM,1.0,18.0
+2023,British Grand Prix,LEC,2.0,HARD,19.0,32.0
+2023,British Grand Prix,LEC,3.0,MEDIUM,33.0,52.0
+2023,British Grand Prix,STR,1.0,MEDIUM,1.0,31.0
+2023,British Grand Prix,STR,2.0,SOFT,32.0,52.0
+2023,British Grand Prix,SAR,1.0,MEDIUM,1.0,29.0
+2023,British Grand Prix,SAR,2.0,SOFT,30.0,52.0
+2023,British Grand Prix,MAG,1.0,MEDIUM,1.0,32.0
+2023,British Grand Prix,DEV,1.0,SOFT,1.0,27.0
+2023,British Grand Prix,DEV,2.0,MEDIUM,28.0,32.0
+2023,British Grand Prix,DEV,3.0,SOFT,33.0,52.0
+2023,British Grand Prix,TSU,1.0,SOFT,1.0,14.0
+2023,British Grand Prix,TSU,2.0,HARD,15.0,32.0
+2023,British Grand Prix,TSU,3.0,SOFT,33.0,52.0
+2023,British Grand Prix,ALB,1.0,MEDIUM,1.0,32.0
+2023,British Grand Prix,ALB,2.0,SOFT,33.0,52.0
+2023,British Grand Prix,ZHO,1.0,MEDIUM,1.0,24.0
+2023,British Grand Prix,ZHO,2.0,HARD,25.0,33.0
+2023,British Grand Prix,ZHO,3.0,SOFT,34.0,36.0
+2023,British Grand Prix,ZHO,4.0,SOFT,37.0,52.0
+2023,British Grand Prix,HUL,1.0,HARD,1.0,7.0
+2023,British Grand Prix,HUL,2.0,MEDIUM,8.0,32.0
+2023,British Grand Prix,HUL,3.0,SOFT,33.0,52.0
+2023,British Grand Prix,OCO,1.0,SOFT,1.0,9.0
+2023,British Grand Prix,NOR,1.0,MEDIUM,1.0,33.0
+2023,British Grand Prix,NOR,2.0,HARD,34.0,52.0
+2023,British Grand Prix,HAM,1.0,MEDIUM,1.0,33.0
+2023,British Grand Prix,HAM,2.0,SOFT,34.0,52.0
+2023,British Grand Prix,SAI,1.0,MEDIUM,1.0,26.0
+2023,British Grand Prix,SAI,2.0,HARD,27.0,52.0
+2023,British Grand Prix,RUS,1.0,SOFT,1.0,28.0
+2023,British Grand Prix,RUS,2.0,MEDIUM,29.0,52.0
+2023,British Grand Prix,BOT,1.0,HARD,1.0,32.0
+2023,British Grand Prix,BOT,2.0,SOFT,33.0,52.0
+2023,British Grand Prix,PIA,1.0,MEDIUM,1.0,29.0
+2023,British Grand Prix,PIA,2.0,HARD,30.0,52.0
+2023,Hungarian Grand Prix,VER,1.0,MEDIUM,1.0,23.0
+2023,Hungarian Grand Prix,VER,2.0,HARD,24.0,51.0
+2023,Hungarian Grand Prix,VER,3.0,MEDIUM,52.0,70.0
+2023,Hungarian Grand Prix,NOR,1.0,MEDIUM,1.0,17.0
+2023,Hungarian Grand Prix,NOR,2.0,HARD,18.0,44.0
+2023,Hungarian Grand Prix,NOR,3.0,MEDIUM,45.0,70.0
+2023,Hungarian Grand Prix,PER,1.0,HARD,1.0,24.0
+2023,Hungarian Grand Prix,PER,2.0,MEDIUM,25.0,42.0
+2023,Hungarian Grand Prix,PER,3.0,MEDIUM,43.0,70.0
+2023,Hungarian Grand Prix,HAM,1.0,MEDIUM,1.0,16.0
+2023,Hungarian Grand Prix,HAM,2.0,HARD,17.0,49.0
+2023,Hungarian Grand Prix,HAM,3.0,MEDIUM,50.0,70.0
+2023,Hungarian Grand Prix,PIA,1.0,MEDIUM,1.0,18.0
+2023,Hungarian Grand Prix,PIA,2.0,HARD,19.0,42.0
+2023,Hungarian Grand Prix,PIA,3.0,MEDIUM,43.0,70.0
+2023,Hungarian Grand Prix,RUS,1.0,HARD,1.0,28.0
+2023,Hungarian Grand Prix,RUS,2.0,MEDIUM,29.0,46.0
+2023,Hungarian Grand Prix,RUS,3.0,MEDIUM,47.0,70.0
+2023,Hungarian Grand Prix,LEC,1.0,MEDIUM,1.0,17.0
+2023,Hungarian Grand Prix,LEC,2.0,HARD,18.0,43.0
+2023,Hungarian Grand Prix,LEC,3.0,HARD,44.0,70.0
+2023,Hungarian Grand Prix,SAI,1.0,SOFT,1.0,15.0
+2023,Hungarian Grand Prix,SAI,2.0,HARD,16.0,44.0
+2023,Hungarian Grand Prix,SAI,3.0,HARD,45.0,70.0
+2023,Hungarian Grand Prix,ALO,1.0,MEDIUM,1.0,20.0
+2023,Hungarian Grand Prix,ALO,2.0,HARD,21.0,43.0
+2023,Hungarian Grand Prix,ALO,3.0,HARD,44.0,70.0
+2023,Hungarian Grand Prix,STR,1.0,SOFT,1.0,9.0
+2023,Hungarian Grand Prix,STR,2.0,HARD,10.0,34.0
+2023,Hungarian Grand Prix,STR,3.0,HARD,35.0,69.0
+2023,Hungarian Grand Prix,ALB,1.0,MEDIUM,1.0,8.0
+2023,Hungarian Grand Prix,ALB,2.0,HARD,9.0,31.0
+2023,Hungarian Grand Prix,ALB,3.0,HARD,32.0,69.0
+2023,Hungarian Grand Prix,BOT,1.0,MEDIUM,1.0,9.0
+2023,Hungarian Grand Prix,BOT,2.0,HARD,10.0,40.0
+2023,Hungarian Grand Prix,BOT,3.0,HARD,41.0,69.0
+2023,Hungarian Grand Prix,RIC,1.0,MEDIUM,1.0,18.0
+2023,Hungarian Grand Prix,RIC,2.0,HARD,19.0,29.0
+2023,Hungarian Grand Prix,RIC,3.0,MEDIUM,30.0,69.0
+2023,Hungarian Grand Prix,HUL,1.0,MEDIUM,1.0,16.0
+2023,Hungarian Grand Prix,HUL,2.0,HARD,17.0,38.0
+2023,Hungarian Grand Prix,HUL,3.0,HARD,39.0,69.0
+2023,Hungarian Grand Prix,TSU,1.0,SOFT,1.0,9.0
+2023,Hungarian Grand Prix,TSU,2.0,HARD,10.0,44.0
+2023,Hungarian Grand Prix,TSU,3.0,MEDIUM,45.0,69.0
+2023,Hungarian Grand Prix,ZHO,1.0,MEDIUM,1.0,10.0
+2023,Hungarian Grand Prix,ZHO,2.0,HARD,11.0,38.0
+2023,Hungarian Grand Prix,ZHO,3.0,HARD,39.0,69.0
+2023,Hungarian Grand Prix,MAG,1.0,MEDIUM,1.0,14.0
+2023,Hungarian Grand Prix,MAG,2.0,HARD,15.0,41.0
+2023,Hungarian Grand Prix,MAG,3.0,HARD,42.0,69.0
+2023,Hungarian Grand Prix,SAR,1.0,MEDIUM,1.0,13.0
+2023,Hungarian Grand Prix,SAR,2.0,HARD,14.0,34.0
+2023,Hungarian Grand Prix,SAR,3.0,HARD,35.0,67.0
+2023,Hungarian Grand Prix,OCO,1.0,MEDIUM,1.0,2.0
+2023,Hungarian Grand Prix,GAS,1.0,SOFT,1.0,1.0
+2023,Belgian Grand Prix,VER,1.0,SOFT,1.0,14.0
+2023,Belgian Grand Prix,VER,2.0,MEDIUM,15.0,30.0
+2023,Belgian Grand Prix,VER,3.0,SOFT,31.0,44.0
+2023,Belgian Grand Prix,PER,1.0,SOFT,1.0,13.0
+2023,Belgian Grand Prix,PER,2.0,MEDIUM,14.0,29.0
+2023,Belgian Grand Prix,PER,3.0,SOFT,30.0,44.0
+2023,Belgian Grand Prix,LEC,1.0,SOFT,1.0,13.0
+2023,Belgian Grand Prix,LEC,2.0,MEDIUM,14.0,28.0
+2023,Belgian Grand Prix,LEC,3.0,SOFT,29.0,44.0
+2023,Belgian Grand Prix,HAM,1.0,SOFT,1.0,12.0
+2023,Belgian Grand Prix,HAM,2.0,MEDIUM,13.0,27.0
+2023,Belgian Grand Prix,HAM,3.0,SOFT,28.0,42.0
+2023,Belgian Grand Prix,HAM,4.0,MEDIUM,43.0,44.0
+2023,Belgian Grand Prix,ALO,1.0,MEDIUM,1.0,10.0
+2023,Belgian Grand Prix,ALO,2.0,MEDIUM,11.0,29.0
+2023,Belgian Grand Prix,ALO,3.0,SOFT,30.0,44.0
+2023,Belgian Grand Prix,RUS,1.0,MEDIUM,1.0,22.0
+2023,Belgian Grand Prix,RUS,2.0,SOFT,23.0,44.0
+2023,Belgian Grand Prix,NOR,1.0,MEDIUM,1.0,5.0
+2023,Belgian Grand Prix,NOR,2.0,HARD,6.0,17.0
+2023,Belgian Grand Prix,NOR,3.0,SOFT,18.0,44.0
+2023,Belgian Grand Prix,OCO,1.0,SOFT,1.0,6.0
+2023,Belgian Grand Prix,OCO,2.0,MEDIUM,7.0,25.0
+2023,Belgian Grand Prix,OCO,3.0,SOFT,26.0,44.0
+2023,Belgian Grand Prix,STR,1.0,MEDIUM,1.0,20.0
+2023,Belgian Grand Prix,STR,2.0,SOFT,21.0,44.0
+2023,Belgian Grand Prix,TSU,1.0,MEDIUM,1.0,9.0
+2023,Belgian Grand Prix,TSU,2.0,MEDIUM,10.0,24.0
+2023,Belgian Grand Prix,TSU,3.0,SOFT,25.0,44.0
+2023,Belgian Grand Prix,GAS,1.0,SOFT,1.0,23.0
+2023,Belgian Grand Prix,GAS,2.0,MEDIUM,24.0,44.0
+2023,Belgian Grand Prix,BOT,1.0,SOFT,1.0,6.0
+2023,Belgian Grand Prix,BOT,2.0,MEDIUM,7.0,24.0
+2023,Belgian Grand Prix,BOT,3.0,MEDIUM,25.0,44.0
+2023,Belgian Grand Prix,ZHO,1.0,SOFT,1.0,7.0
+2023,Belgian Grand Prix,ZHO,2.0,MEDIUM,8.0,25.0
+2023,Belgian Grand Prix,ZHO,3.0,SOFT,26.0,44.0
+2023,Belgian Grand Prix,ALB,1.0,SOFT,1.0,7.0
+2023,Belgian Grand Prix,ALB,2.0,MEDIUM,8.0,23.0
+2023,Belgian Grand Prix,ALB,3.0,MEDIUM,24.0,33.0
+2023,Belgian Grand Prix,ALB,4.0,SOFT,34.0,44.0
+2023,Belgian Grand Prix,MAG,1.0,SOFT,1.0,5.0
+2023,Belgian Grand Prix,MAG,2.0,MEDIUM,6.0,25.0
+2023,Belgian Grand Prix,MAG,3.0,MEDIUM,26.0,44.0
+2023,Belgian Grand Prix,RIC,1.0,SOFT,1.0,5.0
+2023,Belgian Grand Prix,RIC,2.0,MEDIUM,6.0,22.0
+2023,Belgian Grand Prix,RIC,3.0,MEDIUM,23.0,44.0
+2023,Belgian Grand Prix,SAR,1.0,SOFT,1.0,8.0
+2023,Belgian Grand Prix,SAR,2.0,MEDIUM,9.0,24.0
+2023,Belgian Grand Prix,SAR,3.0,MEDIUM,25.0,34.0
+2023,Belgian Grand Prix,SAR,4.0,SOFT,35.0,44.0
+2023,Belgian Grand Prix,HUL,1.0,MEDIUM,1.0,12.0
+2023,Belgian Grand Prix,HUL,2.0,SOFT,13.0,24.0
+2023,Belgian Grand Prix,HUL,3.0,SOFT,25.0,44.0
+2023,Belgian Grand Prix,SAI,1.0,SOFT,1.0,7.0
+2023,Belgian Grand Prix,SAI,2.0,MEDIUM,8.0,23.0
+2023,Belgian Grand Prix,PIA,1.0,MEDIUM,1.0,1.0
+2023,Dutch Grand Prix,VER,1.0,SOFT,1.0,2.0
+2023,Dutch Grand Prix,VER,2.0,INTERMEDIATE,3.0,11.0
+2023,Dutch Grand Prix,VER,3.0,SOFT,12.0,49.0
+2023,Dutch Grand Prix,VER,4.0,SOFT,50.0,61.0
+2023,Dutch Grand Prix,VER,5.0,INTERMEDIATE,62.0,63.0
+2023,Dutch Grand Prix,VER,6.0,WET,64.0,64.0
+2023,Dutch Grand Prix,VER,7.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,GAS,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,GAS,2.0,INTERMEDIATE,2.0,11.0
+2023,Dutch Grand Prix,GAS,3.0,SOFT,12.0,46.0
+2023,Dutch Grand Prix,GAS,4.0,SOFT,47.0,60.0
+2023,Dutch Grand Prix,GAS,5.0,INTERMEDIATE,61.0,64.0
+2023,Dutch Grand Prix,GAS,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,PER,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,PER,2.0,INTERMEDIATE,2.0,12.0
+2023,Dutch Grand Prix,PER,3.0,SOFT,13.0,45.0
+2023,Dutch Grand Prix,PER,4.0,SOFT,46.0,60.0
+2023,Dutch Grand Prix,PER,5.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,PER,6.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,PER,7.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,ALO,1.0,SOFT,1.0,2.0
+2023,Dutch Grand Prix,ALO,2.0,INTERMEDIATE,3.0,10.0
+2023,Dutch Grand Prix,ALO,3.0,SOFT,11.0,48.0
+2023,Dutch Grand Prix,ALO,4.0,SOFT,49.0,61.0
+2023,Dutch Grand Prix,ALO,5.0,INTERMEDIATE,62.0,64.0
+2023,Dutch Grand Prix,ALO,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,LEC,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,LEC,2.0,INTERMEDIATE,2.0,11.0
+2023,Dutch Grand Prix,LEC,3.0,SOFT,12.0,41.0
+2023,Dutch Grand Prix,STR,1.0,SOFT,1.0,4.0
+2023,Dutch Grand Prix,STR,2.0,INTERMEDIATE,5.0,9.0
+2023,Dutch Grand Prix,STR,3.0,SOFT,10.0,16.0
+2023,Dutch Grand Prix,STR,4.0,MEDIUM,17.0,34.0
+2023,Dutch Grand Prix,STR,5.0,SOFT,35.0,60.0
+2023,Dutch Grand Prix,STR,6.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,STR,7.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,STR,8.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,SAR,1.0,SOFT,1.0,15.0
+2023,Dutch Grand Prix,MAG,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,MAG,2.0,INTERMEDIATE,2.0,9.0
+2023,Dutch Grand Prix,MAG,3.0,SOFT,10.0,35.0
+2023,Dutch Grand Prix,MAG,4.0,MEDIUM,36.0,60.0
+2023,Dutch Grand Prix,MAG,5.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,MAG,6.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,MAG,7.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,TSU,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,TSU,2.0,INTERMEDIATE,2.0,10.0
+2023,Dutch Grand Prix,TSU,3.0,SOFT,11.0,60.0
+2023,Dutch Grand Prix,TSU,4.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,TSU,5.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,TSU,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,ALB,1.0,SOFT,1.0,44.0
+2023,Dutch Grand Prix,ALB,2.0,MEDIUM,45.0,61.0
+2023,Dutch Grand Prix,ALB,3.0,INTERMEDIATE,62.0,63.0
+2023,Dutch Grand Prix,ALB,4.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,ALB,5.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,ZHO,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,ZHO,2.0,INTERMEDIATE,2.0,10.0
+2023,Dutch Grand Prix,ZHO,3.0,MEDIUM,11.0,37.0
+2023,Dutch Grand Prix,ZHO,4.0,SOFT,38.0,60.0
+2023,Dutch Grand Prix,ZHO,5.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,HUL,1.0,SOFT,1.0,16.0
+2023,Dutch Grand Prix,HUL,2.0,MEDIUM,17.0,48.0
+2023,Dutch Grand Prix,HUL,3.0,SOFT,49.0,60.0
+2023,Dutch Grand Prix,HUL,4.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,HUL,5.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,HUL,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,OCO,1.0,SOFT,1.0,2.0
+2023,Dutch Grand Prix,OCO,2.0,INTERMEDIATE,3.0,10.0
+2023,Dutch Grand Prix,OCO,3.0,SOFT,11.0,43.0
+2023,Dutch Grand Prix,OCO,4.0,SOFT,44.0,61.0
+2023,Dutch Grand Prix,OCO,5.0,WET,62.0,63.0
+2023,Dutch Grand Prix,OCO,6.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,OCO,7.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,NOR,1.0,SOFT,1.0,3.0
+2023,Dutch Grand Prix,NOR,2.0,INTERMEDIATE,4.0,10.0
+2023,Dutch Grand Prix,NOR,3.0,SOFT,11.0,42.0
+2023,Dutch Grand Prix,NOR,4.0,SOFT,43.0,60.0
+2023,Dutch Grand Prix,NOR,5.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,NOR,6.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,NOR,7.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,LAW,1.0,SOFT,1.0,1.0
+2023,Dutch Grand Prix,LAW,2.0,INTERMEDIATE,2.0,10.0
+2023,Dutch Grand Prix,LAW,3.0,SOFT,11.0,17.0
+2023,Dutch Grand Prix,LAW,4.0,MEDIUM,18.0,46.0
+2023,Dutch Grand Prix,LAW,5.0,SOFT,47.0,59.0
+2023,Dutch Grand Prix,LAW,6.0,INTERMEDIATE,60.0,63.0
+2023,Dutch Grand Prix,LAW,7.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,LAW,8.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,HAM,1.0,MEDIUM,1.0,3.0
+2023,Dutch Grand Prix,HAM,2.0,INTERMEDIATE,4.0,9.0
+2023,Dutch Grand Prix,HAM,3.0,SOFT,10.0,45.0
+2023,Dutch Grand Prix,HAM,4.0,SOFT,46.0,60.0
+2023,Dutch Grand Prix,HAM,5.0,INTERMEDIATE,61.0,64.0
+2023,Dutch Grand Prix,HAM,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,SAI,1.0,SOFT,1.0,2.0
+2023,Dutch Grand Prix,SAI,2.0,INTERMEDIATE,3.0,10.0
+2023,Dutch Grand Prix,SAI,3.0,SOFT,11.0,41.0
+2023,Dutch Grand Prix,SAI,4.0,SOFT,42.0,60.0
+2023,Dutch Grand Prix,SAI,5.0,INTERMEDIATE,61.0,64.0
+2023,Dutch Grand Prix,SAI,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,RUS,1.0,SOFT,1.0,4.0
+2023,Dutch Grand Prix,RUS,2.0,INTERMEDIATE,5.0,10.0
+2023,Dutch Grand Prix,RUS,3.0,SOFT,11.0,16.0
+2023,Dutch Grand Prix,RUS,4.0,HARD,17.0,60.0
+2023,Dutch Grand Prix,RUS,5.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,RUS,6.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,RUS,7.0,INTERMEDIATE,65.0,67.0
+2023,Dutch Grand Prix,RUS,8.0,INTERMEDIATE,68.0,72.0
+2023,Dutch Grand Prix,BOT,1.0,SOFT,1.0,16.0
+2023,Dutch Grand Prix,BOT,2.0,MEDIUM,17.0,47.0
+2023,Dutch Grand Prix,BOT,3.0,SOFT,48.0,59.0
+2023,Dutch Grand Prix,BOT,4.0,INTERMEDIATE,60.0,63.0
+2023,Dutch Grand Prix,BOT,5.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,BOT,6.0,INTERMEDIATE,65.0,72.0
+2023,Dutch Grand Prix,PIA,1.0,SOFT,1.0,15.0
+2023,Dutch Grand Prix,PIA,2.0,SOFT,16.0,46.0
+2023,Dutch Grand Prix,PIA,3.0,MEDIUM,47.0,60.0
+2023,Dutch Grand Prix,PIA,4.0,INTERMEDIATE,61.0,63.0
+2023,Dutch Grand Prix,PIA,5.0,INTERMEDIATE,64.0,64.0
+2023,Dutch Grand Prix,PIA,6.0,INTERMEDIATE,65.0,72.0
+2023,Italian Grand Prix,VER,1.0,MEDIUM,1.0,20.0
+2023,Italian Grand Prix,VER,2.0,HARD,21.0,51.0
+2023,Italian Grand Prix,GAS,1.0,MEDIUM,1.0,10.0
+2023,Italian Grand Prix,GAS,2.0,HARD,11.0,31.0
+2023,Italian Grand Prix,GAS,3.0,MEDIUM,32.0,51.0
+2023,Italian Grand Prix,PER,1.0,MEDIUM,1.0,21.0
+2023,Italian Grand Prix,PER,2.0,HARD,22.0,51.0
+2023,Italian Grand Prix,ALO,1.0,MEDIUM,1.0,21.0
+2023,Italian Grand Prix,ALO,2.0,HARD,22.0,51.0
+2023,Italian Grand Prix,LEC,1.0,MEDIUM,1.0,20.0
+2023,Italian Grand Prix,LEC,2.0,HARD,21.0,51.0
+2023,Italian Grand Prix,STR,1.0,MEDIUM,1.0,20.0
+2023,Italian Grand Prix,STR,2.0,HARD,21.0,51.0
+2023,Italian Grand Prix,SAR,1.0,MEDIUM,1.0,14.0
+2023,Italian Grand Prix,SAR,2.0,HARD,15.0,51.0
+2023,Italian Grand Prix,MAG,1.0,HARD,1.0,12.0
+2023,Italian Grand Prix,MAG,2.0,MEDIUM,13.0,33.0
+2023,Italian Grand Prix,MAG,3.0,MEDIUM,34.0,51.0
+2023,Italian Grand Prix,TSU,1.0,MEDIUM,1.0,1.0
+2023,Italian Grand Prix,ALB,1.0,MEDIUM,1.0,15.0
+2023,Italian Grand Prix,ALB,2.0,HARD,16.0,51.0
+2023,Italian Grand Prix,ZHO,1.0,MEDIUM,1.0,11.0
+2023,Italian Grand Prix,ZHO,2.0,HARD,12.0,33.0
+2023,Italian Grand Prix,ZHO,3.0,MEDIUM,34.0,51.0
+2023,Italian Grand Prix,HUL,1.0,MEDIUM,1.0,14.0
+2023,Italian Grand Prix,HUL,2.0,HARD,15.0,39.0
+2023,Italian Grand Prix,HUL,3.0,MEDIUM,40.0,51.0
+2023,Italian Grand Prix,OCO,1.0,MEDIUM,1.0,24.0
+2023,Italian Grand Prix,OCO,2.0,HARD,25.0,39.0
+2023,Italian Grand Prix,NOR,1.0,MEDIUM,1.0,22.0
+2023,Italian Grand Prix,NOR,2.0,HARD,23.0,51.0
+2023,Italian Grand Prix,LAW,1.0,MEDIUM,1.0,13.0
+2023,Italian Grand Prix,LAW,2.0,HARD,14.0,33.0
+2023,Italian Grand Prix,LAW,3.0,MEDIUM,34.0,51.0
+2023,Italian Grand Prix,HAM,1.0,HARD,1.0,27.0
+2023,Italian Grand Prix,HAM,2.0,MEDIUM,28.0,51.0
+2023,Italian Grand Prix,SAI,1.0,MEDIUM,1.0,19.0
+2023,Italian Grand Prix,SAI,2.0,HARD,20.0,51.0
+2023,Italian Grand Prix,RUS,1.0,MEDIUM,1.0,19.0
+2023,Italian Grand Prix,RUS,2.0,HARD,20.0,51.0
+2023,Italian Grand Prix,BOT,1.0,HARD,1.0,25.0
+2023,Italian Grand Prix,BOT,2.0,MEDIUM,26.0,51.0
+2023,Italian Grand Prix,PIA,1.0,MEDIUM,1.0,23.0
+2023,Italian Grand Prix,PIA,2.0,HARD,24.0,41.0
+2023,Italian Grand Prix,PIA,3.0,MEDIUM,42.0,51.0
+2023,Singapore Grand Prix,VER,1.0,HARD,1.0,40.0
+2023,Singapore Grand Prix,VER,2.0,MEDIUM,41.0,62.0
+2023,Singapore Grand Prix,GAS,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,GAS,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,PER,1.0,HARD,1.0,39.0
+2023,Singapore Grand Prix,PER,2.0,MEDIUM,40.0,62.0
+2023,Singapore Grand Prix,ALO,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,ALO,2.0,HARD,21.0,44.0
+2023,Singapore Grand Prix,ALO,3.0,SOFT,45.0,62.0
+2023,Singapore Grand Prix,LEC,1.0,SOFT,1.0,20.0
+2023,Singapore Grand Prix,LEC,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,SAR,1.0,MEDIUM,1.0,19.0
+2023,Singapore Grand Prix,SAR,2.0,HARD,20.0,43.0
+2023,Singapore Grand Prix,SAR,3.0,MEDIUM,44.0,62.0
+2023,Singapore Grand Prix,MAG,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,MAG,2.0,HARD,21.0,43.0
+2023,Singapore Grand Prix,MAG,3.0,SOFT,44.0,62.0
+2023,Singapore Grand Prix,TSU,1.0,SOFT,1.0,1.0
+2023,Singapore Grand Prix,ALB,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,ALB,2.0,HARD,21.0,43.0
+2023,Singapore Grand Prix,ALB,3.0,MEDIUM,44.0,62.0
+2023,Singapore Grand Prix,ZHO,1.0,SOFT,1.0,2.0
+2023,Singapore Grand Prix,ZHO,2.0,HARD,3.0,20.0
+2023,Singapore Grand Prix,ZHO,3.0,MEDIUM,21.0,62.0
+2023,Singapore Grand Prix,HUL,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,HUL,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,OCO,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,OCO,2.0,HARD,21.0,43.0
+2023,Singapore Grand Prix,NOR,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,NOR,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,LAW,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,LAW,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,HAM,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,HAM,2.0,HARD,21.0,44.0
+2023,Singapore Grand Prix,HAM,3.0,MEDIUM,45.0,62.0
+2023,Singapore Grand Prix,SAI,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,SAI,2.0,HARD,21.0,62.0
+2023,Singapore Grand Prix,RUS,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,RUS,2.0,HARD,21.0,44.0
+2023,Singapore Grand Prix,RUS,3.0,MEDIUM,45.0,62.0
+2023,Singapore Grand Prix,BOT,1.0,HARD,1.0,40.0
+2023,Singapore Grand Prix,BOT,2.0,MEDIUM,41.0,52.0
+2023,Singapore Grand Prix,PIA,1.0,MEDIUM,1.0,20.0
+2023,Singapore Grand Prix,PIA,2.0,HARD,21.0,62.0
+2023,Japanese Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2023,Japanese Grand Prix,VER,2.0,MEDIUM,17.0,37.0
+2023,Japanese Grand Prix,VER,3.0,HARD,38.0,53.0
+2023,Japanese Grand Prix,NOR,1.0,MEDIUM,1.0,17.0
+2023,Japanese Grand Prix,NOR,2.0,HARD,18.0,36.0
+2023,Japanese Grand Prix,NOR,3.0,HARD,37.0,53.0
+2023,Japanese Grand Prix,PIA,1.0,MEDIUM,1.0,13.0
+2023,Japanese Grand Prix,PIA,2.0,HARD,14.0,35.0
+2023,Japanese Grand Prix,PIA,3.0,HARD,36.0,53.0
+2023,Japanese Grand Prix,LEC,1.0,MEDIUM,1.0,17.0
+2023,Japanese Grand Prix,LEC,2.0,MEDIUM,18.0,34.0
+2023,Japanese Grand Prix,LEC,3.0,HARD,35.0,53.0
+2023,Japanese Grand Prix,HAM,1.0,MEDIUM,1.0,16.0
+2023,Japanese Grand Prix,HAM,2.0,HARD,17.0,34.0
+2023,Japanese Grand Prix,HAM,3.0,HARD,35.0,53.0
+2023,Japanese Grand Prix,SAI,1.0,MEDIUM,1.0,18.0
+2023,Japanese Grand Prix,SAI,2.0,MEDIUM,19.0,38.0
+2023,Japanese Grand Prix,SAI,3.0,HARD,39.0,53.0
+2023,Japanese Grand Prix,RUS,1.0,MEDIUM,1.0,24.0
+2023,Japanese Grand Prix,RUS,2.0,HARD,25.0,53.0
+2023,Japanese Grand Prix,ALO,1.0,SOFT,1.0,11.0
+2023,Japanese Grand Prix,ALO,2.0,HARD,12.0,25.0
+2023,Japanese Grand Prix,ALO,3.0,HARD,26.0,53.0
+2023,Japanese Grand Prix,OCO,1.0,MEDIUM,1.0,1.0
+2023,Japanese Grand Prix,OCO,2.0,HARD,2.0,28.0
+2023,Japanese Grand Prix,OCO,3.0,HARD,29.0,53.0
+2023,Japanese Grand Prix,GAS,1.0,MEDIUM,1.0,18.0
+2023,Japanese Grand Prix,GAS,2.0,HARD,19.0,34.0
+2023,Japanese Grand Prix,GAS,3.0,HARD,35.0,53.0
+2023,Japanese Grand Prix,LAW,1.0,SOFT,1.0,10.0
+2023,Japanese Grand Prix,LAW,2.0,MEDIUM,11.0,25.0
+2023,Japanese Grand Prix,LAW,3.0,HARD,26.0,52.0
+2023,Japanese Grand Prix,TSU,1.0,SOFT,1.0,9.0
+2023,Japanese Grand Prix,TSU,2.0,MEDIUM,10.0,30.0
+2023,Japanese Grand Prix,TSU,3.0,HARD,31.0,52.0
+2023,Japanese Grand Prix,ZHO,1.0,SOFT,1.0,1.0
+2023,Japanese Grand Prix,ZHO,2.0,SOFT,2.0,10.0
+2023,Japanese Grand Prix,ZHO,3.0,SOFT,11.0,29.0
+2023,Japanese Grand Prix,ZHO,4.0,HARD,30.0,52.0
+2023,Japanese Grand Prix,HUL,1.0,SOFT,1.0,8.0
+2023,Japanese Grand Prix,HUL,2.0,MEDIUM,9.0,21.0
+2023,Japanese Grand Prix,HUL,3.0,HARD,22.0,37.0
+2023,Japanese Grand Prix,HUL,4.0,MEDIUM,38.0,52.0
+2023,Japanese Grand Prix,MAG,1.0,MEDIUM,1.0,12.0
+2023,Japanese Grand Prix,MAG,2.0,HARD,13.0,31.0
+2023,Japanese Grand Prix,MAG,3.0,HARD,32.0,52.0
+2023,Japanese Grand Prix,ALB,1.0,MEDIUM,1.0,1.0
+2023,Japanese Grand Prix,ALB,2.0,MEDIUM,2.0,13.0
+2023,Japanese Grand Prix,ALB,3.0,SOFT,14.0,26.0
+2023,Japanese Grand Prix,SAR,1.0,MEDIUM,1.0,2.0
+2023,Japanese Grand Prix,SAR,2.0,MEDIUM,3.0,5.0
+2023,Japanese Grand Prix,SAR,3.0,MEDIUM,6.0,21.0
+2023,Japanese Grand Prix,SAR,4.0,HARD,22.0,22.0
+2023,Japanese Grand Prix,STR,1.0,SOFT,1.0,14.0
+2023,Japanese Grand Prix,STR,2.0,MEDIUM,15.0,20.0
+2023,Japanese Grand Prix,PER,1.0,MEDIUM,1.0,2.0
+2023,Japanese Grand Prix,PER,2.0,HARD,3.0,12.0
+2023,Japanese Grand Prix,PER,3.0,SOFT,13.0,13.0
+2023,Japanese Grand Prix,PER,4.0,SOFT,14.0,14.0
+2023,Japanese Grand Prix,PER,5.0,SOFT,15.0,15.0
+2023,Japanese Grand Prix,BOT,1.0,SOFT,1.0,1.0
+2023,Japanese Grand Prix,BOT,2.0,SOFT,2.0,6.0
+2023,Japanese Grand Prix,BOT,3.0,HARD,7.0,7.0
+2023,Qatar Grand Prix,VER,1.0,MEDIUM,1.0,17.0
+2023,Qatar Grand Prix,VER,2.0,MEDIUM,18.0,34.0
+2023,Qatar Grand Prix,VER,3.0,HARD,35.0,51.0
+2023,Qatar Grand Prix,VER,4.0,MEDIUM,52.0,57.0
+2023,Qatar Grand Prix,PIA,1.0,MEDIUM,1.0,12.0
+2023,Qatar Grand Prix,PIA,2.0,MEDIUM,13.0,25.0
+2023,Qatar Grand Prix,PIA,3.0,MEDIUM,26.0,43.0
+2023,Qatar Grand Prix,PIA,4.0,HARD,44.0,57.0
+2023,Qatar Grand Prix,NOR,1.0,MEDIUM,1.0,13.0
+2023,Qatar Grand Prix,NOR,2.0,MEDIUM,14.0,27.0
+2023,Qatar Grand Prix,NOR,3.0,MEDIUM,28.0,44.0
+2023,Qatar Grand Prix,NOR,4.0,HARD,45.0,57.0
+2023,Qatar Grand Prix,RUS,1.0,MEDIUM,1.0,1.0
+2023,Qatar Grand Prix,RUS,2.0,MEDIUM,2.0,14.0
+2023,Qatar Grand Prix,RUS,3.0,MEDIUM,15.0,32.0
+2023,Qatar Grand Prix,RUS,4.0,HARD,33.0,50.0
+2023,Qatar Grand Prix,RUS,5.0,SOFT,51.0,57.0
+2023,Qatar Grand Prix,LEC,1.0,MEDIUM,1.0,12.0
+2023,Qatar Grand Prix,LEC,2.0,MEDIUM,13.0,25.0
+2023,Qatar Grand Prix,LEC,3.0,HARD,26.0,43.0
+2023,Qatar Grand Prix,LEC,4.0,MEDIUM,44.0,57.0
+2023,Qatar Grand Prix,ALO,1.0,MEDIUM,1.0,11.0
+2023,Qatar Grand Prix,ALO,2.0,MEDIUM,12.0,26.0
+2023,Qatar Grand Prix,ALO,3.0,HARD,27.0,44.0
+2023,Qatar Grand Prix,ALO,4.0,MEDIUM,45.0,57.0
+2023,Qatar Grand Prix,OCO,1.0,MEDIUM,1.0,10.0
+2023,Qatar Grand Prix,OCO,2.0,MEDIUM,11.0,25.0
+2023,Qatar Grand Prix,OCO,3.0,HARD,26.0,43.0
+2023,Qatar Grand Prix,OCO,4.0,MEDIUM,44.0,57.0
+2023,Qatar Grand Prix,BOT,1.0,SOFT,1.0,3.0
+2023,Qatar Grand Prix,BOT,2.0,MEDIUM,4.0,21.0
+2023,Qatar Grand Prix,BOT,3.0,HARD,22.0,39.0
+2023,Qatar Grand Prix,BOT,4.0,HARD,40.0,57.0
+2023,Qatar Grand Prix,ZHO,1.0,MEDIUM,1.0,18.0
+2023,Qatar Grand Prix,ZHO,2.0,HARD,19.0,35.0
+2023,Qatar Grand Prix,ZHO,3.0,HARD,36.0,52.0
+2023,Qatar Grand Prix,ZHO,4.0,SOFT,53.0,57.0
+2023,Qatar Grand Prix,PER,1.0,HARD,1.0,17.0
+2023,Qatar Grand Prix,PER,2.0,MEDIUM,18.0,31.0
+2023,Qatar Grand Prix,PER,3.0,MEDIUM,32.0,43.0
+2023,Qatar Grand Prix,PER,4.0,MEDIUM,44.0,57.0
+2023,Qatar Grand Prix,STR,1.0,MEDIUM,1.0,3.0
+2023,Qatar Grand Prix,STR,2.0,MEDIUM,4.0,21.0
+2023,Qatar Grand Prix,STR,3.0,HARD,22.0,39.0
+2023,Qatar Grand Prix,STR,4.0,MEDIUM,40.0,57.0
+2023,Qatar Grand Prix,GAS,1.0,MEDIUM,1.0,11.0
+2023,Qatar Grand Prix,GAS,2.0,MEDIUM,12.0,26.0
+2023,Qatar Grand Prix,GAS,3.0,HARD,27.0,44.0
+2023,Qatar Grand Prix,GAS,4.0,MEDIUM,45.0,57.0
+2023,Qatar Grand Prix,ALB,1.0,MEDIUM,1.0,18.0
+2023,Qatar Grand Prix,ALB,2.0,MEDIUM,19.0,31.0
+2023,Qatar Grand Prix,ALB,3.0,HARD,32.0,44.0
+2023,Qatar Grand Prix,ALB,4.0,HARD,45.0,57.0
+2023,Qatar Grand Prix,MAG,1.0,SOFT,1.0,3.0
+2023,Qatar Grand Prix,MAG,2.0,MEDIUM,4.0,21.0
+2023,Qatar Grand Prix,MAG,3.0,HARD,22.0,39.0
+2023,Qatar Grand Prix,MAG,4.0,HARD,40.0,56.0
+2023,Qatar Grand Prix,TSU,1.0,MEDIUM,1.0,9.0
+2023,Qatar Grand Prix,TSU,2.0,MEDIUM,10.0,22.0
+2023,Qatar Grand Prix,TSU,3.0,HARD,23.0,40.0
+2023,Qatar Grand Prix,TSU,4.0,HARD,41.0,56.0
+2023,Qatar Grand Prix,HUL,1.0,MEDIUM,1.0,13.0
+2023,Qatar Grand Prix,HUL,2.0,HARD,14.0,27.0
+2023,Qatar Grand Prix,HUL,3.0,MEDIUM,28.0,39.0
+2023,Qatar Grand Prix,HUL,4.0,HARD,40.0,56.0
+2023,Qatar Grand Prix,LAW,1.0,SOFT,1.0,3.0
+2023,Qatar Grand Prix,LAW,2.0,HARD,4.0,21.0
+2023,Qatar Grand Prix,LAW,3.0,HARD,22.0,39.0
+2023,Qatar Grand Prix,LAW,4.0,MEDIUM,40.0,56.0
+2023,Qatar Grand Prix,SAR,1.0,MEDIUM,1.0,13.0
+2023,Qatar Grand Prix,SAR,2.0,MEDIUM,14.0,26.0
+2023,Qatar Grand Prix,SAR,3.0,HARD,27.0,40.0
+2023,Qatar Grand Prix,HAM,1.0,SOFT,1.0,1.0
+2023,United States Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2023,United States Grand Prix,VER,2.0,MEDIUM,17.0,35.0
+2023,United States Grand Prix,VER,3.0,HARD,36.0,56.0
+2023,United States Grand Prix,NOR,1.0,MEDIUM,1.0,17.0
+2023,United States Grand Prix,NOR,2.0,HARD,18.0,34.0
+2023,United States Grand Prix,NOR,3.0,HARD,35.0,56.0
+2023,United States Grand Prix,SAI,1.0,MEDIUM,1.0,17.0
+2023,United States Grand Prix,SAI,2.0,MEDIUM,18.0,35.0
+2023,United States Grand Prix,SAI,3.0,HARD,36.0,56.0
+2023,United States Grand Prix,PER,1.0,MEDIUM,1.0,17.0
+2023,United States Grand Prix,PER,2.0,MEDIUM,18.0,37.0
+2023,United States Grand Prix,PER,3.0,HARD,38.0,56.0
+2023,United States Grand Prix,RUS,1.0,MEDIUM,1.0,21.0
+2023,United States Grand Prix,RUS,2.0,HARD,22.0,39.0
+2023,United States Grand Prix,RUS,3.0,MEDIUM,40.0,56.0
+2023,United States Grand Prix,GAS,1.0,MEDIUM,1.0,18.0
+2023,United States Grand Prix,GAS,2.0,MEDIUM,19.0,37.0
+2023,United States Grand Prix,GAS,3.0,HARD,38.0,56.0
+2023,United States Grand Prix,STR,1.0,HARD,1.0,20.0
+2023,United States Grand Prix,STR,2.0,MEDIUM,21.0,40.0
+2023,United States Grand Prix,STR,3.0,MEDIUM,41.0,56.0
+2023,United States Grand Prix,TSU,1.0,MEDIUM,1.0,17.0
+2023,United States Grand Prix,TSU,2.0,HARD,18.0,34.0
+2023,United States Grand Prix,TSU,3.0,MEDIUM,35.0,54.0
+2023,United States Grand Prix,TSU,4.0,SOFT,55.0,56.0
+2023,United States Grand Prix,ALB,1.0,MEDIUM,1.0,10.0
+2023,United States Grand Prix,ALB,2.0,HARD,11.0,29.0
+2023,United States Grand Prix,ALB,3.0,MEDIUM,30.0,56.0
+2023,United States Grand Prix,SAR,1.0,MEDIUM,1.0,11.0
+2023,United States Grand Prix,SAR,2.0,HARD,12.0,32.0
+2023,United States Grand Prix,SAR,3.0,MEDIUM,33.0,56.0
+2023,United States Grand Prix,HUL,1.0,HARD,1.0,19.0
+2023,United States Grand Prix,HUL,2.0,MEDIUM,20.0,34.0
+2023,United States Grand Prix,HUL,3.0,MEDIUM,35.0,56.0
+2023,United States Grand Prix,BOT,1.0,MEDIUM,1.0,10.0
+2023,United States Grand Prix,BOT,2.0,HARD,11.0,28.0
+2023,United States Grand Prix,BOT,3.0,HARD,29.0,56.0
+2023,United States Grand Prix,ZHO,1.0,MEDIUM,1.0,9.0
+2023,United States Grand Prix,ZHO,2.0,HARD,10.0,27.0
+2023,United States Grand Prix,ZHO,3.0,HARD,28.0,55.0
+2023,United States Grand Prix,MAG,1.0,MEDIUM,1.0,10.0
+2023,United States Grand Prix,MAG,2.0,HARD,11.0,29.0
+2023,United States Grand Prix,MAG,3.0,MEDIUM,30.0,55.0
+2023,United States Grand Prix,RIC,1.0,MEDIUM,1.0,22.0
+2023,United States Grand Prix,RIC,2.0,HARD,23.0,47.0
+2023,United States Grand Prix,RIC,3.0,SOFT,48.0,55.0
+2023,United States Grand Prix,ALO,1.0,MEDIUM,1.0,19.0
+2023,United States Grand Prix,ALO,2.0,MEDIUM,20.0,42.0
+2023,United States Grand Prix,ALO,3.0,HARD,43.0,49.0
+2023,United States Grand Prix,PIA,1.0,MEDIUM,1.0,10.0
+2023,United States Grand Prix,OCO,1.0,MEDIUM,1.0,6.0
+2023,United States Grand Prix,HAM,1.0,MEDIUM,1.0,20.0
+2023,United States Grand Prix,HAM,2.0,HARD,21.0,38.0
+2023,United States Grand Prix,HAM,3.0,MEDIUM,39.0,56.0
+2023,United States Grand Prix,LEC,1.0,MEDIUM,1.0,23.0
+2023,United States Grand Prix,LEC,2.0,HARD,24.0,56.0
+2023,Mexico City Grand Prix,VER,1.0,MEDIUM,1.0,19.0
+2023,Mexico City Grand Prix,VER,2.0,HARD,20.0,33.0
+2023,Mexico City Grand Prix,VER,3.0,HARD,34.0,34.0
+2023,Mexico City Grand Prix,VER,4.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,GAS,1.0,MEDIUM,1.0,28.0
+2023,Mexico City Grand Prix,GAS,2.0,HARD,29.0,34.0
+2023,Mexico City Grand Prix,GAS,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,PER,1.0,MEDIUM,1.0,1.0
+2023,Mexico City Grand Prix,ALO,1.0,MEDIUM,1.0,29.0
+2023,Mexico City Grand Prix,ALO,2.0,HARD,30.0,34.0
+2023,Mexico City Grand Prix,ALO,3.0,HARD,35.0,47.0
+2023,Mexico City Grand Prix,LEC,1.0,MEDIUM,1.0,31.0
+2023,Mexico City Grand Prix,LEC,2.0,HARD,32.0,34.0
+2023,Mexico City Grand Prix,LEC,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,STR,1.0,MEDIUM,1.0,30.0
+2023,Mexico City Grand Prix,STR,2.0,HARD,31.0,34.0
+2023,Mexico City Grand Prix,STR,3.0,HARD,35.0,66.0
+2023,Mexico City Grand Prix,SAR,1.0,MEDIUM,1.0,22.0
+2023,Mexico City Grand Prix,SAR,2.0,HARD,23.0,34.0
+2023,Mexico City Grand Prix,SAR,3.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,MAG,1.0,MEDIUM,1.0,23.0
+2023,Mexico City Grand Prix,MAG,2.0,HARD,24.0,32.0
+2023,Mexico City Grand Prix,TSU,1.0,MEDIUM,1.0,9.0
+2023,Mexico City Grand Prix,TSU,2.0,HARD,10.0,34.0
+2023,Mexico City Grand Prix,TSU,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,ALB,1.0,HARD,1.0,33.0
+2023,Mexico City Grand Prix,ALB,2.0,MEDIUM,34.0,34.0
+2023,Mexico City Grand Prix,ALB,3.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,ZHO,1.0,MEDIUM,1.0,21.0
+2023,Mexico City Grand Prix,ZHO,2.0,HARD,22.0,34.0
+2023,Mexico City Grand Prix,ZHO,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,HUL,1.0,MEDIUM,1.0,23.0
+2023,Mexico City Grand Prix,HUL,2.0,HARD,24.0,34.0
+2023,Mexico City Grand Prix,HUL,3.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,RIC,1.0,MEDIUM,1.0,27.0
+2023,Mexico City Grand Prix,RIC,2.0,HARD,28.0,34.0
+2023,Mexico City Grand Prix,RIC,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,OCO,1.0,HARD,1.0,34.0
+2023,Mexico City Grand Prix,OCO,2.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,NOR,1.0,SOFT,1.0,11.0
+2023,Mexico City Grand Prix,NOR,2.0,HARD,12.0,33.0
+2023,Mexico City Grand Prix,NOR,3.0,MEDIUM,34.0,34.0
+2023,Mexico City Grand Prix,NOR,4.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,HAM,1.0,MEDIUM,1.0,24.0
+2023,Mexico City Grand Prix,HAM,2.0,HARD,25.0,34.0
+2023,Mexico City Grand Prix,HAM,3.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,SAI,1.0,MEDIUM,1.0,30.0
+2023,Mexico City Grand Prix,SAI,2.0,HARD,31.0,34.0
+2023,Mexico City Grand Prix,SAI,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,RUS,1.0,MEDIUM,1.0,26.0
+2023,Mexico City Grand Prix,RUS,2.0,HARD,27.0,34.0
+2023,Mexico City Grand Prix,RUS,3.0,MEDIUM,35.0,71.0
+2023,Mexico City Grand Prix,BOT,1.0,MEDIUM,1.0,31.0
+2023,Mexico City Grand Prix,BOT,2.0,HARD,32.0,34.0
+2023,Mexico City Grand Prix,BOT,3.0,HARD,35.0,71.0
+2023,Mexico City Grand Prix,PIA,1.0,MEDIUM,1.0,25.0
+2023,Mexico City Grand Prix,PIA,2.0,HARD,26.0,34.0
+2023,Mexico City Grand Prix,PIA,3.0,MEDIUM,35.0,71.0
+2023,São Paulo Grand Prix,VER,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,VER,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,VER,3.0,SOFT,3.0,27.0
+2023,São Paulo Grand Prix,VER,4.0,MEDIUM,28.0,56.0
+2023,São Paulo Grand Prix,VER,5.0,SOFT,57.0,71.0
+2023,São Paulo Grand Prix,NOR,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,NOR,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,NOR,3.0,SOFT,3.0,27.0
+2023,São Paulo Grand Prix,NOR,4.0,MEDIUM,28.0,59.0
+2023,São Paulo Grand Prix,NOR,5.0,SOFT,60.0,71.0
+2023,São Paulo Grand Prix,ALO,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,ALO,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,ALO,3.0,SOFT,3.0,25.0
+2023,São Paulo Grand Prix,ALO,4.0,MEDIUM,26.0,47.0
+2023,São Paulo Grand Prix,ALO,5.0,SOFT,48.0,71.0
+2023,São Paulo Grand Prix,PER,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,PER,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,PER,3.0,SOFT,3.0,20.0
+2023,São Paulo Grand Prix,PER,4.0,MEDIUM,21.0,46.0
+2023,São Paulo Grand Prix,PER,5.0,SOFT,47.0,71.0
+2023,São Paulo Grand Prix,STR,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,STR,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,STR,3.0,SOFT,3.0,22.0
+2023,São Paulo Grand Prix,STR,4.0,MEDIUM,23.0,52.0
+2023,São Paulo Grand Prix,STR,5.0,SOFT,53.0,71.0
+2023,São Paulo Grand Prix,SAI,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,SAI,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,SAI,3.0,SOFT,3.0,26.0
+2023,São Paulo Grand Prix,SAI,4.0,MEDIUM,27.0,51.0
+2023,São Paulo Grand Prix,SAI,5.0,SOFT,52.0,71.0
+2023,São Paulo Grand Prix,GAS,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,GAS,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,GAS,3.0,SOFT,3.0,26.0
+2023,São Paulo Grand Prix,GAS,4.0,MEDIUM,27.0,46.0
+2023,São Paulo Grand Prix,GAS,5.0,SOFT,47.0,71.0
+2023,São Paulo Grand Prix,HAM,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,HAM,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,HAM,3.0,SOFT,3.0,18.0
+2023,São Paulo Grand Prix,HAM,4.0,MEDIUM,19.0,46.0
+2023,São Paulo Grand Prix,HAM,5.0,SOFT,47.0,71.0
+2023,São Paulo Grand Prix,TSU,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,TSU,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,TSU,3.0,SOFT,3.0,26.0
+2023,São Paulo Grand Prix,TSU,4.0,MEDIUM,27.0,55.0
+2023,São Paulo Grand Prix,TSU,5.0,SOFT,56.0,71.0
+2023,São Paulo Grand Prix,OCO,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,OCO,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,OCO,3.0,SOFT,3.0,14.0
+2023,São Paulo Grand Prix,OCO,4.0,MEDIUM,15.0,31.0
+2023,São Paulo Grand Prix,OCO,5.0,SOFT,32.0,51.0
+2023,São Paulo Grand Prix,OCO,6.0,SOFT,52.0,70.0
+2023,São Paulo Grand Prix,SAR,1.0,MEDIUM,1.0,1.0
+2023,São Paulo Grand Prix,SAR,2.0,MEDIUM,2.0,2.0
+2023,São Paulo Grand Prix,SAR,3.0,SOFT,3.0,17.0
+2023,São Paulo Grand Prix,SAR,4.0,SOFT,18.0,44.0
+2023,São Paulo Grand Prix,SAR,5.0,SOFT,45.0,70.0
+2023,São Paulo Grand Prix,HUL,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,HUL,2.0,MEDIUM,2.0,2.0
+2023,São Paulo Grand Prix,HUL,3.0,SOFT,3.0,21.0
+2023,São Paulo Grand Prix,HUL,4.0,SOFT,22.0,46.0
+2023,São Paulo Grand Prix,HUL,5.0,SOFT,47.0,70.0
+2023,São Paulo Grand Prix,RIC,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,RIC,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,RIC,3.0,SOFT,3.0,26.0
+2023,São Paulo Grand Prix,RIC,4.0,MEDIUM,27.0,55.0
+2023,São Paulo Grand Prix,RIC,5.0,SOFT,56.0,70.0
+2023,São Paulo Grand Prix,PIA,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,PIA,2.0,MEDIUM,2.0,2.0
+2023,São Paulo Grand Prix,PIA,3.0,MEDIUM,3.0,24.0
+2023,São Paulo Grand Prix,PIA,4.0,SOFT,25.0,52.0
+2023,São Paulo Grand Prix,PIA,5.0,SOFT,53.0,69.0
+2023,São Paulo Grand Prix,RUS,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,RUS,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,RUS,3.0,SOFT,3.0,19.0
+2023,São Paulo Grand Prix,RUS,4.0,MEDIUM,20.0,45.0
+2023,São Paulo Grand Prix,RUS,5.0,SOFT,46.0,57.0
+2023,São Paulo Grand Prix,BOT,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,BOT,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,BOT,3.0,SOFT,3.0,18.0
+2023,São Paulo Grand Prix,BOT,4.0,MEDIUM,19.0,39.0
+2023,São Paulo Grand Prix,ZHO,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,ZHO,2.0,SOFT,2.0,2.0
+2023,São Paulo Grand Prix,ZHO,3.0,SOFT,3.0,15.0
+2023,São Paulo Grand Prix,ZHO,4.0,MEDIUM,16.0,22.0
+2023,São Paulo Grand Prix,MAG,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,ALB,1.0,SOFT,1.0,1.0
+2023,São Paulo Grand Prix,LEC,1.0,SOFT,1.0,1.0
+2023,Las Vegas Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2023,Las Vegas Grand Prix,VER,2.0,HARD,17.0,26.0
+2023,Las Vegas Grand Prix,VER,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,GAS,1.0,MEDIUM,1.0,17.0
+2023,Las Vegas Grand Prix,GAS,2.0,HARD,18.0,50.0
+2023,Las Vegas Grand Prix,PER,1.0,MEDIUM,1.0,1.0
+2023,Las Vegas Grand Prix,PER,2.0,HARD,2.0,26.0
+2023,Las Vegas Grand Prix,PER,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,ALO,1.0,MEDIUM,1.0,1.0
+2023,Las Vegas Grand Prix,ALO,2.0,HARD,2.0,26.0
+2023,Las Vegas Grand Prix,ALO,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,LEC,1.0,MEDIUM,1.0,21.0
+2023,Las Vegas Grand Prix,LEC,2.0,HARD,22.0,50.0
+2023,Las Vegas Grand Prix,STR,1.0,SOFT,1.0,3.0
+2023,Las Vegas Grand Prix,STR,2.0,HARD,4.0,26.0
+2023,Las Vegas Grand Prix,STR,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,SAR,1.0,MEDIUM,1.0,15.0
+2023,Las Vegas Grand Prix,SAR,2.0,HARD,16.0,50.0
+2023,Las Vegas Grand Prix,MAG,1.0,MEDIUM,1.0,14.0
+2023,Las Vegas Grand Prix,MAG,2.0,HARD,15.0,26.0
+2023,Las Vegas Grand Prix,MAG,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,TSU,1.0,SOFT,1.0,10.0
+2023,Las Vegas Grand Prix,TSU,2.0,MEDIUM,11.0,21.0
+2023,Las Vegas Grand Prix,TSU,3.0,HARD,22.0,47.0
+2023,Las Vegas Grand Prix,ALB,1.0,MEDIUM,1.0,16.0
+2023,Las Vegas Grand Prix,ALB,2.0,HARD,17.0,50.0
+2023,Las Vegas Grand Prix,ZHO,1.0,HARD,1.0,26.0
+2023,Las Vegas Grand Prix,ZHO,2.0,MEDIUM,27.0,50.0
+2023,Las Vegas Grand Prix,HUL,1.0,MEDIUM,1.0,12.0
+2023,Las Vegas Grand Prix,HUL,2.0,HARD,13.0,26.0
+2023,Las Vegas Grand Prix,HUL,3.0,HARD,27.0,46.0
+2023,Las Vegas Grand Prix,RIC,1.0,MEDIUM,1.0,17.0
+2023,Las Vegas Grand Prix,RIC,2.0,HARD,18.0,50.0
+2023,Las Vegas Grand Prix,OCO,1.0,MEDIUM,1.0,20.0
+2023,Las Vegas Grand Prix,OCO,2.0,HARD,21.0,50.0
+2023,Las Vegas Grand Prix,NOR,1.0,MEDIUM,1.0,3.0
+2023,Las Vegas Grand Prix,HAM,1.0,HARD,1.0,17.0
+2023,Las Vegas Grand Prix,HAM,2.0,MEDIUM,18.0,26.0
+2023,Las Vegas Grand Prix,HAM,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,SAI,1.0,MEDIUM,1.0,3.0
+2023,Las Vegas Grand Prix,SAI,2.0,HARD,4.0,26.0
+2023,Las Vegas Grand Prix,SAI,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,RUS,1.0,MEDIUM,1.0,15.0
+2023,Las Vegas Grand Prix,RUS,2.0,HARD,16.0,26.0
+2023,Las Vegas Grand Prix,RUS,3.0,HARD,27.0,50.0
+2023,Las Vegas Grand Prix,BOT,1.0,MEDIUM,1.0,1.0
+2023,Las Vegas Grand Prix,BOT,2.0,HARD,2.0,24.0
+2023,Las Vegas Grand Prix,BOT,3.0,MEDIUM,25.0,50.0
+2023,Las Vegas Grand Prix,PIA,1.0,HARD,1.0,16.0
+2023,Las Vegas Grand Prix,PIA,2.0,HARD,17.0,43.0
+2023,Las Vegas Grand Prix,PIA,3.0,MEDIUM,44.0,50.0
+2023,Abu Dhabi Grand Prix,VER,1.0,MEDIUM,1.0,16.0
+2023,Abu Dhabi Grand Prix,VER,2.0,HARD,17.0,43.0
+2023,Abu Dhabi Grand Prix,VER,3.0,HARD,44.0,58.0
+2023,Abu Dhabi Grand Prix,LEC,1.0,MEDIUM,1.0,17.0
+2023,Abu Dhabi Grand Prix,LEC,2.0,HARD,18.0,35.0
+2023,Abu Dhabi Grand Prix,LEC,3.0,HARD,36.0,58.0
+2023,Abu Dhabi Grand Prix,RUS,1.0,MEDIUM,1.0,14.0
+2023,Abu Dhabi Grand Prix,RUS,2.0,HARD,15.0,34.0
+2023,Abu Dhabi Grand Prix,RUS,3.0,HARD,35.0,58.0
+2023,Abu Dhabi Grand Prix,PER,1.0,MEDIUM,1.0,17.0
+2023,Abu Dhabi Grand Prix,PER,2.0,HARD,18.0,42.0
+2023,Abu Dhabi Grand Prix,PER,3.0,HARD,43.0,58.0
+2023,Abu Dhabi Grand Prix,NOR,1.0,MEDIUM,1.0,14.0
+2023,Abu Dhabi Grand Prix,NOR,2.0,HARD,15.0,33.0
+2023,Abu Dhabi Grand Prix,NOR,3.0,HARD,34.0,58.0
+2023,Abu Dhabi Grand Prix,PIA,1.0,MEDIUM,1.0,13.0
+2023,Abu Dhabi Grand Prix,PIA,2.0,HARD,14.0,36.0
+2023,Abu Dhabi Grand Prix,PIA,3.0,HARD,37.0,58.0
+2023,Abu Dhabi Grand Prix,ALO,1.0,MEDIUM,1.0,12.0
+2023,Abu Dhabi Grand Prix,ALO,2.0,HARD,13.0,36.0
+2023,Abu Dhabi Grand Prix,ALO,3.0,HARD,37.0,58.0
+2023,Abu Dhabi Grand Prix,TSU,1.0,MEDIUM,1.0,22.0
+2023,Abu Dhabi Grand Prix,TSU,2.0,HARD,23.0,58.0
+2023,Abu Dhabi Grand Prix,HAM,1.0,MEDIUM,1.0,15.0
+2023,Abu Dhabi Grand Prix,HAM,2.0,HARD,16.0,35.0
+2023,Abu Dhabi Grand Prix,HAM,3.0,HARD,36.0,58.0
+2023,Abu Dhabi Grand Prix,STR,1.0,HARD,1.0,22.0
+2023,Abu Dhabi Grand Prix,STR,2.0,HARD,23.0,42.0
+2023,Abu Dhabi Grand Prix,STR,3.0,MEDIUM,43.0,58.0
+2023,Abu Dhabi Grand Prix,RIC,1.0,MEDIUM,1.0,7.0
+2023,Abu Dhabi Grand Prix,RIC,2.0,HARD,8.0,31.0
+2023,Abu Dhabi Grand Prix,RIC,3.0,HARD,32.0,58.0
+2023,Abu Dhabi Grand Prix,OCO,1.0,MEDIUM,1.0,15.0
+2023,Abu Dhabi Grand Prix,OCO,2.0,HARD,16.0,58.0
+2023,Abu Dhabi Grand Prix,GAS,1.0,MEDIUM,1.0,17.0
+2023,Abu Dhabi Grand Prix,GAS,2.0,HARD,18.0,32.0
+2023,Abu Dhabi Grand Prix,GAS,3.0,HARD,33.0,58.0
+2023,Abu Dhabi Grand Prix,ALB,1.0,MEDIUM,1.0,16.0
+2023,Abu Dhabi Grand Prix,ALB,2.0,HARD,17.0,43.0
+2023,Abu Dhabi Grand Prix,ALB,3.0,HARD,44.0,58.0
+2023,Abu Dhabi Grand Prix,HUL,1.0,MEDIUM,1.0,13.0
+2023,Abu Dhabi Grand Prix,HUL,2.0,HARD,14.0,33.0
+2023,Abu Dhabi Grand Prix,HUL,3.0,HARD,34.0,58.0
+2023,Abu Dhabi Grand Prix,SAR,1.0,MEDIUM,1.0,15.0
+2023,Abu Dhabi Grand Prix,SAR,2.0,HARD,16.0,41.0
+2023,Abu Dhabi Grand Prix,SAR,3.0,HARD,42.0,58.0
+2023,Abu Dhabi Grand Prix,ZHO,1.0,MEDIUM,1.0,13.0
+2023,Abu Dhabi Grand Prix,ZHO,2.0,HARD,14.0,37.0
+2023,Abu Dhabi Grand Prix,ZHO,3.0,MEDIUM,38.0,58.0
+2023,Abu Dhabi Grand Prix,SAI,1.0,HARD,1.0,23.0
+2023,Abu Dhabi Grand Prix,SAI,2.0,HARD,24.0,56.0
+2023,Abu Dhabi Grand Prix,SAI,3.0,SOFT,57.0,57.0
+2023,Abu Dhabi Grand Prix,BOT,1.0,HARD,1.0,29.0
+2023,Abu Dhabi Grand Prix,BOT,2.0,MEDIUM,30.0,57.0
+2023,Abu Dhabi Grand Prix,MAG,1.0,MEDIUM,1.0,5.0
+2023,Abu Dhabi Grand Prix,MAG,2.0,HARD,6.0,22.0
+2023,Abu Dhabi Grand Prix,MAG,3.0,HARD,23.0,57.0
