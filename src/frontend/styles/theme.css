@@ -1,0 +1,120 @@
+/* F1 Race Engineer / Pit Wall Theme */
+
+/* Import a tactical monospaced font */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+/* Global Streamlit Overrides */
+.stApp {
+    background-color: #050505 !important;
+    color: #e0e0e0 !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+/* Hide Streamlit header/footer */
+header {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Custom Title */
+.glow-title {
+    color: #00E5FF;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+    letter-spacing: 2px;
+    margin-bottom: 0px !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+/* Subtitle */
+.sub-title {
+    color: #888888;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+/* Chat Messages Container Override */
+.stChatMessage {
+    background-color: transparent !important;
+}
+
+/* Avatar styling */
+.stChatMessage [data-testid="chatAvatarIcon-user"] {
+    background-color: #222222 !important;
+    color: #888 !important;
+    border-radius: 2px !important;
+}
+.stChatMessage [data-testid="chatAvatarIcon-assistant"] {
+    background-color: #00E5FF !important;
+    color: #000 !important;
+    border-radius: 2px !important;
+}
+
+/* Message Text Overrides */
+.stChatMessage [data-testid="stMarkdownContainer"] p {
+    font-family: 'Share Tech Mono', monospace !important;
+    font-size: 1.1rem !important;
+}
+
+/* Assistant (Race Engineer) Messages */
+.stChatMessage.assistant {
+    border-left: 3px solid #00E5FF;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+}
+.stChatMessage.assistant [data-testid="stMarkdownContainer"] p {
+    color: #00E5FF !important;
+    font-weight: bold;
+    text-shadow: 0 0 5px rgba(0, 229, 255, 0.3);
+}
+
+/* User Messages */
+.stChatMessage.user {
+    border-right: 3px solid #444;
+    padding-right: 1rem;
+    margin-bottom: 1rem;
+}
+.stChatMessage.user [data-testid="stMarkdownContainer"] p {
+    color: #aaaaaa !important;
+}
+
+/* Chat Input Styling */
+.stChatInput {
+    background-color: #0a0a0a !important;
+    border: 1px solid #333 !important;
+    border-radius: 0px !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+.stChatInput textarea {
+    color: #00E5FF !important;
+}
+
+/* Send Button Icon */
+.stChatInput button {
+    color: #00E5FF !important;
+}
+.stChatInput button:hover {
+    color: #fff !important;
+    background-color: #00E5FF !important;
+}
+
+/* Status Messages / Spinners */
+.stSpinner > div > div > p {
+    color: #FFC107 !important; /* Warning Yellow for "Thinking..." */
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #0a0a0a !important;
+    border-right: 1px solid #222 !important;
+}
+
+[data-testid="stSidebar"] h1, 
+[data-testid="stSidebar"] h2, 
+[data-testid="stSidebar"] h3 {
+    color: #00E5FF !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
