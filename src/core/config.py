@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     model_config = ConfigDict(env_file=".env", env_file_encoding="utf-8")
 
     openrouter_api_key: str = ""
-    openrouter_model: str = "google/gemini-2.0-flash-001"
+    openrouter_model: str = "google/gemini-2.5-flash-lite"
     chroma_db_path: str = "data/vector_db"
 
 # Global singleton config object imported across the system

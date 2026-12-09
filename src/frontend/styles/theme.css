@@ -118,3 +118,28 @@ footer {visibility: hidden;}
     color: #00E5FF !important;
     font-family: 'Share Tech Mono', monospace !important;
 }
+
+/* Telemetry Toggle Button */
+.stButton > button {
+    background-color: #0a0a0a !important;
+    color: #00E5FF !important;
+    border: 1px solid #00E5FF !important;
+    border-radius: 2px !important;
+    font-family: 'Share Tech Mono', monospace !important;
+    font-size: 0.85rem !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    transition: all 0.2s ease !important;
+}
+.stButton > button:hover {
+    background-color: #00E5FF !important;
+    color: #050505 !important;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.45) !important;
+}
+
+/* Bordered Telemetry Side Panel */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #0a0a0a !important;
+    border: 1px solid #1e2e33 !important;
+    border-radius: 4px !important;
+}

@@ -1,42 +1,242 @@
 {
+  "yas marina": {
+    "display_name": "Abu Dhabi Grand Prix",
+    "total_laps": 58,
+    "track_type": "Permanent",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 22.6,
+    "typical_strategy": "1-Stop or 2-Stop",
+    "tactical_bias": "Rear-limited traction zones create moderate-high wear; undercut is effective in the middle stint."
+  },
+  "melbourne": {
+    "display_name": "Australian Grand Prix",
+    "total_laps": 58,
+    "track_type": "Street / Parkland",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 20.7,
+    "typical_strategy": "1-Stop or 2-Stop",
+    "tactical_bias": "High Safety Car / VSC probability; moderate undercut gain with DRS zones."
+  },
+  "spielberg": {
+    "display_name": "Austrian Grand Prix",
+    "total_laps": 71,
+    "track_type": "Permanent, Short Lap",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 21.9,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Three DRS zones make overtaking easy; short lap amplifies undercut and tire-delta gains."
+  },
+  "baku": {
+    "display_name": "Azerbaijan Grand Prix",
+    "total_laps": 51,
+    "track_type": "Street",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 21.8,
+    "typical_strategy": "1-Stop (Safety Car dependent)",
+    "tactical_bias": "Massive slipstream allows on-track passing; stay alert for sudden Safety Car pit windows."
+  },
   "bahrain": {
+    "display_name": "Bahrain Grand Prix",
+    "total_laps": 57,
     "track_type": "Permanent",
     "overtaking_difficulty": "Low",
     "degradation_level": "High",
-    "pit_lane_time_loss": 23.0,
+    "pit_lane_time_loss": 24.4,
     "typical_strategy": "2-Stop",
     "tactical_bias": "Undercut is very powerful; prioritize fresh rubber over track position."
   },
+  "spa": {
+    "display_name": "Belgian Grand Prix",
+    "total_laps": 44,
+    "track_type": "Permanent, High-Speed",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "High",
+    "pit_lane_time_loss": 18.3,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Kemmel straight makes overtaking easy; prioritize fresh-tire pace over holding track position."
+  },
+  "silverstone": {
+    "display_name": "British Grand Prix",
+    "total_laps": 52,
+    "track_type": "Permanent, High-Speed",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "High",
+    "pit_lane_time_loss": 21.9,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "High lateral loads stress front-left tire; undercut is effective and passing is possible."
+  },
+  "montreal": {
+    "display_name": "Canadian Grand Prix",
+    "total_laps": 70,
+    "track_type": "Semi-Permanent",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 19.8,
+    "typical_strategy": "1-Stop or 2-Stop",
+    "tactical_bias": "Low pit loss and Wall of Champions Safety Car risk make opportunistic pit stops rewarding."
+  },
+  "zandvoort": {
+    "display_name": "Dutch Grand Prix",
+    "total_laps": 72,
+    "track_type": "Permanent, Narrow",
+    "overtaking_difficulty": "High",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 23.5,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Narrow circuit makes passing tough; pit timing must avoid dropping into midfield traffic."
+  },
+  "imola": {
+    "display_name": "Emilia Romagna Grand Prix",
+    "total_laps": 63,
+    "track_type": "Permanent, Narrow",
+    "overtaking_difficulty": "High",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 33.7,
+    "typical_strategy": "1-Stop",
+    "tactical_bias": "Track position is critical due to narrow track and long pit loss; favor overcut or 1-stop."
+  },
+  "paul ricard": {
+    "display_name": "French Grand Prix",
+    "total_laps": 53,
+    "track_type": "Permanent",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 28.8,
+    "typical_strategy": "1-Stop or 2-Stop",
+    "tactical_bias": "High track temperatures stress front tires; Mistral straight enables DRS overtakes."
+  },
+  "hungaroring": {
+    "display_name": "Hungarian Grand Prix",
+    "total_laps": 70,
+    "track_type": "Permanent, Twisty",
+    "overtaking_difficulty": "High",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 22.2,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Hard to pass on track despite high wear; aggressive undercut is often required for track position."
+  },
+  "monza": {
+    "display_name": "Italian Grand Prix",
+    "total_laps": 53,
+    "track_type": "Permanent, High-Speed",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 25.1,
+    "typical_strategy": "1-Stop",
+    "tactical_bias": "Slipstream effect is massive; undercut is weak due to low degradation and long pit loss."
+  },
+  "suzuka": {
+    "display_name": "Japanese Grand Prix",
+    "total_laps": 53,
+    "track_type": "Permanent, High-Speed",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "High",
+    "pit_lane_time_loss": 23.0,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "High-energy corners cause severe tire wear; powerful undercut outweighs minor track position loss."
+  },
+  "las vegas": {
+    "display_name": "Las Vegas Grand Prix",
+    "total_laps": 50,
+    "track_type": "Street, High-Speed",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 24.3,
+    "typical_strategy": "1-Stop or 2-Stop",
+    "tactical_bias": "Long Strip straight enables easy overtaking; cool track temps slow tire warm-up on Hard out-laps."
+  },
+  "mexico city": {
+    "display_name": "Mexico City Grand Prix",
+    "total_laps": 71,
+    "track_type": "Permanent, High-Altitude",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 23.0,
+    "typical_strategy": "1-Stop",
+    "tactical_bias": "Low air density reduces downforce and cooling; track position and brake/engine temps matter."
+  },
+  "miami": {
+    "display_name": "Miami Grand Prix",
+    "total_laps": 57,
+    "track_type": "Street, Temporary",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 20.5,
+    "typical_strategy": "1-Stop",
+    "tactical_bias": "Long DRS straights allow passing; thermal degradation and Safety Cars drive strategy."
+  },
   "monaco": {
+    "display_name": "Monaco Grand Prix",
+    "total_laps": 78,
     "track_type": "Street",
     "overtaking_difficulty": "Very High",
     "degradation_level": "Low",
-    "pit_lane_time_loss": 24.0,
+    "pit_lane_time_loss": 23.1,
     "typical_strategy": "1-Stop",
     "tactical_bias": "Track position is king; overcut preferred to avoid entering traffic."
   },
+  "lusail": {
+    "display_name": "Qatar Grand Prix",
+    "total_laps": 57,
+    "track_type": "Permanent, High-Speed",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "High",
+    "pit_lane_time_loss": 28.1,
+    "typical_strategy": "2-Stop or 3-Stop",
+    "tactical_bias": "Extreme lateral loads create heavy tire degradation; fresh rubber dominates strategy."
+  },
+  "jeddah": {
+    "display_name": "Saudi Arabian Grand Prix",
+    "total_laps": 50,
+    "track_type": "Street, High-Speed",
+    "overtaking_difficulty": "Medium",
+    "degradation_level": "Low",
+    "pit_lane_time_loss": 20.7,
+    "typical_strategy": "1-Stop (Safety Car sensitive)",
+    "tactical_bias": "High wall-proximity Safety Car probability; track position matters on Medium-Hard 1-stop."
+  },
   "singapore": {
+    "display_name": "Singapore Grand Prix",
+    "total_laps": 62,
     "track_type": "Street",
     "overtaking_difficulty": "High",
     "degradation_level": "High",
-    "pit_lane_time_loss": 28.0,
+    "pit_lane_time_loss": 28.5,
     "typical_strategy": "1-Stop or 2-Stop (Safety Car dependent)",
     "tactical_bias": "High safety car probability; pit loss is massive, so track position is critical unless tire delta exceeds 2 seconds."
   },
-  "silverstone": {
-    "track_type": "Permanent, High-Speed",
+  "barcelona": {
+    "display_name": "Spanish Grand Prix",
+    "total_laps": 66,
+    "track_type": "Permanent",
     "overtaking_difficulty": "Medium",
     "degradation_level": "High",
-    "pit_lane_time_loss": 20.0,
+    "pit_lane_time_loss": 23.3,
     "typical_strategy": "2-Stop",
-    "tactical_bias": "High lateral loads destroy front-left tire; undercut is effective but passing is possible on track."
+    "tactical_bias": "High front-left wear makes undercut effective; multi-stop fresh-tire pace usually wins."
   },
-  "monza": {
-    "track_type": "Permanent, High-Speed",
-    "overtaking_difficulty": "Medium",
-    "degradation_level": "Low",
-    "pit_lane_time_loss": 24.0,
-    "typical_strategy": "1-Stop",
-    "tactical_bias": "Slipstream effect is massive; undercut is weak due to low degradation."
+  "interlagos": {
+    "display_name": "São Paulo Grand Prix",
+    "total_laps": 71,
+    "track_type": "Permanent",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 22.1,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Easy DRS overtaking into Turn 1/4 favors aggressive 2-stop tire pace and undercut/offset calls."
+  },
+  "cota": {
+    "display_name": "United States Grand Prix",
+    "total_laps": 56,
+    "track_type": "Permanent",
+    "overtaking_difficulty": "Low",
+    "degradation_level": "Medium",
+    "pit_lane_time_loss": 20.8,
+    "typical_strategy": "2-Stop",
+    "tactical_bias": "Bumpy abrasive surface drives high wear; undercut is strong and passing into Turn 1/12 is viable."
   }
 }

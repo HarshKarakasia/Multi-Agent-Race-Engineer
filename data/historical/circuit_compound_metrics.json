@@ -1,0 +1,1211 @@
+{
+  "yas marina": {
+    "race": "Abu Dhabi Grand Prix",
+    "total_laps": 58,
+    "pit_loss_samples": 64,
+    "pit_lane_time_loss_sec": 22.6,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 59,
+        "median_stint_laps": 24.0,
+        "p25_stint_laps": 20.0,
+        "p75_stint_laps": 27.0,
+        "max_stint_laps": 43,
+        "deg_slope_samples": 59,
+        "median_deg_s_per_lap": 0.054
+      },
+      "medium": {
+        "stint_count": 45,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 14.0,
+        "p75_stint_laps": 19.0,
+        "max_stint_laps": 29,
+        "deg_slope_samples": 43,
+        "median_deg_s_per_lap": 0.096
+      },
+      "soft": {
+        "stint_count": 3,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 13.5,
+        "p75_stint_laps": 17.0,
+        "max_stint_laps": 20,
+        "deg_slope_samples": 3,
+        "median_deg_s_per_lap": 0.123
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 38,
+        "median_delta_sec": 0.07
+      },
+      "soft_vs_hard": {
+        "samples": 3,
+        "median_delta_sec": 0.49
+      },
+      "soft_vs_medium": {
+        "samples": 2,
+        "median_delta_sec": 0.24
+      }
+    }
+  },
+  "melbourne": {
+    "race": "Australian Grand Prix",
+    "total_laps": 58,
+    "pit_loss_samples": 14,
+    "pit_lane_time_loss_sec": 20.7,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 45,
+        "median_stint_laps": 38.0,
+        "p25_stint_laps": 21.0,
+        "p75_stint_laps": 46.0,
+        "max_stint_laps": 57,
+        "deg_slope_samples": 37,
+        "median_deg_s_per_lap": -0.005
+      },
+      "medium": {
+        "stint_count": 31,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 8.0,
+        "p75_stint_laps": 21.0,
+        "max_stint_laps": 37,
+        "deg_slope_samples": 15,
+        "median_deg_s_per_lap": 0.078
+      },
+      "soft": {
+        "stint_count": 2,
+        "median_stint_laps": 8.5,
+        "p25_stint_laps": 8.2,
+        "p75_stint_laps": 8.8,
+        "max_stint_laps": 9,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": -0.099
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 27,
+        "median_delta_sec": -0.07
+      },
+      "soft_vs_medium": {
+        "samples": 1,
+        "median_delta_sec": -0.74
+      },
+      "soft_vs_hard": {
+        "samples": 2,
+        "median_delta_sec": -0.35
+      }
+    }
+  },
+  "spielberg": {
+    "race": "Austrian Grand Prix",
+    "total_laps": 71,
+    "pit_loss_samples": 62,
+    "pit_lane_time_loss_sec": 21.9,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 54,
+        "median_stint_laps": 26.0,
+        "p25_stint_laps": 22.2,
+        "p75_stint_laps": 29.0,
+        "max_stint_laps": 36,
+        "deg_slope_samples": 47,
+        "median_deg_s_per_lap": 0.082
+      },
+      "medium": {
+        "stint_count": 53,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 26.0,
+        "max_stint_laps": 33,
+        "deg_slope_samples": 46,
+        "median_deg_s_per_lap": 0.081
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 34,
+        "median_delta_sec": -0.21
+      }
+    }
+  },
+  "baku": {
+    "race": "Azerbaijan Grand Prix",
+    "total_laps": 51,
+    "pit_loss_samples": 19,
+    "pit_lane_time_loss_sec": 21.8,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 47,
+        "median_stint_laps": 31.0,
+        "p25_stint_laps": 19.0,
+        "p75_stint_laps": 40.5,
+        "max_stint_laps": 50,
+        "deg_slope_samples": 46,
+        "median_deg_s_per_lap": 0.004
+      },
+      "medium": {
+        "stint_count": 39,
+        "median_stint_laps": 10.0,
+        "p25_stint_laps": 9.0,
+        "p75_stint_laps": 14.0,
+        "max_stint_laps": 20,
+        "deg_slope_samples": 33,
+        "median_deg_s_per_lap": 0.051
+      },
+      "soft": {
+        "stint_count": 1,
+        "median_stint_laps": 12.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 12.0,
+        "max_stint_laps": 12,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": 0.072
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 35,
+        "median_delta_sec": -0.06
+      },
+      "soft_vs_medium": {
+        "samples": 1,
+        "median_delta_sec": -0.61
+      },
+      "soft_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": -1.21
+      }
+    }
+  },
+  "bahrain": {
+    "race": "Bahrain Grand Prix",
+    "total_laps": 57,
+    "pit_loss_samples": 76,
+    "pit_lane_time_loss_sec": 24.4,
+    "degradation_level": "High",
+    "compounds": {
+      "hard": {
+        "stint_count": 41,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 14.0,
+        "p75_stint_laps": 20.0,
+        "max_stint_laps": 29,
+        "deg_slope_samples": 38,
+        "median_deg_s_per_lap": 0.098
+      },
+      "medium": {
+        "stint_count": 24,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 11.0,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 24,
+        "deg_slope_samples": 21,
+        "median_deg_s_per_lap": 0.15
+      },
+      "soft": {
+        "stint_count": 81,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 16.0,
+        "max_stint_laps": 22,
+        "deg_slope_samples": 62,
+        "median_deg_s_per_lap": 0.16
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 19,
+        "median_delta_sec": 0.0
+      },
+      "medium_vs_hard": {
+        "samples": 6,
+        "median_delta_sec": 0.0
+      },
+      "soft_vs_hard": {
+        "samples": 25,
+        "median_delta_sec": -0.04
+      }
+    }
+  },
+  "spa": {
+    "race": "Belgian Grand Prix",
+    "total_laps": 44,
+    "pit_loss_samples": 73,
+    "pit_lane_time_loss_sec": 18.3,
+    "degradation_level": "High",
+    "compounds": {
+      "hard": {
+        "stint_count": 16,
+        "median_stint_laps": 17.5,
+        "p25_stint_laps": 16.0,
+        "p75_stint_laps": 19.0,
+        "max_stint_laps": 20,
+        "deg_slope_samples": 16,
+        "median_deg_s_per_lap": 0.163
+      },
+      "medium": {
+        "stint_count": 59,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 16.5,
+        "max_stint_laps": 22,
+        "deg_slope_samples": 53,
+        "median_deg_s_per_lap": 0.207
+      },
+      "soft": {
+        "stint_count": 35,
+        "median_stint_laps": 14.0,
+        "p25_stint_laps": 8.5,
+        "p75_stint_laps": 17.5,
+        "max_stint_laps": 27,
+        "deg_slope_samples": 25,
+        "median_deg_s_per_lap": 0.123
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 15,
+        "median_delta_sec": -0.1
+      },
+      "soft_vs_medium": {
+        "samples": 20,
+        "median_delta_sec": -0.38
+      },
+      "soft_vs_hard": {
+        "samples": 5,
+        "median_delta_sec": -0.4
+      }
+    }
+  },
+  "silverstone": {
+    "race": "British Grand Prix",
+    "total_laps": 52,
+    "pit_loss_samples": 28,
+    "pit_lane_time_loss_sec": 21.9,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 20,
+        "median_stint_laps": 17.0,
+        "p25_stint_laps": 9.8,
+        "p75_stint_laps": 20.8,
+        "max_stint_laps": 32,
+        "deg_slope_samples": 17,
+        "median_deg_s_per_lap": 0.043
+      },
+      "medium": {
+        "stint_count": 37,
+        "median_stint_laps": 25.0,
+        "p25_stint_laps": 19.0,
+        "p75_stint_laps": 32.0,
+        "max_stint_laps": 34,
+        "deg_slope_samples": 34,
+        "median_deg_s_per_lap": 0.016
+      },
+      "soft": {
+        "stint_count": 34,
+        "median_stint_laps": 15.5,
+        "p25_stint_laps": 13.0,
+        "p75_stint_laps": 20.0,
+        "max_stint_laps": 28,
+        "deg_slope_samples": 31,
+        "median_deg_s_per_lap": 0.024
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 21,
+        "median_delta_sec": -0.18
+      },
+      "medium_vs_hard": {
+        "samples": 14,
+        "median_delta_sec": 0.14
+      },
+      "soft_vs_hard": {
+        "samples": 14,
+        "median_delta_sec": 0.02
+      }
+    }
+  },
+  "montreal": {
+    "race": "Canadian Grand Prix",
+    "total_laps": 70,
+    "pit_loss_samples": 23,
+    "pit_lane_time_loss_sec": 19.8,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 58,
+        "median_stint_laps": 30.0,
+        "p25_stint_laps": 23.2,
+        "p75_stint_laps": 35.8,
+        "max_stint_laps": 63,
+        "deg_slope_samples": 57,
+        "median_deg_s_per_lap": 0.051
+      },
+      "medium": {
+        "stint_count": 42,
+        "median_stint_laps": 17.0,
+        "p25_stint_laps": 11.2,
+        "p75_stint_laps": 21.0,
+        "max_stint_laps": 39,
+        "deg_slope_samples": 35,
+        "median_deg_s_per_lap": 0.017
+      },
+      "soft": {
+        "stint_count": 1,
+        "median_stint_laps": 10.0,
+        "p25_stint_laps": 10.0,
+        "p75_stint_laps": 10.0,
+        "max_stint_laps": 10,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": -0.016
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 30,
+        "median_delta_sec": -0.33
+      },
+      "soft_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": -0.45
+      }
+    }
+  },
+  "zandvoort": {
+    "race": "Dutch Grand Prix",
+    "total_laps": 72,
+    "pit_loss_samples": 73,
+    "pit_lane_time_loss_sec": 23.5,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 18,
+        "median_stint_laps": 17.5,
+        "p25_stint_laps": 13.2,
+        "p75_stint_laps": 27.0,
+        "max_stint_laps": 44,
+        "deg_slope_samples": 16,
+        "median_deg_s_per_lap": 0.047
+      },
+      "intermediate": {
+        "stint_count": 48,
+        "median_stint_laps": 8.0,
+        "p25_stint_laps": 4.0,
+        "p75_stint_laps": 8.0,
+        "max_stint_laps": 11,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      },
+      "medium": {
+        "stint_count": 34,
+        "median_stint_laps": 20.5,
+        "p25_stint_laps": 15.2,
+        "p75_stint_laps": 27.8,
+        "max_stint_laps": 32,
+        "deg_slope_samples": 31,
+        "median_deg_s_per_lap": 0.056
+      },
+      "soft": {
+        "stint_count": 74,
+        "median_stint_laps": 15.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 50,
+        "deg_slope_samples": 60,
+        "median_deg_s_per_lap": 0.056
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 24,
+        "median_delta_sec": -0.3
+      },
+      "medium_vs_hard": {
+        "samples": 15,
+        "median_delta_sec": -0.14
+      },
+      "soft_vs_hard": {
+        "samples": 17,
+        "median_delta_sec": -0.02
+      }
+    }
+  },
+  "imola": {
+    "race": "Emilia Romagna Grand Prix",
+    "total_laps": 63,
+    "pit_loss_samples": 20,
+    "pit_lane_time_loss_sec": 33.7,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 1,
+        "median_stint_laps": 32.0,
+        "p25_stint_laps": 32.0,
+        "p75_stint_laps": 32.0,
+        "max_stint_laps": 32,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": 0.024
+      },
+      "intermediate": {
+        "stint_count": 19,
+        "median_stint_laps": 18.0,
+        "p25_stint_laps": 17.5,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 19,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      },
+      "medium": {
+        "stint_count": 18,
+        "median_stint_laps": 44.0,
+        "p25_stint_laps": 36.5,
+        "p75_stint_laps": 45.0,
+        "max_stint_laps": 46,
+        "deg_slope_samples": 17,
+        "median_deg_s_per_lap": 0.018
+      },
+      "soft": {
+        "stint_count": 5,
+        "median_stint_laps": 10.0,
+        "p25_stint_laps": 10.0,
+        "p75_stint_laps": 12.0,
+        "max_stint_laps": 13,
+        "deg_slope_samples": 4,
+        "median_deg_s_per_lap": 0.193
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 4,
+        "median_delta_sec": -0.37
+      },
+      "medium_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": 0.23
+      }
+    }
+  },
+  "paul ricard": {
+    "race": "French Grand Prix",
+    "total_laps": 53,
+    "pit_loss_samples": 6,
+    "pit_lane_time_loss_sec": 28.8,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 23,
+        "median_stint_laps": 34.0,
+        "p25_stint_laps": 18.0,
+        "p75_stint_laps": 35.0,
+        "max_stint_laps": 37,
+        "deg_slope_samples": 22,
+        "median_deg_s_per_lap": 0.046
+      },
+      "medium": {
+        "stint_count": 22,
+        "median_stint_laps": 18.0,
+        "p25_stint_laps": 12.2,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 35,
+        "deg_slope_samples": 21,
+        "median_deg_s_per_lap": 0.066
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 19,
+        "median_delta_sec": -0.18
+      }
+    }
+  },
+  "hungaroring": {
+    "race": "Hungarian Grand Prix",
+    "total_laps": 70,
+    "pit_loss_samples": 67,
+    "pit_lane_time_loss_sec": 22.2,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 37,
+        "median_stint_laps": 28.0,
+        "p25_stint_laps": 24.0,
+        "p75_stint_laps": 31.0,
+        "max_stint_laps": 48,
+        "deg_slope_samples": 37,
+        "median_deg_s_per_lap": 0.066
+      },
+      "medium": {
+        "stint_count": 54,
+        "median_stint_laps": 21.0,
+        "p25_stint_laps": 18.0,
+        "p75_stint_laps": 28.0,
+        "max_stint_laps": 40,
+        "deg_slope_samples": 51,
+        "median_deg_s_per_lap": 0.073
+      },
+      "soft": {
+        "stint_count": 23,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 14.5,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 29,
+        "deg_slope_samples": 21,
+        "median_deg_s_per_lap": 0.123
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 16,
+        "median_delta_sec": 0.06
+      },
+      "medium_vs_hard": {
+        "samples": 24,
+        "median_delta_sec": -0.38
+      },
+      "soft_vs_hard": {
+        "samples": 7,
+        "median_delta_sec": -0.62
+      }
+    }
+  },
+  "monza": {
+    "race": "Italian Grand Prix",
+    "total_laps": 53,
+    "pit_loss_samples": 44,
+    "pit_lane_time_loss_sec": 25.1,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 29,
+        "median_stint_laps": 29.0,
+        "p25_stint_laps": 22.0,
+        "p75_stint_laps": 32.0,
+        "max_stint_laps": 37,
+        "deg_slope_samples": 29,
+        "median_deg_s_per_lap": 0.071
+      },
+      "medium": {
+        "stint_count": 43,
+        "median_stint_laps": 20.0,
+        "p25_stint_laps": 16.5,
+        "p75_stint_laps": 23.5,
+        "max_stint_laps": 35,
+        "deg_slope_samples": 41,
+        "median_deg_s_per_lap": 0.063
+      },
+      "soft": {
+        "stint_count": 20,
+        "median_stint_laps": 12.0,
+        "p25_stint_laps": 6.0,
+        "p75_stint_laps": 19.0,
+        "max_stint_laps": 25,
+        "deg_slope_samples": 11,
+        "median_deg_s_per_lap": 0.017
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 8,
+        "median_delta_sec": -0.35
+      },
+      "medium_vs_hard": {
+        "samples": 27,
+        "median_delta_sec": -0.55
+      },
+      "soft_vs_hard": {
+        "samples": 2,
+        "median_delta_sec": -0.51
+      }
+    }
+  },
+  "suzuka": {
+    "race": "Japanese Grand Prix",
+    "total_laps": 53,
+    "pit_loss_samples": 48,
+    "pit_lane_time_loss_sec": 23.0,
+    "degradation_level": "High",
+    "compounds": {
+      "hard": {
+        "stint_count": 23,
+        "median_stint_laps": 19.0,
+        "p25_stint_laps": 16.5,
+        "p75_stint_laps": 22.5,
+        "max_stint_laps": 29,
+        "deg_slope_samples": 23,
+        "median_deg_s_per_lap": 0.103
+      },
+      "intermediate": {
+        "stint_count": 23,
+        "median_stint_laps": 20.0,
+        "p25_stint_laps": 11.0,
+        "p75_stint_laps": 21.0,
+        "max_stint_laps": 23,
+        "deg_slope_samples": 18,
+        "median_deg_s_per_lap": 0.18
+      },
+      "medium": {
+        "stint_count": 20,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 13.0,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 24,
+        "deg_slope_samples": 17,
+        "median_deg_s_per_lap": 0.104
+      },
+      "soft": {
+        "stint_count": 9,
+        "median_stint_laps": 10.0,
+        "p25_stint_laps": 9.0,
+        "p75_stint_laps": 13.0,
+        "max_stint_laps": 19,
+        "deg_slope_samples": 5,
+        "median_deg_s_per_lap": 0.116
+      },
+      "wet": {
+        "stint_count": 18,
+        "median_stint_laps": 5.0,
+        "p25_stint_laps": 5.0,
+        "p75_stint_laps": 5.0,
+        "max_stint_laps": 9,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_hard": {
+        "samples": 5,
+        "median_delta_sec": 0.39
+      },
+      "medium_vs_hard": {
+        "samples": 11,
+        "median_delta_sec": 0.41
+      },
+      "soft_vs_medium": {
+        "samples": 4,
+        "median_delta_sec": -0.3
+      }
+    }
+  },
+  "las vegas": {
+    "race": "Las Vegas Grand Prix",
+    "total_laps": 50,
+    "pit_loss_samples": 14,
+    "pit_lane_time_loss_sec": 24.3,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 29,
+        "median_stint_laps": 24.0,
+        "p25_stint_laps": 23.0,
+        "p75_stint_laps": 26.0,
+        "max_stint_laps": 35,
+        "deg_slope_samples": 27,
+        "median_deg_s_per_lap": -0.011
+      },
+      "medium": {
+        "stint_count": 17,
+        "median_stint_laps": 15.0,
+        "p25_stint_laps": 11.0,
+        "p75_stint_laps": 17.0,
+        "max_stint_laps": 26,
+        "deg_slope_samples": 7,
+        "median_deg_s_per_lap": 0.052
+      },
+      "soft": {
+        "stint_count": 2,
+        "median_stint_laps": 6.5,
+        "p25_stint_laps": 4.8,
+        "p75_stint_laps": 8.2,
+        "max_stint_laps": 10,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 13,
+        "median_delta_sec": 0.12
+      }
+    }
+  },
+  "mexico city": {
+    "race": "Mexico City Grand Prix",
+    "total_laps": 71,
+    "pit_loss_samples": 39,
+    "pit_lane_time_loss_sec": 23.0,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 36,
+        "median_stint_laps": 24.5,
+        "p25_stint_laps": 9.0,
+        "p75_stint_laps": 37.0,
+        "max_stint_laps": 42,
+        "deg_slope_samples": 29,
+        "median_deg_s_per_lap": 0.067
+      },
+      "medium": {
+        "stint_count": 43,
+        "median_stint_laps": 33.0,
+        "p25_stint_laps": 26.5,
+        "p75_stint_laps": 38.0,
+        "max_stint_laps": 48,
+        "deg_slope_samples": 42,
+        "median_deg_s_per_lap": 0.06
+      },
+      "soft": {
+        "stint_count": 17,
+        "median_stint_laps": 26.0,
+        "p25_stint_laps": 23.0,
+        "p75_stint_laps": 30.0,
+        "max_stint_laps": 38,
+        "deg_slope_samples": 17,
+        "median_deg_s_per_lap": 0.067
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 13,
+        "median_delta_sec": -0.08
+      },
+      "medium_vs_hard": {
+        "samples": 25,
+        "median_delta_sec": -0.51
+      },
+      "soft_vs_hard": {
+        "samples": 2,
+        "median_delta_sec": 0.26
+      }
+    }
+  },
+  "miami": {
+    "race": "Miami Grand Prix",
+    "total_laps": 57,
+    "pit_loss_samples": 33,
+    "pit_lane_time_loss_sec": 20.5,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 39,
+        "median_stint_laps": 39.0,
+        "p25_stint_laps": 32.0,
+        "p75_stint_laps": 41.5,
+        "max_stint_laps": 54,
+        "deg_slope_samples": 38,
+        "median_deg_s_per_lap": 0.018
+      },
+      "medium": {
+        "stint_count": 39,
+        "median_stint_laps": 17.0,
+        "p25_stint_laps": 15.0,
+        "p75_stint_laps": 22.5,
+        "max_stint_laps": 30,
+        "deg_slope_samples": 36,
+        "median_deg_s_per_lap": -0.002
+      },
+      "soft": {
+        "stint_count": 6,
+        "median_stint_laps": 10.5,
+        "p25_stint_laps": 5.0,
+        "p75_stint_laps": 16.0,
+        "max_stint_laps": 16,
+        "deg_slope_samples": 2,
+        "median_deg_s_per_lap": 0.026
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 35,
+        "median_delta_sec": 0.14
+      },
+      "soft_vs_hard": {
+        "samples": 4,
+        "median_delta_sec": -0.03
+      },
+      "soft_vs_medium": {
+        "samples": 2,
+        "median_delta_sec": -0.17
+      }
+    }
+  },
+  "monaco": {
+    "race": "Monaco Grand Prix",
+    "total_laps": 78,
+    "pit_loss_samples": 25,
+    "pit_lane_time_loss_sec": 23.1,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 43,
+        "median_stint_laps": 21.0,
+        "p25_stint_laps": 8.0,
+        "p75_stint_laps": 34.0,
+        "max_stint_laps": 56,
+        "deg_slope_samples": 22,
+        "median_deg_s_per_lap": 0.033
+      },
+      "intermediate": {
+        "stint_count": 30,
+        "median_stint_laps": 23.0,
+        "p25_stint_laps": 6.2,
+        "p75_stint_laps": 24.0,
+        "max_stint_laps": 26,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      },
+      "medium": {
+        "stint_count": 24,
+        "median_stint_laps": 33.0,
+        "p25_stint_laps": 19.8,
+        "p75_stint_laps": 34.0,
+        "max_stint_laps": 55,
+        "deg_slope_samples": 21,
+        "median_deg_s_per_lap": 0.049
+      },
+      "soft": {
+        "stint_count": 2,
+        "median_stint_laps": 18.0,
+        "p25_stint_laps": 12.5,
+        "p75_stint_laps": 23.5,
+        "max_stint_laps": 29,
+        "deg_slope_samples": 2,
+        "median_deg_s_per_lap": 0.126
+      },
+      "wet": {
+        "stint_count": 20,
+        "median_stint_laps": 18.0,
+        "p25_stint_laps": 15.0,
+        "p75_stint_laps": 20.0,
+        "max_stint_laps": 21,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 6,
+        "median_delta_sec": -0.18
+      },
+      "soft_vs_medium": {
+        "samples": 1,
+        "median_delta_sec": -0.74
+      }
+    }
+  },
+  "lusail": {
+    "race": "Qatar Grand Prix",
+    "total_laps": 57,
+    "pit_loss_samples": 40,
+    "pit_lane_time_loss_sec": 28.1,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 25,
+        "median_stint_laps": 17.0,
+        "p25_stint_laps": 16.0,
+        "p75_stint_laps": 18.0,
+        "max_stint_laps": 18,
+        "deg_slope_samples": 23,
+        "median_deg_s_per_lap": 0.042
+      },
+      "medium": {
+        "stint_count": 41,
+        "median_stint_laps": 13.0,
+        "p25_stint_laps": 13.0,
+        "p75_stint_laps": 17.0,
+        "max_stint_laps": 18,
+        "deg_slope_samples": 26,
+        "median_deg_s_per_lap": -0.008
+      },
+      "soft": {
+        "stint_count": 5,
+        "median_stint_laps": 3.0,
+        "p25_stint_laps": 3.0,
+        "p75_stint_laps": 5.0,
+        "max_stint_laps": 7,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": -0.085
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 13,
+        "median_delta_sec": 0.14
+      },
+      "soft_vs_medium": {
+        "samples": 2,
+        "median_delta_sec": -0.71
+      },
+      "soft_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": 0.15
+      }
+    }
+  },
+  "jeddah": {
+    "race": "Saudi Arabian Grand Prix",
+    "total_laps": 50,
+    "pit_loss_samples": 13,
+    "pit_lane_time_loss_sec": 20.7,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 38,
+        "median_stint_laps": 34.0,
+        "p25_stint_laps": 20.8,
+        "p75_stint_laps": 35.0,
+        "max_stint_laps": 49,
+        "deg_slope_samples": 35,
+        "median_deg_s_per_lap": -0.02
+      },
+      "medium": {
+        "stint_count": 38,
+        "median_stint_laps": 16.0,
+        "p25_stint_laps": 13.0,
+        "p75_stint_laps": 17.0,
+        "max_stint_laps": 32,
+        "deg_slope_samples": 36,
+        "median_deg_s_per_lap": 0.012
+      },
+      "soft": {
+        "stint_count": 2,
+        "median_stint_laps": 15.0,
+        "p25_stint_laps": 14.5,
+        "p75_stint_laps": 15.5,
+        "max_stint_laps": 16,
+        "deg_slope_samples": 2,
+        "median_deg_s_per_lap": 0.035
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 32,
+        "median_delta_sec": 0.01
+      },
+      "soft_vs_medium": {
+        "samples": 1,
+        "median_delta_sec": -0.1
+      },
+      "soft_vs_hard": {
+        "samples": 2,
+        "median_delta_sec": 0.23
+      }
+    }
+  },
+  "singapore": {
+    "race": "Singapore Grand Prix",
+    "total_laps": 62,
+    "pit_loss_samples": 4,
+    "pit_lane_time_loss_sec": 28.5,
+    "degradation_level": "Low",
+    "compounds": {
+      "hard": {
+        "stint_count": 18,
+        "median_stint_laps": 39.5,
+        "p25_stint_laps": 24.0,
+        "p75_stint_laps": 42.0,
+        "max_stint_laps": 42,
+        "deg_slope_samples": 18,
+        "median_deg_s_per_lap": 0.043
+      },
+      "intermediate": {
+        "stint_count": 21,
+        "median_stint_laps": 33.0,
+        "p25_stint_laps": 25.0,
+        "p75_stint_laps": 35.0,
+        "max_stint_laps": 36,
+        "deg_slope_samples": 0,
+        "median_deg_s_per_lap": null
+      },
+      "medium": {
+        "stint_count": 34,
+        "median_stint_laps": 20.0,
+        "p25_stint_laps": 19.0,
+        "p75_stint_laps": 23.8,
+        "max_stint_laps": 42,
+        "deg_slope_samples": 25,
+        "median_deg_s_per_lap": 0.003
+      },
+      "soft": {
+        "stint_count": 9,
+        "median_stint_laps": 19.0,
+        "p25_stint_laps": 17.0,
+        "p75_stint_laps": 20.0,
+        "max_stint_laps": 26,
+        "deg_slope_samples": 7,
+        "median_deg_s_per_lap": -0.001
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 16,
+        "median_delta_sec": -0.86
+      },
+      "soft_vs_medium": {
+        "samples": 2,
+        "median_delta_sec": -0.03
+      },
+      "soft_vs_hard": {
+        "samples": 3,
+        "median_delta_sec": -0.84
+      }
+    }
+  },
+  "barcelona": {
+    "race": "Spanish Grand Prix",
+    "total_laps": 66,
+    "pit_loss_samples": 93,
+    "pit_lane_time_loss_sec": 23.3,
+    "degradation_level": "High",
+    "compounds": {
+      "hard": {
+        "stint_count": 23,
+        "median_stint_laps": 25.0,
+        "p25_stint_laps": 21.5,
+        "p75_stint_laps": 29.0,
+        "max_stint_laps": 35,
+        "deg_slope_samples": 23,
+        "median_deg_s_per_lap": 0.07
+      },
+      "medium": {
+        "stint_count": 43,
+        "median_stint_laps": 21.0,
+        "p25_stint_laps": 17.5,
+        "p75_stint_laps": 26.0,
+        "max_stint_laps": 35,
+        "deg_slope_samples": 39,
+        "median_deg_s_per_lap": 0.098
+      },
+      "soft": {
+        "stint_count": 67,
+        "median_stint_laps": 15.0,
+        "p25_stint_laps": 12.0,
+        "p75_stint_laps": 19.0,
+        "max_stint_laps": 25,
+        "deg_slope_samples": 51,
+        "median_deg_s_per_lap": 0.112
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 29,
+        "median_delta_sec": -0.32
+      },
+      "medium_vs_hard": {
+        "samples": 13,
+        "median_delta_sec": 0.12
+      },
+      "soft_vs_hard": {
+        "samples": 13,
+        "median_delta_sec": 0.07
+      }
+    }
+  },
+  "interlagos": {
+    "race": "São Paulo Grand Prix",
+    "total_laps": 71,
+    "pit_loss_samples": 69,
+    "pit_lane_time_loss_sec": 22.1,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 2,
+        "median_stint_laps": 8.0,
+        "p25_stint_laps": 6.0,
+        "p75_stint_laps": 10.0,
+        "max_stint_laps": 12,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": 0.172
+      },
+      "medium": {
+        "stint_count": 45,
+        "median_stint_laps": 21.0,
+        "p25_stint_laps": 19.0,
+        "p75_stint_laps": 25.0,
+        "max_stint_laps": 32,
+        "deg_slope_samples": 44,
+        "median_deg_s_per_lap": 0.091
+      },
+      "soft": {
+        "stint_count": 65,
+        "median_stint_laps": 23.0,
+        "p25_stint_laps": 17.0,
+        "p75_stint_laps": 24.0,
+        "max_stint_laps": 34,
+        "deg_slope_samples": 62,
+        "median_deg_s_per_lap": 0.075
+      }
+    },
+    "compound_pace_deltas": {
+      "soft_vs_medium": {
+        "samples": 32,
+        "median_delta_sec": -0.01
+      },
+      "medium_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": -0.05
+      },
+      "soft_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": -0.06
+      }
+    }
+  },
+  "cota": {
+    "race": "United States Grand Prix",
+    "total_laps": 56,
+    "pit_loss_samples": 62,
+    "pit_lane_time_loss_sec": 20.8,
+    "degradation_level": "Medium",
+    "compounds": {
+      "hard": {
+        "stint_count": 48,
+        "median_stint_laps": 21.0,
+        "p25_stint_laps": 18.0,
+        "p75_stint_laps": 23.2,
+        "max_stint_laps": 38,
+        "deg_slope_samples": 47,
+        "median_deg_s_per_lap": 0.056
+      },
+      "medium": {
+        "stint_count": 60,
+        "median_stint_laps": 17.0,
+        "p25_stint_laps": 10.8,
+        "p75_stint_laps": 20.0,
+        "max_stint_laps": 38,
+        "deg_slope_samples": 52,
+        "median_deg_s_per_lap": 0.074
+      },
+      "soft": {
+        "stint_count": 1,
+        "median_stint_laps": 8.0,
+        "p25_stint_laps": 8.0,
+        "p75_stint_laps": 8.0,
+        "max_stint_laps": 8,
+        "deg_slope_samples": 1,
+        "median_deg_s_per_lap": 0.491
+      }
+    },
+    "compound_pace_deltas": {
+      "medium_vs_hard": {
+        "samples": 35,
+        "median_delta_sec": -0.02
+      },
+      "soft_vs_medium": {
+        "samples": 1,
+        "median_delta_sec": 0.31
+      },
+      "soft_vs_hard": {
+        "samples": 1,
+        "median_delta_sec": -0.58
+      }
+    }
+  }
+}
